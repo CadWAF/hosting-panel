@@ -112,8 +112,10 @@ $hp_sso = [
   'socket' => '%s',
   'master_user' => '%s',
   'master_pass' => '%s',
+  // Submission requires STARTTLS before AUTH is offered; the name must match the certificate
+  'smtp_host' => 'tls://%s:587',
 ];
-`, SSOSocket, masterUser, masterPass)},
+`, SSOSocket, masterUser, masterPass, m.cfg.Hostname)},
 
 		{"/etc/nginx/sites-available/hp-webmail.conf", 0o644, m.webmailVhost(phpSocket)},
 	}
@@ -202,6 +204,20 @@ class hp_sso extends rcube_plugin
         $this->cfg = $hp_sso;
         $this->add_hook('startup', [$this, 'startup']);
         $this->add_hook('storage_connect', [$this, 'storage_connect']);
+        $this->add_hook('smtp_connect', [$this, 'smtp_connect']);
+        if (!empty($this->cfg['smtp_host'])) {
+            rcmail::get_instance()->config->set('smtp_host', $this->cfg['smtp_host']);
+        }
+    }
+
+    // A one-click session has no real password: send mail as the same user through the master login.
+    public function smtp_connect($args)
+    {
+        if (!empty($_SESSION['hp_sso'])) {
+            $args['smtp_user'] = $_SESSION['username'] . '*' . $this->cfg['master_user'];
+            $args['smtp_pass'] = $this->cfg['master_pass'];
+        }
+        return $args;
     }
 
     public function startup($args)
