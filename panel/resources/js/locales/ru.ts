@@ -771,5 +771,9 @@ const ru: Record<string, string> = {
     "Change password": "Сменить пароль",
     "New password (10+ characters)": "Новый пароль (от 10 символов)",
     "You can show the password again later with the eye button.": "Пароль можно посмотреть позже кнопкой с глазом.",
+    "Edit destination": "Изменить подключение",
+    "Leave blank to keep the current key": "Оставьте пустым, чтобы сохранить текущий ключ",
+    "Leave blank to keep the current passphrase": "Оставьте пустым, чтобы сохранить текущий пароль",
+    "Edit": "Изменить",
 };
 export default ru;

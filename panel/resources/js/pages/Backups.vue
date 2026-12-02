@@ -1,7 +1,7 @@
 <script setup lang="ts">
 import { computed, reactive, ref } from 'vue';
 import { Head, router } from '@inertiajs/vue3';
-import { ArchiveIcon, HardDriveIcon, PlayIcon, PlusIcon, RotateCcwIcon, Trash2Icon } from '@lucide/vue';
+import { ArchiveIcon, HardDriveIcon, PencilIcon, PlayIcon, PlusIcon, RotateCcwIcon, Trash2Icon } from '@lucide/vue';
 import PageHeader from '@/components/app/PageHeader.vue';
 import ServiceDown from '@/components/app/ServiceDown.vue';
 import ConfirmDialog from '@/components/app/ConfirmDialog.vue';
@@ -42,10 +42,17 @@ const where = (d: Dest) => d.config.path && d.type === 'sftp' ? `${d.config.user
 // destination
 const destOpen = ref(false);
 const d = reactive({ type: 'local', name: '', path: '', host: '', port: '22', user: '', repo: '', pass: '', key: '' });
-function openDest() { Object.assign(d, { type: 'local', name: '', path: '', host: '', port: '22', user: '', repo: '', pass: '', key: '' }); destOpen.value = true; }
+const editId = ref<number | null>(null);
+function openDest() { editId.value = null; Object.assign(d, { type: 'local', name: '', path: '', host: '', port: '22', user: '', repo: '', pass: '', key: '' }); destOpen.value = true; }
+function editDest(x: Dest) {
+    editId.value = x.id;
+    Object.assign(d, { type: x.type, name: x.name, path: x.config.path ?? '', host: x.config.host ?? '', port: x.config.port ?? '22', user: x.config.user ?? '', repo: x.config.repo ?? '', pass: '', key: '' });
+    destOpen.value = true;
+}
 async function addDest() {
     const config = d.type === 'local' ? { path: d.path } : d.type === 'sftp' ? { host: d.host, port: d.port, user: d.user, path: d.path } : { repo: d.repo };
-    const r = await run(() => act(rpc('backup', 'addDestination', { name: d.name, type: d.type, config, passphrase: d.pass, key: d.key })));
+    const input = { name: d.name, type: d.type, config, passphrase: d.pass, key: d.key };
+    const r = await run(() => act(editId.value ? rpc('backup', 'updateDestination', editId.value, input) : rpc('backup', 'addDestination', input)));
     if (!r.ok) return;
     destOpen.value = false;
     reload();
@@ -107,6 +114,7 @@ async function restore() {
                     </div>
                     <div class="flex gap-2">
                         <Button variant="outline" size="sm" @click="testDest(x.id)">{{ t('Test') }}</Button>
+                        <Button variant="outline" size="icon-sm" :aria-label="`${t('Edit')} ${x.name}`" :title="t('Edit')" @click="editDest(x)"><PencilIcon /></Button>
                         <Button variant="outline" size="icon-sm" class="text-destructive" :aria-label="`${t('Remove')} ${x.name}`" @click="rmDest = x; rmDestOpen = true"><Trash2Icon /></Button>
                     </div>
                 </li>
@@ -140,8 +148,8 @@ async function restore() {
     <Dialog v-model:open="destOpen">
         <DialogContent class="max-h-[90svh] overflow-y-auto sm:max-w-lg">
             <form class="flex flex-col gap-4" @submit.prevent="addDest">
-                <DialogHeader><DialogTitle>{{ t('Add destination') }}</DialogTitle><DialogDescription>{{ t('The connection is tested right after saving.') }}</DialogDescription></DialogHeader>
-                <Tabs v-model="d.type"><TabsList class="w-full"><TabsTrigger value="local">{{ t('Local folder') }}</TabsTrigger><TabsTrigger value="sftp">{{ t('SFTP') }}</TabsTrigger><TabsTrigger value="borg">{{ t('Borg') }}</TabsTrigger></TabsList></Tabs>
+                <DialogHeader><DialogTitle>{{ editId ? t('Edit destination') : t('Add destination') }}</DialogTitle><DialogDescription>{{ t('The connection is tested right after saving.') }}</DialogDescription></DialogHeader>
+                <Tabs v-if="!editId" v-model="d.type"><TabsList class="w-full"><TabsTrigger value="local">{{ t('Local folder') }}</TabsTrigger><TabsTrigger value="sftp">{{ t('SFTP') }}</TabsTrigger><TabsTrigger value="borg">{{ t('Borg') }}</TabsTrigger></TabsList></Tabs>
                 <FieldGroup>
                     <Field><FieldLabel for="d-name">{{ t('Name') }}</FieldLabel><Input id="d-name" v-model="d.name" required /></Field>
                     <template v-if="d.type === 'local'"><Field><FieldLabel for="d-path">{{ t('Folder') }}</FieldLabel><Input id="d-path" v-model="d.path" placeholder="/var/backups/panel" required /></Field></template>
@@ -149,12 +157,12 @@ async function restore() {
                         <div class="grid grid-cols-[1fr_6rem] gap-3"><Field><FieldLabel for="d-host">{{ t('Host') }}</FieldLabel><Input id="d-host" v-model="d.host" required /></Field><Field><FieldLabel for="d-port">{{ t('Port') }}</FieldLabel><Input id="d-port" v-model="d.port" /></Field></div>
                         <Field><FieldLabel for="d-user">{{ t('User') }}</FieldLabel><Input id="d-user" v-model="d.user" required /></Field>
                         <Field><FieldLabel for="d-rpath">{{ t('Remote folder') }}</FieldLabel><Input id="d-rpath" v-model="d.path" placeholder="/backups" required /></Field>
-                        <Field><FieldLabel for="d-key">{{ t('Private key (stays on this server)') }}</FieldLabel><Textarea id="d-key" v-model="d.key" rows="4" class="font-mono text-xs" spellcheck="false" /><FieldDescription>{{ t('The server host key is pinned on the first successful connection.') }}</FieldDescription></Field>
+                        <Field><FieldLabel for="d-key">{{ t('Private key (stays on this server)') }}</FieldLabel><Textarea id="d-key" v-model="d.key" rows="4" class="font-mono text-xs" spellcheck="false" :placeholder="editId ? t('Leave blank to keep the current key') : ''" /><FieldDescription>{{ t('The server host key is pinned on the first successful connection.') }}</FieldDescription></Field>
                     </template>
                     <template v-else>
                         <Field><FieldLabel for="d-repo">{{ t('Repository') }}</FieldLabel><Input id="d-repo" v-model="d.repo" placeholder="/var/backups/borg or ssh://user@host/./repo" required /></Field>
-                        <Field><FieldLabel for="d-pass">{{ t('Passphrase (8+ characters)') }}</FieldLabel><Input id="d-pass" v-model="d.pass" type="password" required /><FieldDescription>{{ t('Keep it somewhere safe: without it the backups cannot be opened.') }}</FieldDescription></Field>
-                        <Field v-if="d.repo.startsWith('ssh://')"><FieldLabel for="d-bkey">{{ t('SSH private key') }}</FieldLabel><Textarea id="d-bkey" v-model="d.key" rows="4" class="font-mono text-xs" spellcheck="false" /></Field>
+                        <Field><FieldLabel for="d-pass">{{ t('Passphrase (8+ characters)') }}</FieldLabel><Input id="d-pass" v-model="d.pass" type="password" :required="!editId" :placeholder="editId ? t('Leave blank to keep the current passphrase') : ''" /><FieldDescription>{{ t('Keep it somewhere safe: without it the backups cannot be opened.') }}</FieldDescription></Field>
+                        <Field v-if="d.repo.startsWith('ssh://')"><FieldLabel for="d-bkey">{{ t('SSH private key') }}</FieldLabel><Textarea id="d-bkey" v-model="d.key" rows="4" class="font-mono text-xs" spellcheck="false" :placeholder="editId ? t('Leave blank to keep the current key') : ''" /></Field>
                         <Button type="button" variant="outline" @click="installBorg">{{ t('Install BorgBackup on this server') }}</Button>
                     </template>
                 </FieldGroup>

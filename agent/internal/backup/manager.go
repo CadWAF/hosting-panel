@@ -66,9 +66,10 @@ type DestinationInput struct {
 	Key        string `json:"key"`
 }
 
-func (m *Manager) AddDestination(in DestinationInput) (Destination, error) {
+// parseDestination validates an input and returns the destination plus its secret JSON.
+func parseDestination(in DestinationInput) (Destination, string, error) {
 	if !labelRe.MatchString(in.Name) {
-		return Destination{}, fmt.Errorf("%w: name", ErrInvalid)
+		return Destination{}, "", fmt.Errorf("%w: name", ErrInvalid)
 	}
 	cfg := map[string]string{}
 	sec := map[string]string{}
@@ -76,7 +77,7 @@ func (m *Manager) AddDestination(in DestinationInput) (Destination, error) {
 	case "local":
 		p := filepath.Clean(in.Config["path"])
 		if !filepath.IsAbs(p) || p == "/" {
-			return Destination{}, fmt.Errorf("%w: path must be an absolute directory", ErrInvalid)
+			return Destination{}, "", fmt.Errorf("%w: path must be an absolute directory", ErrInvalid)
 		}
 		cfg["path"] = p
 	case "sftp":
@@ -86,24 +87,24 @@ func (m *Manager) AddDestination(in DestinationInput) (Destination, error) {
 		}
 		if n, err := strconv.Atoi(port); err != nil || n < 1 || n > 65535 || !hostRe.MatchString(in.Config["host"]) ||
 			!userRe.MatchString(in.Config["user"]) || !strings.HasPrefix(in.Config["path"], "/") || in.Key == "" {
-			return Destination{}, fmt.Errorf("%w: host, port, user, absolute path and a private key are required", ErrInvalid)
+			return Destination{}, "", fmt.Errorf("%w: host, port, user, absolute path and a private key are required", ErrInvalid)
 		}
 		cfg = map[string]string{"host": in.Config["host"], "port": port, "user": in.Config["user"], "path": filepath.Clean(in.Config["path"])}
 		sec["key"] = in.Key
 	case "borg":
 		if !borgRepo.MatchString(in.Config["repo"]) || len(in.Passphrase) < 8 {
-			return Destination{}, fmt.Errorf("%w: repo (local path or ssh://user@host/path) and a passphrase of 8+ characters are required", ErrInvalid)
+			return Destination{}, "", fmt.Errorf("%w: repo (local path or ssh://user@host/path) and a passphrase of 8+ characters are required", ErrInvalid)
 		}
 		cfg["repo"] = in.Config["repo"]
 		sec["passphrase"] = in.Passphrase
 		if strings.HasPrefix(cfg["repo"], "ssh://") {
 			if in.Key == "" {
-				return Destination{}, fmt.Errorf("%w: a private key is required for a remote repository", ErrInvalid)
+				return Destination{}, "", fmt.Errorf("%w: a private key is required for a remote repository", ErrInvalid)
 			}
 			sec["key"] = in.Key
 		}
 	default:
-		return Destination{}, fmt.Errorf("%w: type", ErrInvalid)
+		return Destination{}, "", fmt.Errorf("%w: type", ErrInvalid)
 	}
 	sj, _ := json.Marshal(sec)
 	x := Destination{Name: in.Name, Type: in.Type, Config: cfg}
@@ -111,8 +112,50 @@ func (m *Manager) AddDestination(in DestinationInput) (Destination, error) {
 	if len(sec) > 0 {
 		secret = string(sj)
 	}
+	return x, secret, nil
+}
+
+func (m *Manager) AddDestination(in DestinationInput) (Destination, error) {
+	x, secret, err := parseDestination(in)
+	if err != nil {
+		return x, err
+	}
 	id, err := m.db.addDestination(x, secret)
 	if err != nil {
+		if strings.Contains(err.Error(), "UNIQUE") {
+			return x, ErrExists
+		}
+		return x, err
+	}
+	x.ID, x.HasKey = id, secret != ""
+	return x, nil
+}
+
+// UpdateDestination edits a destination in place (the type is fixed). A blank passphrase or key keeps the stored one;
+// the pinned SFTP host key is dropped when the host or port changes so it is pinned again on the next connection.
+func (m *Manager) UpdateDestination(id int64, in DestinationInput) (Destination, error) {
+	old, oldSecret, err := m.db.destination(id)
+	if err != nil {
+		return old, err
+	}
+	sec := map[string]string{}
+	_ = json.Unmarshal([]byte(oldSecret), &sec)
+	in.Type = old.Type
+	if in.Passphrase == "" {
+		in.Passphrase = sec["passphrase"]
+	}
+	if in.Key == "" {
+		in.Key = sec["key"]
+	}
+	x, secret, err := parseDestination(in)
+	if err != nil {
+		return x, err
+	}
+	if old.Type == "sftp" && old.Config["host"] == x.Config["host"] && old.Config["port"] == x.Config["port"] && old.Config["host_key"] != "" {
+		x.Config["host_key"] = old.Config["host_key"]
+	}
+	cfg, _ := json.Marshal(x.Config)
+	if _, err := m.db.s.Exec(`UPDATE destinations SET name=?, config=?, secret=? WHERE id=?`, x.Name, string(cfg), secret, id); err != nil {
 		if strings.Contains(err.Error(), "UNIQUE") {
 			return x, ErrExists
 		}

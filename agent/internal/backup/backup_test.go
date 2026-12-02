@@ -354,3 +354,26 @@ func json_marshal(v any) (string, error) {
 func jsonEncode(w io.Writer, v any) error { return jsonNewEncoder(w).Encode(v) }
 
 var jsonNewEncoder = func(w io.Writer) interface{ Encode(any) error } { return newEnc(w) }
+
+func TestUpdateDestinationKeepsSecretsWhenBlankAndRejectsBadInput(t *testing.T) {
+	m, _ := newMgr(t, &system.DryRunner{})
+	d, err := m.AddDestination(DestinationInput{Name: "box", Type: "borg", Passphrase: "passphrase-1", Key: "PRIVATEKEY",
+		Config: map[string]string{"repo": "ssh://u1@h.example.com:23/./a"}})
+	if err != nil {
+		t.Fatal(err)
+	}
+	u, err := m.UpdateDestination(d.ID, DestinationInput{Name: "box2", Type: "local", Config: map[string]string{"repo": "ssh://u1@h.example.com:23/./b/repo"}})
+	if err != nil || u.Name != "box2" || u.Type != "borg" || u.Config["repo"] != "ssh://u1@h.example.com:23/./b/repo" {
+		t.Fatal(u, err)
+	}
+	_, secret, _ := m.db.destination(d.ID)
+	if !strings.Contains(secret, "passphrase-1") || !strings.Contains(secret, "PRIVATEKEY") {
+		t.Fatal("blank passphrase/key must keep the stored ones:", secret)
+	}
+	if _, err := m.UpdateDestination(d.ID, DestinationInput{Name: "box2", Passphrase: "new-passphrase", Config: map[string]string{"repo": "bad repo"}}); !errors.Is(err, ErrInvalid) {
+		t.Fatal("invalid repo must be rejected", err)
+	}
+	if _, err := m.UpdateDestination(999, DestinationInput{Name: "x"}); err == nil {
+		t.Fatal("unknown destination")
+	}
+}

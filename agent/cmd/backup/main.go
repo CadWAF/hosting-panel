@@ -132,6 +132,14 @@ func handler(m *backup.Manager, tm *tasks.Manager) http.Handler {
 		v, err := m.AddDestination(in)
 		data(w, 201, v, err)
 	})
+	mux.HandleFunc("PUT /v1/destinations/{id}", func(w http.ResponseWriter, r *http.Request) {
+		var in backup.DestinationInput
+		if !body(w, r, &in) {
+			return
+		}
+		v, err := m.UpdateDestination(id(r), in)
+		data(w, 200, v, err)
+	})
 	mux.HandleFunc("POST /v1/destinations/{id}/test", func(w http.ResponseWriter, r *http.Request) {
 		data(w, 200, map[string]bool{"ok": true}, m.TestDestination(id(r)))
 	})

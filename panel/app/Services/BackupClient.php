@@ -20,6 +20,11 @@ class BackupClient extends ServiceClient
         return $this->call('POST', '/v1/destinations', $in);
     }
 
+    public function updateDestination(int $id, array $in): array
+    {
+        return $this->call('PUT', "/v1/destinations/$id", $in);
+    }
+
     public function testDestination(int $id): array
     {
         return $this->call('POST', "/v1/destinations/$id/test");
