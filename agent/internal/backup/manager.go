@@ -242,11 +242,27 @@ func (m *Manager) validHome(p string) (string, error) {
 }
 
 func (m *Manager) AddJob(j Job) (Job, error) {
-	home, err := m.validHome(j.HomePath)
-	if err != nil {
-		return j, err
+	if len(j.Sites) == 0 && j.HomePath != "" { // single-site input
+		j.Sites = []SiteRef{{Site: j.Site, HomePath: j.HomePath}}
 	}
-	j.HomePath = home
+	var sites []SiteRef
+	seen := map[string]bool{}
+	for _, s := range j.Sites {
+		home, err := m.validHome(s.HomePath)
+		if err != nil {
+			return j, err
+		}
+		if home == "" || seen[home] {
+			continue
+		}
+		seen[home] = true
+		sites = append(sites, SiteRef{Site: s.Site, HomePath: home})
+	}
+	j.Sites = sites
+	j.HomePath = ""
+	if len(sites) > 0 {
+		j.Site, j.HomePath = sites[0].Site, sites[0].HomePath
+	}
 	if !labelRe.MatchString(j.Name) || j.Keep < 1 || j.Keep > 365 {
 		return j, fmt.Errorf("%w: name or keep (1-365)", ErrInvalid)
 	}
@@ -255,7 +271,7 @@ func (m *Manager) AddJob(j Job) (Job, error) {
 			return j, fmt.Errorf("%w: schedule: %v", ErrInvalid, err)
 		}
 	}
-	if j.HomePath == "" && len(j.Databases) == 0 {
+	if len(j.Sites) == 0 && len(j.Databases) == 0 {
 		return j, fmt.Errorf("%w: choose files, databases or both", ErrInvalid)
 	}
 	for _, d := range j.Databases {
@@ -345,8 +361,8 @@ func (m *Manager) doBackup(w io.Writer, j Job) (string, int64, error) {
 		return "", 0, err
 	}
 	spec := Spec{Prefix: prefixFor(j)}
-	if j.HomePath != "" {
-		spec.HomeRel = strings.TrimPrefix(j.HomePath, "/")
+	for _, s := range j.Sites {
+		spec.HomeRels = append(spec.HomeRels, strings.TrimPrefix(s.HomePath, "/"))
 	}
 	if len(j.Databases) > 0 {
 		stage, err := os.MkdirTemp(filepath.Join(m.stateDir, "staging"), "run-")
@@ -428,21 +444,29 @@ func (m *Manager) restore(w io.Writer, j Job, r Run, in RestoreInput) error {
 	if err := be.Fetch(w, r.Archive, dir); err != nil {
 		return err
 	}
-	if in.Files && j.HomePath != "" {
-		src := filepath.Join(dir, strings.TrimPrefix(j.HomePath, "/"))
-		target := j.HomePath
-		if in.Mode == "beside" {
-			target = filepath.Join(j.HomePath, "restore-"+m.now().UTC().Format("20060102-150405"))
+	if in.Files && len(j.Sites) > 0 {
+		restored := 0
+		for _, site := range j.Sites {
+			src := filepath.Join(dir, strings.TrimPrefix(site.HomePath, "/"))
+			target := site.HomePath
+			if in.Mode == "beside" {
+				target = filepath.Join(site.HomePath, "restore-"+m.now().UTC().Format("20060102-150405"))
+			}
+			if _, err := os.Stat(src); err != nil {
+				fmt.Fprintf(w, "the backup has no files for %s, skipped\n", site.HomePath)
+				continue
+			}
+			if err := os.MkdirAll(target, 0o750); err != nil {
+				return err
+			}
+			fmt.Fprintf(w, "restoring files to %s\n", target)
+			if err := m.run.RunW(w, "cp", "-a", src+"/.", target); err != nil {
+				return err
+			}
+			restored++
 		}
-		if _, err := os.Stat(src); err != nil {
+		if restored == 0 {
 			return fmt.Errorf("the backup contains no site files")
-		}
-		if err := os.MkdirAll(target, 0o750); err != nil {
-			return err
-		}
-		fmt.Fprintf(w, "restoring files to %s\n", target)
-		if err := m.run.RunW(w, "cp", "-a", src+"/.", target); err != nil {
-			return err
 		}
 	}
 	if in.Databases {

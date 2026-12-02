@@ -377,3 +377,45 @@ func TestUpdateDestinationKeepsSecretsWhenBlankAndRejectsBadInput(t *testing.T) 
 		t.Fatal("unknown destination")
 	}
 }
+
+func TestJobWithSeveralSitesBacksUpAndRestoresAllOfThem(t *testing.T) {
+	m, base := newMgr(t, system.ExecRunner{})
+	m.SitesBase = filepath.Join(base, "sites")
+	mk := func(user, content string) (string, string) {
+		home := filepath.Join(m.SitesBase, user)
+		_ = os.MkdirAll(home, 0o755)
+		f := filepath.Join(home, "index.php")
+		_ = os.WriteFile(f, []byte(content), 0o644)
+		return home, f
+	}
+	h1, f1 := mk("s_a", "A1")
+	h2, f2 := mk("s_b", "B1")
+	d, _ := m.AddDestination(DestinationInput{Name: "disk", Type: "local", Config: map[string]string{"path": filepath.Join(base, "backups")}})
+	j, err := m.AddJob(Job{Name: "both", Sites: []SiteRef{{Site: "a.com", HomePath: h1}, {Site: "b.com", HomePath: h2}, {Site: "dup", HomePath: h1}}, DestinationID: d.ID, Keep: 2})
+	if err != nil || len(j.Sites) != 2 || j.Site != "a.com" {
+		t.Fatal(j, err)
+	}
+	if _, err := m.RunJob(j.ID); err != nil {
+		t.Fatal(err)
+	}
+	m.tasks.Wait()
+	_ = os.WriteFile(f1, []byte("x"), 0o644)
+	_ = os.WriteFile(f2, []byte("x"), 0o644)
+	runs, _ := m.Runs(j.ID)
+	if len(runs) != 1 || runs[0].Status != "ok" {
+		t.Fatal(runs)
+	}
+	if _, err := m.Restore(runs[0].ID, RestoreInput{Mode: "over", Files: true}); err != nil {
+		t.Fatal(err)
+	}
+	m.tasks.Wait()
+	a, _ := os.ReadFile(f1)
+	b, _ := os.ReadFile(f2)
+	if string(a) != "A1" || string(b) != "B1" {
+		t.Fatalf("both sites must come back: %q %q", a, b)
+	}
+	back, _ := m.Jobs()
+	if len(back[0].Sites) != 2 {
+		t.Fatal("sites must survive a reload")
+	}
+}

@@ -27,7 +27,7 @@ import { useI18n } from '@/composables/useI18n';
 const { t } = useI18n();
 
 interface Dest { id: number; name: string; type: string; config: Record<string, string> }
-interface Job { id: number; name: string; site: string; home_path: string; databases: unknown[]; destination_id: number; schedule: string; keep: number }
+interface Job { id: number; name: string; site: string; home_path: string; sites?: { site: string; home_path: string }[]; databases: unknown[]; destination_id: number; schedule: string; keep: number }
 interface Run { id: number; job_id: number; status: string; started_at: string; size?: number }
 const props = defineProps<{ destinations: Dest[]; jobs: Job[]; runs: Run[]; sites: { domain: string; user: string }[]; databases: { value: string; label: string }[]; available: boolean }>();
 
@@ -66,12 +66,12 @@ async function installBorg() { const r = await act(rpc('backup', 'installBorg'))
 
 // job
 const jobOpen = ref(false);
-const j = reactive({ name: '', site: '', files: true, dbs: [] as string[], dest: '', schedule: '0 3 * * *', keep: 7 });
-function openJob() { Object.assign(j, { name: '', site: '', files: true, dbs: [], dest: String(props.destinations[0]?.id ?? ''), schedule: '0 3 * * *', keep: 7 }); jobOpen.value = true; }
+const j = reactive({ name: '', sites: [] as string[], dbs: [] as string[], dest: '', schedule: '0 3 * * *', keep: 7 });
+function openJob() { Object.assign(j, { name: '', sites: [], dbs: [], dest: String(props.destinations[0]?.id ?? ''), schedule: '0 3 * * *', keep: 7 }); jobOpen.value = true; }
 async function addJob() {
-    const site = props.sites.find((s) => s.domain === j.site);
+    const sites = j.sites.map((dom) => props.sites.find((s) => s.domain === dom)).filter((s) => !!s).map((s) => ({ site: s!.domain, home_path: `/srv/sites/${s!.user}` }));
     const dbs = j.dbs.map((v) => { const [engine, ...n] = v.split(':'); return { engine, name: n.join(':') }; });
-    const r = await run(() => act(rpc('backup', 'addJob', { name: j.name, site: j.site, home_path: j.files && site ? `/srv/sites/${site.user}` : '', databases: dbs, destination_id: Number(j.dest), schedule: j.schedule, keep: Number(j.keep) }), 'Backup job created'));
+    const r = await run(() => act(rpc('backup', 'addJob', { name: j.name, sites, databases: dbs, destination_id: Number(j.dest), schedule: j.schedule, keep: Number(j.keep) }), 'Backup job created'));
     if (r.ok) { jobOpen.value = false; reload(); }
 }
 async function runNow(id: number) { const r = await act(rpc('backup', 'runJob', id)); if (r.ok) follow(r.data?.id); }
@@ -129,7 +129,7 @@ async function restore() {
             <div class="flex flex-wrap items-center justify-between gap-3">
                 <div>
                     <p class="font-medium">{{ x.name }}</p>
-                    <p class="text-muted-foreground text-sm">{{ x.site }} · {{ [x.home_path ? t('files') : '', x.databases.length ? `${x.databases.length} ${t('databases')}` : ''].filter(Boolean).join(' + ') }} → {{ destName(x.destination_id) }} · {{ x.schedule || t('manual') }} · {{ t('keep') }} {{ x.keep }}</p>
+                    <p class="text-muted-foreground text-sm">{{ [x.sites?.length ? `${x.sites.length} ${t('sites')}: ${x.sites.map((q) => q.site).join(', ')}` : '', x.databases.length ? `${x.databases.length} ${t('databases')}` : ''].filter(Boolean).join(' + ') }} → {{ destName(x.destination_id) }} · {{ x.schedule || t('manual') }} · {{ t('keep') }} {{ x.keep }}</p>
                 </div>
                 <div class="flex gap-2">
                     <Button size="sm" @click="runNow(x.id)"><PlayIcon /> {{ t('Back up now') }}</Button>
@@ -177,8 +177,12 @@ async function restore() {
                 <DialogHeader><DialogTitle>{{ t('New backup job') }}</DialogTitle><DialogDescription>{{ t('Choose what to back up and where it goes.') }}</DialogDescription></DialogHeader>
                 <FieldGroup>
                     <Field><FieldLabel for="j-name">{{ t('Name') }}</FieldLabel><Input id="j-name" v-model="j.name" required /></Field>
-                    <Field><FieldLabel>{{ t('Site') }}</FieldLabel><Select v-model="j.site" required><SelectTrigger class="w-full"><SelectValue :placeholder="t('Choose a site')" /></SelectTrigger><SelectContent><SelectItem v-for="s in sites" :key="s.domain" :value="s.domain">{{ s.domain }}</SelectItem></SelectContent></Select></Field>
-                    <Field orientation="horizontal"><Checkbox id="j-files" v-model="j.files" /><FieldLabel for="j-files">{{ t('Site files') }}</FieldLabel></Field>
+                    <fieldset v-if="sites.length" class="flex flex-col gap-2">
+                        <legend class="mb-1 text-sm font-medium">{{ t('Sites (files)') }}</legend>
+                        <label v-for="x in sites" :key="x.domain" class="flex items-center gap-2 text-sm">
+                            <Checkbox :model-value="j.sites.includes(x.domain)" @update:model-value="(v) => (j.sites = v ? [...j.sites, x.domain] : j.sites.filter((y) => y !== x.domain))" /> {{ x.domain }}
+                        </label>
+                    </fieldset>
                     <fieldset v-if="databases.length" class="flex flex-col gap-2">
                         <legend class="mb-1 text-sm font-medium">{{ t('Databases') }}</legend>
                         <label v-for="x in databases" :key="x.value" class="flex items-center gap-2 text-sm">
@@ -195,7 +199,7 @@ async function restore() {
                         <Field><FieldLabel for="j-keep">{{ t('Keep last') }}</FieldLabel><Input id="j-keep" v-model="j.keep" type="number" min="1" max="365" /></Field>
                     </div>
                 </FieldGroup>
-                <DialogFooter><Button type="button" variant="outline" @click="jobOpen = false">{{ t('Cancel') }}</Button><Button type="submit" :disabled="busy || !j.site">{{ t('Create') }}</Button></DialogFooter>
+                <DialogFooter><Button type="button" variant="outline" @click="jobOpen = false">{{ t('Cancel') }}</Button><Button type="submit" :disabled="busy || (!j.sites.length && !j.dbs.length)">{{ t('Create') }}</Button></DialogFooter>
             </form>
         </DialogContent>
     </Dialog>

@@ -775,5 +775,6 @@ const ru: Record<string, string> = {
     "Leave blank to keep the current key": "Оставьте пустым, чтобы сохранить текущий ключ",
     "Leave blank to keep the current passphrase": "Оставьте пустым, чтобы сохранить текущий пароль",
     "Edit": "Изменить",
+    "Sites (files)": "Сайты (файлы)",
 };
 export default ru;

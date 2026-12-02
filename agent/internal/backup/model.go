@@ -29,11 +29,18 @@ type DBRef struct {
 	Name   string `json:"name"`
 }
 
+// SiteRef is one Site whose files a Job includes.
+type SiteRef struct {
+	Site     string `json:"site"`
+	HomePath string `json:"home_path"`
+}
+
 type Job struct {
 	ID            int64     `json:"id"`
 	Name          string    `json:"name"`
-	Site          string    `json:"site"`
-	HomePath      string    `json:"home_path"` // site files to include; empty = no files
+	Site          string    `json:"site"`      // first site (kept for archive names and older clients)
+	HomePath      string    `json:"home_path"` // first site's files; empty = no files
+	Sites         []SiteRef `json:"sites"`     // every site whose files are included
 	Databases     []DBRef   `json:"databases"`
 	DestinationID int64     `json:"destination_id"`
 	Schedule      string    `json:"schedule"` // 5-field cron; empty = manual only
@@ -70,6 +77,8 @@ func newDB(st *store.Store) (*db, error) {
 			return nil, err
 		}
 	}
+	// several sites per job; older rows keep using site/home_path (ignore "duplicate column")
+	_, _ = st.DB().Exec(`ALTER TABLE jobs ADD COLUMN sites TEXT NOT NULL DEFAULT ''`)
 	// A previous process may have died mid-run.
 	_, _ = st.DB().Exec(`UPDATE runs SET status='failed', log=log||'interrupted by restart', finished_at=? WHERE status='running'`, time.Now().UTC())
 	return &db{s: st.DB()}, nil
@@ -121,8 +130,9 @@ func (d *db) destinations() ([]Destination, error) {
 
 func (d *db) addJob(j Job) (int64, error) {
 	dbs, _ := json.Marshal(j.Databases)
-	r, err := d.s.Exec(`INSERT INTO jobs(name,site,home_path,databases,destination_id,schedule,keep,enabled) VALUES(?,?,?,?,?,?,?,1)`,
-		j.Name, j.Site, j.HomePath, string(dbs), j.DestinationID, j.Schedule, j.Keep)
+	sites, _ := json.Marshal(j.Sites)
+	r, err := d.s.Exec(`INSERT INTO jobs(name,site,home_path,databases,destination_id,schedule,keep,enabled,sites) VALUES(?,?,?,?,?,?,?,1,?)`,
+		j.Name, j.Site, j.HomePath, string(dbs), j.DestinationID, j.Schedule, j.Keep, string(sites))
 	if err != nil {
 		return 0, err
 	}
@@ -131,19 +141,23 @@ func (d *db) addJob(j Job) (int64, error) {
 
 func scanJob(sc interface{ Scan(...any) error }) (Job, error) {
 	var j Job
-	var dbs string
+	var dbs, sites string
 	var en int
 	var last sql.NullTime
-	if err := sc.Scan(&j.ID, &j.Name, &j.Site, &j.HomePath, &dbs, &j.DestinationID, &j.Schedule, &j.Keep, &en, &last); err != nil {
+	if err := sc.Scan(&j.ID, &j.Name, &j.Site, &j.HomePath, &dbs, &j.DestinationID, &j.Schedule, &j.Keep, &en, &last, &sites); err != nil {
 		return j, err
 	}
 	j.Enabled = en == 1
 	j.LastRunAt = last.Time
 	_ = json.Unmarshal([]byte(dbs), &j.Databases)
+	_ = json.Unmarshal([]byte(sites), &j.Sites)
+	if len(j.Sites) == 0 && j.HomePath != "" { // a job created before several sites were supported
+		j.Sites = []SiteRef{{Site: j.Site, HomePath: j.HomePath}}
+	}
 	return j, nil
 }
 
-const jobCols = `id,name,site,home_path,databases,destination_id,schedule,keep,enabled,last_run_at`
+const jobCols = `id,name,site,home_path,databases,destination_id,schedule,keep,enabled,last_run_at,sites`
 
 func (d *db) job(id int64) (Job, error) {
 	j, err := scanJob(d.s.QueryRow(`SELECT `+jobCols+` FROM jobs WHERE id=?`, id))

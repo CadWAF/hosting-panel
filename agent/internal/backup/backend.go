@@ -14,15 +14,15 @@ import (
 
 // Spec says what one backup run captures.
 type Spec struct {
-	Prefix  string // archive name prefix, unique per job
-	HomeRel string // site home relative to "/" (e.g. srv/sites/s_x); empty = no files
-	Staging string // directory holding db-*.sql.gz dumps; empty = none
+	Prefix   string   // archive name prefix, unique per job
+	HomeRels []string // site homes relative to "/" (e.g. srv/sites/s_x); empty = no files
+	Staging  string   // directory holding db-*.sql.gz dumps; empty = none
 }
 
 // Backend creates, fetches and prunes backups at one Destination.
 type Backend interface {
 	Backup(w io.Writer, spec Spec, now time.Time) (archive string, size int64, err error)
-	// Fetch extracts a backup into dir: files at dir/<HomeRel>, dumps at dir/db-*.sql.gz.
+	// Fetch extracts a backup into dir: files at dir/<HomeRels>, dumps at dir/db-*.sql.gz.
 	Fetch(w io.Writer, archive, dir string) error
 	Prune(w io.Writer, prefix string, keep int) ([]string, error)
 	Test() error
@@ -38,8 +38,9 @@ func (b *tarBackend) Backup(w io.Writer, s Spec, now time.Time) (string, int64, 
 	name := archiveName(s.Prefix, now)
 	out := filepath.Join(b.tmp, name)
 	args := []string{"-czf", out}
-	if s.HomeRel != "" {
-		args = append(args, "-C", "/", s.HomeRel)
+	if len(s.HomeRels) > 0 {
+		args = append(args, "-C", "/")
+		args = append(args, s.HomeRels...)
 	}
 	if s.Staging != "" {
 		args = append(args, "-C", s.Staging, ".")
@@ -125,8 +126,8 @@ func (b *borgBackend) Backup(w io.Writer, s Spec, now time.Time) (string, int64,
 		dir = s.Staging
 		args = append(args, ".")
 	}
-	if s.HomeRel != "" {
-		args = append(args, "/"+s.HomeRel)
+	for _, h := range s.HomeRels {
+		args = append(args, "/"+h)
 	}
 	if err := b.borg(w, dir, args...); err != nil {
 		return "", 0, err
