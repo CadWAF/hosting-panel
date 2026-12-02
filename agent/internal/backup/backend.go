@@ -2,9 +2,11 @@ package backup
 
 import (
 	"bytes"
+	"errors"
 	"fmt"
 	"io"
 	"os"
+	"os/exec"
 	"path/filepath"
 	"strings"
 	"time"
@@ -130,9 +132,20 @@ func (b *borgBackend) Backup(w io.Writer, s Spec, now time.Time) (string, int64,
 		args = append(args, "/"+h)
 	}
 	if err := b.borg(w, dir, args...); err != nil {
-		return "", 0, err
+		// Borg exits with 1 when the archive was created but a file changed while it was read (a live log, a database
+		// file): that is a warning, not a failure. Anything else (2+) is a real error.
+		if !borgWarning(err) {
+			return "", 0, err
+		}
+		fmt.Fprintln(w, "warning: the backup was created, but some files changed while they were being read")
 	}
 	return name, 0, nil
+}
+
+// borgWarning reports whether err is Borg's "finished with warnings" exit status (1).
+func borgWarning(err error) bool {
+	var ee *exec.ExitError
+	return errors.As(err, &ee) && ee.ExitCode() == 1
 }
 
 func (b *borgBackend) Fetch(w io.Writer, archive, dir string) error {

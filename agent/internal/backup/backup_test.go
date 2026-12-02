@@ -419,3 +419,14 @@ func TestJobWithSeveralSitesBacksUpAndRestoresAllOfThem(t *testing.T) {
 		t.Fatal("sites must survive a reload")
 	}
 }
+
+func TestBorgExitStatusOneIsAWarningNotAFailure(t *testing.T) {
+	warn := system.ExecRunner{}.RunEnvW(io.Discard, nil, "", "sh", "-c", "exit 1")
+	fail := system.ExecRunner{}.RunEnvW(io.Discard, nil, "", "sh", "-c", "exit 2")
+	if !borgWarning(warn) {
+		t.Fatal("exit 1 must be a warning:", warn)
+	}
+	if borgWarning(fail) || borgWarning(errors.New("x")) || borgWarning(nil) {
+		t.Fatal("exit 2 and non-exit errors are real failures")
+	}
+}
