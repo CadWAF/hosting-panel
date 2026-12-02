@@ -176,6 +176,9 @@ func (b *borgBackend) Test() error {
 	if err := b.borg(&out, "", "info", b.repo); err != nil {
 		// A repository that does not exist yet is fine; it is created on the first backup.
 		if !strings.Contains(out.String(), "does not exist") {
+			if strings.Contains(out.String(), "is not a valid repository") {
+				return fmt.Errorf("%w: %s\nThe path points at an existing folder that is not a Borg repository (for a Storage Box that is usually its home folder). Use a new subfolder instead, e.g. ssh://user@host:23/./backups/mygamehost", err, strings.TrimSpace(out.String()))
+			}
 			return fmt.Errorf("%w: %s", err, strings.TrimSpace(out.String()))
 		}
 	}
