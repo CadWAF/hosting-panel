@@ -1,7 +1,7 @@
 <script setup lang="ts">
 import { reactive, ref } from 'vue';
 import { Head, router } from '@inertiajs/vue3';
-import { ExternalLinkIcon, MailPlusIcon, PlusIcon, RefreshCwIcon, SettingsIcon, Trash2Icon } from '@lucide/vue';
+import { ExternalLinkIcon, EyeIcon, KeyRoundIcon, MailPlusIcon, PlugIcon, PlusIcon, RefreshCwIcon, SettingsIcon, Trash2Icon } from '@lucide/vue';
 import { toast } from 'vue-sonner';
 import PageHeader from '@/components/app/PageHeader.vue';
 import ServiceDown from '@/components/app/ServiceDown.vue';
@@ -73,6 +73,8 @@ const boxOpen = ref(false);
 const box = reactive({ domain: '', local: '', password: '' });
 const secretOpen = ref(false);
 const secret = ref<SecretRow[]>([]);
+const secretTitle = ref('');
+const secretDesc = ref('');
 function genPassword() {
     const a = 'abcdefghijkmnopqrstuvwxyzABCDEFGHJKLMNPQRSTUVWXYZ23456789';
     box.password = Array.from(crypto.getRandomValues(new Uint32Array(16)), (n) => a[n % a.length]).join('');
@@ -84,8 +86,50 @@ async function addMailbox() {
     if (!r.ok) return;
     boxOpen.value = false;
     secret.value = [{ label: t('Address'), value: email }, { label: t('Password'), value: box.password }];
+    secretTitle.value = t('Mailbox created'); secretDesc.value = t('You can show the password again later with the eye button.');
     secretOpen.value = true;
     reload();
+}
+// show / change a mailbox password, connection details
+const pwOpen = ref(false);
+const pwBox = ref<Mailbox | null>(null);
+const newPw = ref('');
+function openPw(m: Mailbox) { pwBox.value = m; newPw.value = ''; pwOpen.value = true; }
+function genNewPw() {
+    const a = 'abcdefghijkmnopqrstuvwxyzABCDEFGHJKLMNPQRSTUVWXYZ23456789';
+    newPw.value = Array.from(crypto.getRandomValues(new Uint32Array(16)), (n) => a[n % a.length]).join('');
+}
+async function savePw() {
+    if (!pwBox.value) return;
+    const m = pwBox.value;
+    const r = await run(() => act(rpc('mail', 'setPassword', m.id, newPw.value), t('Password changed.')));
+    if (!r.ok) return;
+    pwOpen.value = false;
+    secret.value = [{ label: t('Address'), value: m.email }, { label: t('Password'), value: newPw.value }];
+    secretTitle.value = t('Password changed'); secretDesc.value = t('You can show it again any time with the eye button.');
+    secretOpen.value = true;
+}
+async function showPw(m: Mailbox) {
+    const r = await act(rpc<{ password: string }>('mail', 'mailboxPassword', m.id));
+    if (!r.ok) return;
+    secret.value = [{ label: t('Address'), value: m.email }, { label: t('Password'), value: r.data.password }];
+    secretTitle.value = t('Mailbox password'); secretDesc.value = t('Stored encrypted on this server.');
+    secretOpen.value = true;
+}
+async function showConn(m: Mailbox) {
+    const r = await act(rpc<{ username: string; host: string; imap_port: number; imap_security: string; imap_alt: string; smtp_port: number; smtp_security: string; webmail: string }>('mail', 'mailboxConnection', m.id));
+    if (!r.ok) return;
+    const c = r.data;
+    secret.value = [
+        { label: t('Username'), value: c.username },
+        { label: t('Incoming (IMAP) server'), value: `${c.host}  ·  ${t('port')} ${c.imap_port}  ·  ${c.imap_security}` },
+        { label: t('Incoming alternative'), value: `${c.host}  ·  ${t('port')} ${c.imap_alt}` },
+        { label: t('Outgoing (SMTP) server'), value: `${c.host}  ·  ${t('port')} ${c.smtp_port}  ·  ${c.smtp_security}` },
+        { label: t('Authentication'), value: t('Normal password (username and password above)') },
+        { label: 'Webmail', value: c.webmail },
+    ];
+    secretTitle.value = t('Connection settings'); secretDesc.value = t('Use these in Outlook, Thunderbird or a phone mail app.');
+    secretOpen.value = true;
 }
 const rmBox = ref<Mailbox | null>(null);
 const rmBoxOpen = ref(false);
@@ -132,6 +176,9 @@ async function webmail(id: number) { const r = await act(rpc('mail', 'webmail', 
                 <span>{{ m.email }}</span>
                 <span class="flex gap-2">
                     <Button size="xs" @click="webmail(m.id)"><ExternalLinkIcon /> {{ t('Open webmail') }}</Button>
+                    <Button variant="outline" size="icon-xs" :aria-label="`${t('Connection settings')} ${m.email}`" :title="t('Connection settings')" @click="showConn(m)"><PlugIcon /></Button>
+                    <Button variant="outline" size="icon-xs" :aria-label="`${t('Show password')} ${m.email}`" :title="t('Show password')" @click="showPw(m)"><EyeIcon /></Button>
+                    <Button variant="outline" size="icon-xs" :aria-label="`${t('Change password')} ${m.email}`" :title="t('Change password')" @click="openPw(m)"><KeyRoundIcon /></Button>
                     <Button variant="outline" size="icon-xs" class="text-destructive" :aria-label="`${t('Delete')} ${m.email}`" @click="rmBox = m; rmBoxOpen = true"><Trash2Icon /></Button>
                 </span>
             </li>
@@ -190,7 +237,16 @@ async function webmail(id: number) { const r = await act(rpc('mail', 'webmail', 
         </DialogContent>
     </Dialog>
 
-    <SecretDialog v-model:open="secretOpen" :title="t('Mailbox created')" :description="t('The password is shown only now and is not stored in readable form.')" :rows="secret" />
+    <Dialog v-model:open="pwOpen">
+        <DialogContent class="sm:max-w-md">
+            <form class="flex flex-col gap-4" @submit.prevent="savePw">
+                <DialogHeader><DialogTitle>{{ t('Change password') }}</DialogTitle><DialogDescription>{{ pwBox?.email }}</DialogDescription></DialogHeader>
+                <Field><FieldLabel for="n-pw">{{ t('New password (10+ characters)') }}</FieldLabel><div class="flex gap-2"><Input id="n-pw" v-model="newPw" autocomplete="off" class="font-mono" required /><Button type="button" variant="outline" class="shrink-0" @click="genNewPw">{{ t('Generate') }}</Button></div></Field>
+                <DialogFooter><Button type="button" variant="outline" @click="pwOpen = false">{{ t('Cancel') }}</Button><Button type="submit" :disabled="busy || newPw.length < 10">{{ t('Save') }}</Button></DialogFooter>
+            </form>
+        </DialogContent>
+    </Dialog>
+    <SecretDialog v-model:open="secretOpen" :title="secretTitle" :description="secretDesc" :rows="secret" />
     <ConfirmDialog v-model:open="rmDomainOpen" :title="t('Delete this mail domain?')" :description="`${rmDomain} and its mailboxes are removed.`" @confirm="delDomain" />
     <ConfirmDialog v-model:open="rmBoxOpen" :title="t('Delete this mailbox?')" :description="t('Its mail is moved aside, not erased.')" @confirm="delBox" />
 </template>

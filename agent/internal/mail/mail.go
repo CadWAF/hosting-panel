@@ -107,6 +107,8 @@ func New(cfg Config, run system.Runner) (*Manager, error) {
 			return nil, err
 		}
 	}
+	// encrypted copy of the password so the Administrator can read it back (see secrets.go); ignore "duplicate column"
+	_, _ = db.Exec(`ALTER TABLE mailboxes ADD COLUMN password_enc TEXT`)
 	m := &Manager{cfg: cfg, run: run, db: db, now: time.Now, sso: map[string]ssoEntry{}}
 	m.loadSettings()
 	return m, m.export()
@@ -291,7 +293,11 @@ func (m *Manager) AddMailbox(email, password string) (Mailbox, error) {
 		return Mailbox{}, err
 	}
 	mb := Mailbox{Email: local + "@" + domain, Domain: domain, CreatedAt: m.now().UTC()}
-	res, err := m.db.Exec(`INSERT INTO mailboxes(email,domain,password,created_at) VALUES(?,?,?,?)`, mb.Email, domain, string(h), mb.CreatedAt)
+	enc, err := m.sealPassword(password)
+	if err != nil {
+		return Mailbox{}, err
+	}
+	res, err := m.db.Exec(`INSERT INTO mailboxes(email,domain,password,password_enc,created_at) VALUES(?,?,?,?,?)`, mb.Email, domain, string(h), enc, mb.CreatedAt)
 	if err != nil {
 		if strings.Contains(err.Error(), "UNIQUE") {
 			return mb, ErrExists
@@ -342,9 +348,13 @@ func (m *Manager) SetPassword(id int64, password string) error {
 	if err != nil {
 		return err
 	}
+	enc, err := m.sealPassword(password)
+	if err != nil {
+		return err
+	}
 	m.mu.Lock()
 	defer m.mu.Unlock()
-	if _, err := m.db.Exec(`UPDATE mailboxes SET password=? WHERE id=?`, string(h), id); err != nil {
+	if _, err := m.db.Exec(`UPDATE mailboxes SET password=?, password_enc=? WHERE id=?`, string(h), enc, id); err != nil {
 		return err
 	}
 	return m.export()

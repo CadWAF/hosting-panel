@@ -60,6 +60,16 @@ class MailClient extends ServiceClient
         return $this->call('PUT', "/v1/mailboxes/$id/password", ['password' => $password]);
     }
 
+    public function mailboxPassword(int $id): array
+    {
+        return $this->call('GET', "/v1/mailboxes/$id/password");
+    }
+
+    public function mailboxConnection(int $id): array
+    {
+        return $this->call('GET', "/v1/mailboxes/$id/connection");
+    }
+
     public function deleteMailbox(int $id): array
     {
         return $this->call('DELETE', "/v1/mailboxes/$id");

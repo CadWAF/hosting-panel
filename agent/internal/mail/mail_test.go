@@ -279,3 +279,37 @@ func TestWebmailVhostServesHTTPSOnlyOnceACertificateExists(t *testing.T) {
 		t.Fatal("only the mail and webmail roles may get a certificate")
 	}
 }
+
+func TestMailboxPasswordCanBeRevealedAndChanged(t *testing.T) {
+	m, _, _ := newMgr(t)
+	if _, err := m.AddDomain("example.org"); err != nil {
+		t.Fatal(err)
+	}
+	mb, err := m.AddMailbox("info@example.org", "first-password-1")
+	if err != nil {
+		t.Fatal(err)
+	}
+	if got, err := m.RevealPassword(mb.ID); err != nil || got != "first-password-1" {
+		t.Fatal(got, err)
+	}
+	if err := m.SetPassword(mb.ID, "second-password-2"); err != nil {
+		t.Fatal(err)
+	}
+	if got, _ := m.RevealPassword(mb.ID); got != "second-password-2" {
+		t.Fatal("changed password must be revealed")
+	}
+	var plain string
+	_ = m.db.QueryRow(`SELECT password FROM mailboxes WHERE id=?`, mb.ID).Scan(&plain)
+	if strings.Contains(plain, "second-password") {
+		t.Fatal("the verification hash must not be the plaintext")
+	}
+	// a mailbox from before the feature has no stored copy
+	_, _ = m.db.Exec(`UPDATE mailboxes SET password_enc=NULL WHERE id=?`, mb.ID)
+	if _, err := m.RevealPassword(mb.ID); !errors.Is(err, ErrInvalid) {
+		t.Fatal("old mailbox must report 'not stored'", err)
+	}
+	c, err := m.Connection(mb.ID)
+	if err != nil || c.Username != "info@example.org" || c.Host != "mail.example.com" || c.SMTPPort != 587 {
+		t.Fatal(c, err)
+	}
+}

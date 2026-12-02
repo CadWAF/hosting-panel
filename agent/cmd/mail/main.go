@@ -148,7 +148,9 @@ func handler(m *mail.Manager, tm *tasks.Manager) http.Handler {
 		t, err := m.InstallStack(tm, m.Settings().PHPSocket)
 		data(w, 202, t, err)
 	})
-	mux.HandleFunc("GET /v1/certificates", func(w http.ResponseWriter, r *http.Request) { data(w, 200, m.Certificates(r.URL.Query().Get("panel")), nil) })
+	mux.HandleFunc("GET /v1/certificates", func(w http.ResponseWriter, r *http.Request) {
+		data(w, 200, m.Certificates(r.URL.Query().Get("panel")), nil)
+	})
 	mux.HandleFunc("POST /v1/certificates/{role}", func(w http.ResponseWriter, r *http.Request) {
 		var in struct {
 			Email string `json:"email"`
@@ -196,6 +198,14 @@ func handler(m *mail.Manager, tm *tasks.Manager) http.Handler {
 			return
 		}
 		data(w, 200, nil, m.SetPassword(id(r), in.Password))
+	})
+	mux.HandleFunc("GET /v1/mailboxes/{id}/password", func(w http.ResponseWriter, r *http.Request) {
+		v, err := m.RevealPassword(id(r))
+		data(w, 200, map[string]string{"password": v}, err)
+	})
+	mux.HandleFunc("GET /v1/mailboxes/{id}/connection", func(w http.ResponseWriter, r *http.Request) {
+		v, err := m.Connection(id(r))
+		data(w, 200, v, err)
 	})
 	mux.HandleFunc("DELETE /v1/mailboxes/{id}", func(w http.ResponseWriter, r *http.Request) { data(w, 200, nil, m.DeleteMailbox(id(r))) })
 	mux.HandleFunc("POST /v1/mailboxes/{id}/webmail", func(w http.ResponseWriter, r *http.Request) {

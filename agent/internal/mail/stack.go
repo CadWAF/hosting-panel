@@ -82,8 +82,8 @@ service lmtp {
   }
 }
 ssl = required
-ssl_cert = <` + "/etc/ssl/certs/ssl-cert-snakeoil.pem" + `
-ssl_key = <` + "/etc/ssl/private/ssl-cert-snakeoil.key" + `
+ssl_cert = <` + m.dovecotCert() + `
+ssl_key = <` + m.dovecotKey() + `
 `},
 		{"/etc/dovecot/hp-sql.conf.ext", 0o640, fmt.Sprintf("driver = sqlite\nconnect = %s\ndefault_pass_scheme = BLF-CRYPT\npassword_query = SELECT email AS user, password FROM mailboxes WHERE email = '%%{user}'\n", db)},
 		{"/etc/dovecot/hp-master-users", 0o640, masterUser + ":{BLF-CRYPT}" + string(h) + "\n"},

@@ -137,7 +137,7 @@ func (m *Manager) IssueCert(tm *tasks.Manager, role, email string) (store.Task, 
 			}
 		}
 		args := []string{"certonly", "--webroot", "-w", acmeWebroot, "-d", host, "--non-interactive", "--agree-tos",
-			"--cert-name", host, "--deploy-hook", "systemctl reload nginx"}
+			"--cert-name", host, "--deploy-hook", "systemctl reload nginx postfix dovecot"}
 		if email != "" {
 			args = append(args, "--email", email)
 		} else {
@@ -155,8 +155,46 @@ func (m *Manager) IssueCert(tm *tasks.Manager, role, email string) (store.Task, 
 			}
 			return run("systemctl", "reload", "nginx")
 		}
-		// the mail host's certificate is read by Postfix
+		// Postfix and Dovecot read the mail host's certificate: point Dovecot at it and reload both
+		if err := m.writeDovecotSSL(); err != nil {
+			return err
+		}
 		_ = run("systemctl", "reload", "postfix")
-		return nil
+		return run("systemctl", "reload", "dovecot")
 	})
+}
+
+// dovecotCert/dovecotKey: the mail host's real certificate once it exists, the self-signed one before that.
+func (m *Manager) dovecotCert() string {
+	if m.cfg.Hostname != "" && hasCert(m.cfg.Hostname) {
+		return filepath.Join(leLive, m.cfg.Hostname, "fullchain.pem")
+	}
+	return "/etc/ssl/certs/ssl-cert-snakeoil.pem"
+}
+
+func (m *Manager) dovecotKey() string {
+	if m.cfg.Hostname != "" && hasCert(m.cfg.Hostname) {
+		return filepath.Join(leLive, m.cfg.Hostname, "privkey.pem")
+	}
+	return "/etc/ssl/private/ssl-cert-snakeoil.key"
+}
+
+// writeDovecotSSL rewrites the Dovecot config file so it uses the current certificate.
+func (m *Manager) writeDovecotSSL() error {
+	const p = "/etc/dovecot/conf.d/99-hostingpanel.conf"
+	b, err := os.ReadFile(p)
+	if err != nil {
+		return err
+	}
+	var out []string
+	for _, ln := range strings.Split(string(b), "\n") {
+		switch {
+		case strings.HasPrefix(ln, "ssl_cert ="):
+			ln = "ssl_cert = <" + m.dovecotCert()
+		case strings.HasPrefix(ln, "ssl_key ="):
+			ln = "ssl_key = <" + m.dovecotKey()
+		}
+		out = append(out, ln)
+	}
+	return os.WriteFile(p, []byte(strings.Join(out, "\n")), 0o644)
 }
