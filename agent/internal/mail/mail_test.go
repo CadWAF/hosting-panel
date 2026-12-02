@@ -256,3 +256,26 @@ func TestEnableRoundcubePluginAppendsPHPOnceWithoutShellMangling(t *testing.T) {
 		t.Fatalf("bad config:\n%s", b)
 	}
 }
+
+func TestWebmailVhostServesHTTPSOnlyOnceACertificateExists(t *testing.T) {
+	m, _, dir := newMgr(t)
+	old := leLive
+	leLive = filepath.Join(dir, "live")
+	t.Cleanup(func() { leLive = old })
+
+	plain := m.webmailVhost("/run/php/x.sock")
+	if strings.Contains(plain, "443") || !strings.Contains(plain, "acme-challenge") {
+		t.Fatal("without a certificate the vhost must serve HTTP with the ACME challenge only:\n" + plain)
+	}
+	_ = os.MkdirAll(filepath.Join(leLive, "webmail.example.com"), 0o755)
+	_ = os.WriteFile(filepath.Join(leLive, "webmail.example.com", "fullchain.pem"), []byte("x"), 0o644)
+	tls := m.webmailVhost("/run/php/x.sock")
+	for _, want := range []string{"listen 443 ssl", "return 301 https://", "webmail.example.com/fullchain.pem", "fastcgi_pass unix:/run/php/x.sock"} {
+		if !strings.Contains(tls, want) {
+			t.Fatalf("missing %q in:\n%s", want, tls)
+		}
+	}
+	if _, err := m.certHost("other"); err == nil {
+		t.Fatal("only the mail and webmail roles may get a certificate")
+	}
+}

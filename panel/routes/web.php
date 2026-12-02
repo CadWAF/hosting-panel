@@ -22,6 +22,7 @@ Route::middleware('auth')->group(function () {
     Route::get('/databases', [PageController::class, 'databases'])->name('databases');
     Route::get('/backups', [PageController::class, 'backups'])->name('backups');
     Route::get('/mail', [PageController::class, 'mail'])->name('mail');
+    Route::get('/certificates', [PageController::class, 'certificates'])->name('certificates');
     Route::get('/software', [PageController::class, 'software'])->name('software');
     Route::get('/security', [PageController::class, 'security'])->name('security');
     Route::get('/docker', [PageController::class, 'docker'])->name('docker');

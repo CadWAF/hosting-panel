@@ -125,14 +125,8 @@ $hp_sso = [
 const SSOSocket = "/run/hostingpanel-sso/mail-sso.sock"
 
 func (m *Manager) webmailVhost(phpSocket string) string {
-	host := strings.TrimPrefix(strings.TrimPrefix(m.cfg.WebmailURL, "https://"), "http://")
-	host = strings.TrimRight(host, "/")
-	return fmt.Sprintf(`# managed by hostingpanel mail service
-server {
-    listen 80;
-    listen [::]:80;
-    server_name %s;
-    root /usr/share/roundcube;
+	host := m.webmailHost()
+	body := fmt.Sprintf(`    root /usr/share/roundcube;
     index index.php;
     client_max_body_size 50m;
     location / { try_files $uri $uri/ /index.php?$args; }
@@ -141,8 +135,28 @@ server {
         fastcgi_pass unix:%s;
     }
     location ~ ^/(config|temp|logs|SQL|bin|vendor)/ { deny all; }
+`, phpSocket)
+	acme := "    location ^~ /.well-known/acme-challenge/ { root " + acmeWebroot + "; default_type text/plain; }\n"
+	if !hasCert(host) {
+		return fmt.Sprintf("# managed by hostingpanel mail service\nserver {\n    listen 80;\n    listen [::]:80;\n    server_name %s;\n%s%s}\n", host, acme, body)
+	}
+	return fmt.Sprintf(`# managed by hostingpanel mail service
+server {
+    listen 80;
+    listen [::]:80;
+    server_name %[1]s;
+%[2]s    location / { return 301 https://$host$request_uri; }
 }
-`, host, phpSocket)
+server {
+    listen 443 ssl http2;
+    listen [::]:443 ssl http2;
+    server_name %[1]s;
+    ssl_certificate %[3]s/%[1]s/fullchain.pem;
+    ssl_certificate_key %[3]s/%[1]s/privkey.pem;
+    ssl_protocols TLSv1.2 TLSv1.3;
+    add_header Strict-Transport-Security "max-age=31536000" always;
+%[4]s}
+`, host, acme, leLive, body)
 }
 
 // PostfixSettings are applied with `postconf -e`.

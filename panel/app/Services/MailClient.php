@@ -70,6 +70,16 @@ class MailClient extends ServiceClient
         return $this->call('POST', "/v1/mailboxes/$id/webmail");
     }
 
+    public function certificates(string $panelHost = ''): array
+    {
+        return $this->call('GET', '/v1/certificates?panel='.rawurlencode($panelHost))['data'] ?? [];
+    }
+
+    public function issueCertificate(string $role, string $email = ''): array
+    {
+        return $this->call('POST', '/v1/certificates/'.rawurlencode($role), ['email' => $email]);
+    }
+
     public function task(string $id): ?array
     {
         return $this->call('GET', '/v1/tasks/'.rawurlencode($id))['data'];

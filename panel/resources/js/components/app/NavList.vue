@@ -3,7 +3,7 @@ import { computed } from 'vue';
 import { Link, usePage } from '@inertiajs/vue3';
 import {
     ArchiveIcon, CalendarClockIcon, CodeXmlIcon, ContainerIcon, DatabaseIcon, FolderUpIcon, GlobeIcon, LayoutDashboardIcon, ListChecksIcon,
-    MailIcon, PackageIcon, RefreshCwIcon, ScrollTextIcon, ServerCogIcon, ShieldCheckIcon,
+    MailIcon, LockKeyholeIcon, PackageIcon, RefreshCwIcon, ScrollTextIcon, ServerCogIcon, ShieldCheckIcon,
 } from '@lucide/vue';
 import { useI18n } from '@/composables/useI18n';
 
@@ -29,6 +29,7 @@ const groups = [
             { label: 'Software', href: '/software', icon: PackageIcon },
             { label: 'Docker', href: '/docker', icon: ContainerIcon },
             { label: 'Security', href: '/security', icon: ShieldCheckIcon },
+            { label: 'Certificates', href: '/certificates', icon: LockKeyholeIcon },
             { label: 'Scheduler', href: '/scheduler', icon: CalendarClockIcon },
             { label: 'Logs', href: '/logs', icon: ScrollTextIcon },
             { label: 'Updates', href: '/updates', icon: RefreshCwIcon },

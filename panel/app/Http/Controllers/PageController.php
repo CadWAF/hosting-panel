@@ -90,6 +90,13 @@ class PageController extends Controller
         return Inertia::render('Mail', $d);
     }
 
+    public function certificates(Request $r, MailClient $m): Response
+    {
+        $d = $this->load(fn () => ['certs' => $m->certificates($r->getHost()), 'settings' => $m->settings()], ['certs' => [], 'settings' => []]);
+
+        return Inertia::render('Certificates', $d);
+    }
+
     public function php(CoreAgent $core): Response
     {
         $d = $this->load(function () use ($core) {

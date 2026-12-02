@@ -148,6 +148,17 @@ func handler(m *mail.Manager, tm *tasks.Manager) http.Handler {
 		t, err := m.InstallStack(tm, m.Settings().PHPSocket)
 		data(w, 202, t, err)
 	})
+	mux.HandleFunc("GET /v1/certificates", func(w http.ResponseWriter, r *http.Request) { data(w, 200, m.Certificates(r.URL.Query().Get("panel")), nil) })
+	mux.HandleFunc("POST /v1/certificates/{role}", func(w http.ResponseWriter, r *http.Request) {
+		var in struct {
+			Email string `json:"email"`
+		}
+		if !body(w, r, &in) {
+			return
+		}
+		t, err := m.IssueCert(tm, r.PathValue("role"), in.Email)
+		data(w, 202, t, err)
+	})
 	mux.HandleFunc("GET /v1/domains", func(w http.ResponseWriter, r *http.Request) {
 		v, err := m.Domains()
 		data(w, 200, v, err)
