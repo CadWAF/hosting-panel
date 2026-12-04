@@ -180,8 +180,13 @@ func ints(v any) []int {
 	out := []int{}
 	if l, ok := v.([]any); ok {
 		for _, x := range l {
-			if f, ok := x.(float64); ok {
-				out = append(out, int(f))
+			switch n := x.(type) {
+			case float64:
+				out = append(out, int(n))
+			case string:
+				if f, err := strconv.Atoi(strings.TrimSpace(n)); err == nil {
+					out = append(out, f)
+				}
 			}
 		}
 	}
@@ -540,6 +545,10 @@ func (m *Manager) SetCWPorts(p CWPorts) error {
 		x, err := expandPorts(l)
 		if err != nil {
 			return err
+		}
+		if k == "tcp_in" && len(x) == 0 {
+			// An empty list drops SSH, web and mail for everyone outside the allow list.
+			return invalid("inbound TCP ports must not be empty: the server would become unreachable")
 		}
 		body[k] = x
 	}

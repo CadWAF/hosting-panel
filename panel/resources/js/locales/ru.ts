@@ -637,6 +637,7 @@ const ru: Record<string, string> = {
     "New folder": "Новая папка",
     "No proxies yet. The site is served by PHP and static files.": "Прокси пока нет. Сайт обслуживается PHP и статическими файлами.",
     "Not a valid port or range: {v}": "Неверный порт или диапазон: {v}",
+    "Inbound TCP cannot be empty: SSH, web and mail would be blocked.": "Входящий TCP не может быть пустым: SSH, веб и почта будут заблокированы.",
     "Nothing found": "Ничего не найдено",
     "Nothing is saved until you press Save.": "Ничего не сохраняется, пока вы не нажмёте «Сохранить».",
     "Nothing refused recently.": "За последнее время ничего не отклонено.",

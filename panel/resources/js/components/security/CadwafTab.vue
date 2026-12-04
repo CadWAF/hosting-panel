@@ -104,6 +104,10 @@ async function savePorts() {
         portErr.value = t('Not a valid port or range: {v}', { v: e.message });
         return;
     }
+    if (!body.tcp_in.length) {
+        portErr.value = t('Inbound TCP cannot be empty: SSH, web and mail would be blocked.');
+        return;
+    }
     if ((await run(() => act(rpc('system', 'setCadwafPorts', body), t('Ports saved')))).ok) reload();
 }
 
