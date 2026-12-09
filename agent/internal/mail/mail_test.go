@@ -313,3 +313,26 @@ func TestMailboxPasswordCanBeRevealedAndChanged(t *testing.T) {
 		t.Fatal(c, err)
 	}
 }
+
+func TestExportReloadsDovecotOnceTheStackIsInstalled(t *testing.T) {
+	m, r, _ := newMgr(t)
+	_, _ = m.AddDomain("example.org")
+	count := func() int {
+		n := 0
+		for _, c := range r.Calls {
+			if c == "doveadm reload" {
+				n++
+			}
+		}
+		return n
+	}
+	if _, err := m.AddMailbox("a@example.org", "long enough pw"); err != nil || count() != 0 {
+		t.Fatalf("no reload before install: err=%v calls=%v", err, r.Calls)
+	}
+	if err := os.WriteFile(filepath.Join(m.cfg.StateDir, "master.secret"), []byte("x"), 0o600); err != nil {
+		t.Fatal(err)
+	}
+	if _, err := m.AddMailbox("b@example.org", "long enough pw"); err != nil || count() != 1 {
+		t.Fatalf("new mailbox must reload Dovecot: err=%v calls=%v", err, r.Calls)
+	}
+}

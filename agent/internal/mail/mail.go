@@ -160,7 +160,23 @@ func (m *Manager) export() error {
 	rows.Close()
 	out.Close()
 	_ = os.Chmod(tmp, 0o640)
-	return os.Rename(tmp, filepath.Join(m.cfg.StateDir, "mailmap.db"))
+	dst := filepath.Join(m.cfg.StateDir, "mailmap.db")
+	if err := os.Rename(tmp, dst); err != nil {
+		return err
+	}
+	m.refreshDovecot(dst)
+	return nil
+}
+
+// refreshDovecot makes Dovecot see the rebuilt map: the file was replaced by rename, and Dovecot keeps the old
+// one open, so a just-created mailbox (and its Webmail Login) would be unknown to it until a reload.
+// Best effort and only once the mail stack is installed.
+func (m *Manager) refreshDovecot(db string) {
+	if !m.Installed() {
+		return
+	}
+	_ = m.run.Run("chgrp", "vmail", db)
+	_ = m.run.Run("doveadm", "reload")
 }
 
 // ---- domains ----
