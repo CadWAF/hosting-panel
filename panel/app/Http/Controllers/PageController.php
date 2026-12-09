@@ -39,11 +39,11 @@ class PageController extends Controller
         return Inertia::render('Sites', $d + ['phpVersions' => config('panel.php_versions')]);
     }
 
-    public function site(string $domain, CoreAgent $core): Response
+    public function site(Request $request, string $domain, CoreAgent $core): Response
     {
         $d = $this->load(fn () => ['site' => $core->site($domain)], ['site' => []]);
 
-        return Inertia::render('SiteDetail', $d + ['domain' => $domain]);
+        return Inertia::render('SiteDetail', $d + ['domain' => $domain, 'clientIp' => (string) $request->ip()]);
     }
 
     public function databases(DbManagerClient $db, CoreAgent $core): Response

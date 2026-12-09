@@ -210,3 +210,49 @@ func TestPhpMyAdminRefusesNonEmptySiteAndBadArchive(t *testing.T) {
 		t.Errorf("unsafe archive must not install: %+v", apps)
 	}
 }
+
+func TestIPAllowlistRendersAllowDenyAndKeepsAcmeOpen(t *testing.T) {
+	s, _, p := newSvc(t)
+	if _, err := s.Create(CreateInput{Domain: "private.example.com"}); err != nil {
+		t.Fatal(err)
+	}
+	on := true
+	ips := []string{"203.0.113.7", " 198.51.100.0/24 ", "2001:db8::1", "203.0.113.7", "10.1.2.3/8"}
+	if _, err := s.Update("private.example.com", UpdateInput{Web: &WebInput{IPAllow: &on, AllowIPs: &ips}}); err != nil {
+		t.Fatal(err)
+	}
+	v := vhostOf(t, p, "private.example.com")
+	for _, want := range []string{"allow 203.0.113.7;", "allow 198.51.100.0/24;", "allow 2001:db8::1;", "allow 10.0.0.0/8;", "deny all;", "allow all;"} {
+		if !strings.Contains(v, want) {
+			t.Errorf("missing %q in\n%s", want, v)
+		}
+	}
+	if strings.Count(v, "allow 203.0.113.7;") != 1 {
+		t.Errorf("duplicates must be dropped:\n%s", v)
+	}
+	off := false
+	if _, err := s.Update("private.example.com", UpdateInput{Web: &WebInput{IPAllow: &off}}); err != nil {
+		t.Fatal(err)
+	}
+	if v := vhostOf(t, p, "private.example.com"); strings.Contains(v, "allow 203.0.113.7;") {
+		t.Errorf("deny must be gone when the list is off:\n%s", v)
+	}
+}
+
+func TestIPAllowlistRejectsBadInput(t *testing.T) {
+	s, _, _ := newSvc(t)
+	if _, err := s.Create(CreateInput{Domain: "bad.example.com"}); err != nil {
+		t.Fatal(err)
+	}
+	on := true
+	empty := []string{}
+	if _, err := s.Update("bad.example.com", UpdateInput{Web: &WebInput{IPAllow: &on, AllowIPs: &empty}}); !errors.Is(err, ErrInvalid) {
+		t.Errorf("an empty list must be refused, got %v", err)
+	}
+	for _, bad := range []string{"not-an-ip", "1.2.3.4/33", "1.2.3.4; deny all", "fe80::1%eth0", "1.2.3.4\nallow all"} {
+		l := []string{bad}
+		if _, err := s.Update("bad.example.com", UpdateInput{Web: &WebInput{AllowIPs: &l}}); !errors.Is(err, ErrInvalid) {
+			t.Errorf("%q must be refused, got %v", bad, err)
+		}
+	}
+}

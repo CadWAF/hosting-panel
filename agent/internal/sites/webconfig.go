@@ -2,6 +2,7 @@ package sites
 
 import (
 	"fmt"
+	"net/netip"
 	"os"
 	"path/filepath"
 	"regexp"
@@ -19,6 +20,8 @@ var (
 	authUserRe   = regexp.MustCompile(`^[A-Za-z0-9._-]{1,32}$`)
 )
 
+const maxAllowIPs = 200
+
 const (
 	maxProxies   = 20
 	maxRedirects = 50
@@ -31,7 +34,9 @@ type WebInput struct {
 	StaticCache  *bool             `json:"static_cache"`
 	Redirects    *[]store.Redirect `json:"redirects"`
 	Proxies      *[]store.Proxy    `json:"proxies"`
-	AuthUser     *string           `json:"auth_user"`     // "" turns basic auth off
+	AuthUser     *string           `json:"auth_user"` // "" turns basic auth off
+	IPAllow      *bool             `json:"ip_allow"`
+	AllowIPs     *[]string         `json:"allow_ips"`
 	AuthPassword string            `json:"auth_password"` // set together with a user to (re)write the password file
 }
 
@@ -98,6 +103,19 @@ func applyWeb(cur store.WebConfig, in WebInput) (store.WebConfig, string, error)
 		}
 		w.Proxies = out
 	}
+	if in.AllowIPs != nil {
+		ips, err := normalizeIPs(*in.AllowIPs)
+		if err != nil {
+			return w, "", err
+		}
+		w.AllowIPs = ips
+	}
+	if in.IPAllow != nil {
+		w.IPAllow = *in.IPAllow
+	}
+	if w.IPAllow && len(w.AllowIPs) == 0 {
+		return w, "", fmt.Errorf("%w: add at least one allowed address, otherwise nobody could open the site", ErrInvalid)
+	}
 	hash := ""
 	if in.AuthUser != nil {
 		u := strings.TrimSpace(*in.AuthUser)
@@ -120,6 +138,37 @@ func applyWeb(cur store.WebConfig, in WebInput) (store.WebConfig, string, error)
 		hash = string(b)
 	}
 	return w, hash, nil
+}
+
+// normalizeIPs validates addresses and CIDR ranges and returns them in canonical form without duplicates.
+func normalizeIPs(in []string) ([]string, error) {
+	if len(in) > maxAllowIPs {
+		return nil, fmt.Errorf("%w: at most %d addresses", ErrInvalid, maxAllowIPs)
+	}
+	seen := map[string]bool{}
+	out := []string{}
+	for _, raw := range in {
+		v := strings.TrimSpace(raw)
+		var c string
+		if strings.Contains(v, "/") {
+			p, err := netip.ParsePrefix(v)
+			if err != nil {
+				return nil, fmt.Errorf("%w: %q is not a valid address range", ErrInvalid, raw)
+			}
+			c = p.Masked().String()
+		} else {
+			a, err := netip.ParseAddr(v)
+			if err != nil || a.Zone() != "" {
+				return nil, fmt.Errorf("%w: %q is not a valid IP address", ErrInvalid, raw)
+			}
+			c = a.Unmap().String()
+		}
+		if !seen[c] {
+			seen[c] = true
+			out = append(out, c)
+		}
+	}
+	return out, nil
 }
 
 func (s *Service) authFile(domain string) string {
@@ -152,6 +201,12 @@ func (s *Service) webDirectives(x store.Site, apachePort int) (pre string, rootP
 	var b strings.Builder
 	if w.Gzip {
 		b.WriteString("    gzip on;\n    gzip_vary on;\n    gzip_min_length 1024;\n    gzip_types text/plain text/css text/xml application/json application/javascript application/xml image/svg+xml;\n")
+	}
+	if w.IPAllow && len(w.AllowIPs) > 0 {
+		for _, ip := range w.AllowIPs {
+			fmt.Fprintf(&b, "    allow %s;\n", ip)
+		}
+		b.WriteString("    deny all;\n")
 	}
 	if w.AuthUser != "" && s.authFileHasHash(x.Domain) {
 		fmt.Fprintf(&b, "    auth_basic \"Restricted\";\n    auth_basic_user_file %s;\n", s.authFile(x.Domain))

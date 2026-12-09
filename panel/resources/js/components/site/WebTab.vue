@@ -1,6 +1,6 @@
 <script setup lang="ts">
 import { computed, onMounted, reactive, ref } from 'vue';
-import { ArrowRightIcon, BoxIcon, PlusIcon, Trash2Icon } from '@lucide/vue';
+import { ArrowRightIcon, BoxIcon, PlusIcon, ShieldCheckIcon, Trash2Icon } from '@lucide/vue';
 import { Button } from '@/components/ui/button';
 import { Card, CardContent, CardDescription, CardHeader, CardTitle } from '@/components/ui/card';
 import { Field, FieldLabel } from '@/components/ui/field';
@@ -13,7 +13,7 @@ import { rpc } from '@/composables/useRpc';
 import { useI18n } from '@/composables/useI18n';
 
 const { t } = useI18n();
-const props = defineProps<{ domain: string }>();
+const props = defineProps<{ domain: string; clientIp?: string }>();
 
 interface Proxy { path: string; upstream: string; websocket: boolean }
 interface Redirect { from: string; to: string; code: number }
@@ -25,6 +25,14 @@ const form = reactive({ max_body_mb: 128, gzip: false, static_cache: false, auth
 const proxies = ref<Proxy[]>([]);
 const redirects = ref<Redirect[]>([]);
 const containers = ref<Container[]>([]);
+const ipAllow = ref(false);
+const allowIps = ref<string[]>([]);
+const newIp = ref('');
+function addIp(v: string) {
+    const x = v.trim();
+    if (x && !allowIps.value.includes(x)) allowIps.value.push(x);
+    newIp.value = '';
+}
 
 async function load() {
     const r = await rpc('core', 'site', props.domain);
@@ -32,6 +40,8 @@ async function load() {
         const w = r.data?.web ?? {};
         Object.assign(form, { max_body_mb: w.max_body_mb || 128, gzip: !!w.gzip, static_cache: !!w.static_cache, auth_user: w.auth_user ?? '', auth_password: '' });
         proxies.value = (w.proxies ?? []).map((p: Proxy) => ({ ...p }));
+        ipAllow.value = !!w.ip_allow;
+        allowIps.value = [...(w.allow_ips ?? [])];
         redirects.value = (w.redirects ?? []).map((p: Redirect) => ({ ...p }));
     }
     loaded.value = true;
@@ -64,6 +74,7 @@ async function save() {
     const web: Record<string, unknown> = {
         max_body_mb: Number(form.max_body_mb) || 128, gzip: form.gzip, static_cache: form.static_cache,
         proxies: proxies.value, redirects: redirects.value, auth_user: form.auth_user.trim(),
+        ip_allow: ipAllow.value, allow_ips: allowIps.value,
     };
     if (form.auth_password) web.auth_password = form.auth_password;
     const r = await run(() => act(rpc('core', 'updateSite', props.domain, { web }), t('Web settings saved.')));
@@ -124,6 +135,30 @@ async function save() {
                     </Field>
                     <Field class="justify-end"><Button type="button" variant="outline" :disabled="!newRedirect.from.trim() || !newRedirect.to.trim()" @click="addRedirect"><PlusIcon /> {{ t('Add') }}</Button></Field>
                 </div>
+            </CardContent>
+        </Card>
+
+        <Card>
+            <CardHeader>
+                <CardTitle class="flex items-center gap-2"><ShieldCheckIcon class="size-4" /> {{ t('Access by IP address') }}</CardTitle>
+                <CardDescription>{{ t('Only the addresses below can open this site; everyone else gets a 403 page. Certificate renewal keeps working.') }}</CardDescription>
+            </CardHeader>
+            <CardContent class="flex flex-col gap-4">
+                <Field orientation="horizontal"><Switch id="ip-on" v-model="ipAllow" /><FieldLabel for="ip-on">{{ t('Allow only the addresses below') }}</FieldLabel></Field>
+                <ul v-if="allowIps.length" class="divide-y rounded-md border">
+                    <li v-for="(ip, i) in allowIps" :key="ip" class="flex items-center justify-between gap-2 px-3 py-2">
+                        <span class="font-mono text-sm">{{ ip }}<span v-if="ip === clientIp" class="text-muted-foreground ml-2 text-xs">{{ t('your address') }}</span></span>
+                        <Button variant="ghost" size="icon-sm" class="text-destructive" :aria-label="t('Remove')" @click="allowIps.splice(i, 1)"><Trash2Icon /></Button>
+                    </li>
+                </ul>
+                <p v-else class="text-muted-foreground text-sm">{{ t('The list is empty.') }}</p>
+                <div class="flex flex-wrap items-end gap-3">
+                    <Field class="w-full sm:w-72"><FieldLabel for="ip-new">{{ t('IP address or range') }}</FieldLabel><Input id="ip-new" v-model="newIp" class="font-mono" placeholder="203.0.113.7 or 198.51.100.0/24" @keydown.enter.prevent="addIp(newIp)" /></Field>
+                    <Button type="button" variant="outline" :disabled="!newIp.trim()" @click="addIp(newIp)"><PlusIcon /> {{ t('Add') }}</Button>
+                    <Button v-if="clientIp && !allowIps.includes(clientIp)" type="button" variant="outline" @click="addIp(clientIp)">{{ t('Add my address') }} ({{ clientIp }})</Button>
+                </div>
+                <p v-if="ipAllow && clientIp && !allowIps.includes(clientIp)" class="text-destructive text-xs">{{ t('Your current address is not in the list: you will lose access to this site after saving.') }}</p>
+                <p class="text-muted-foreground text-xs">{{ t('If the site is behind a CDN or proxy, the address nginx sees is the proxy, not the visitor.') }} {{ t('Press Save below to apply.') }}</p>
             </CardContent>
         </Card>
 

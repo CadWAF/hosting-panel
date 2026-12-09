@@ -36,6 +36,8 @@ type WebConfig struct {
 	AuthUser    string     `json:"auth_user"` // basic auth user; "" = off (the password hash lives in a root-owned file)
 	Redirects   []Redirect `json:"redirects"`
 	Proxies     []Proxy    `json:"proxies"`
+	IPAllow     bool       `json:"ip_allow"`  // only AllowIPs may open the Site; everyone else gets 403
+	AllowIPs    []string   `json:"allow_ips"` // addresses or CIDR ranges allowed when IPAllow is on
 }
 
 type Redirect struct {

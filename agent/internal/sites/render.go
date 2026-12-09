@@ -53,6 +53,7 @@ const acmeLocation = `    location ^~ /.well-known/acme-challenge/ {
         root /var/www/letsencrypt;
         default_type text/plain;
         auth_basic off;
+        allow all;
     }
 `
 

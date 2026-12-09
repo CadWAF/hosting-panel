@@ -777,5 +777,15 @@ const ru: Record<string, string> = {
     "Leave blank to keep the current passphrase": "Оставьте пустым, чтобы сохранить текущий пароль",
     "Edit": "Изменить",
     "Sites (files)": "Сайты (файлы)",
+    "Access by IP address": "Доступ по IP-адресу",
+    "Only the addresses below can open this site; everyone else gets a 403 page. Certificate renewal keeps working.": "Сайт открывается только с адресов из списка, остальные получают ошибку 403. Выпуск сертификатов продолжает работать.",
+    "Allow only the addresses below": "Разрешить только адреса из списка",
+    "your address": "ваш адрес",
+    "The list is empty.": "Список пуст.",
+    "IP address or range": "IP-адрес или диапазон",
+    "Add my address": "Добавить мой адрес",
+    "Your current address is not in the list: you will lose access to this site after saving.": "Вашего текущего адреса нет в списке: после сохранения вы потеряете доступ к сайту.",
+    "If the site is behind a CDN or proxy, the address nginx sees is the proxy, not the visitor.": "Если сайт за CDN или прокси, nginx видит адрес прокси, а не посетителя.",
+    "Press Save below to apply.": "Нажмите «Сохранить» ниже, чтобы применить.",
 };
 export default ru;

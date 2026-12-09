@@ -16,7 +16,7 @@ import { useI18n } from '@/composables/useI18n';
 
 const { t } = useI18n();
 
-const props = defineProps<{ domain: string; site: { tls?: string }; available: boolean }>();
+const props = defineProps<{ domain: string; site: { tls?: string }; available: boolean; clientIp?: string }>();
 const tab = ref(new URLSearchParams(location.search).get('tab') ?? 'files');
 function onTab(v: string | number) {
     tab.value = String(v);
@@ -44,7 +44,7 @@ function onTab(v: string | number) {
             <TabsTrigger value="https">{{ t('HTTPS') }}</TabsTrigger>
         </TabsList>
         <TabsContent value="files" class="mt-4"><FilesTab :domain="domain" /></TabsContent>
-        <TabsContent value="web" class="mt-4"><WebTab :domain="domain" /></TabsContent>
+        <TabsContent value="web" class="mt-4"><WebTab :domain="domain" :client-ip="clientIp ?? ''" /></TabsContent>
         <TabsContent value="composer" class="mt-4"><ComposerTab :domain="domain" /></TabsContent>
         <TabsContent value="ssh" class="mt-4"><SshTab :domain="domain" /></TabsContent>
         <TabsContent value="cron" class="mt-4"><CronTab :domain="domain" /></TabsContent>
