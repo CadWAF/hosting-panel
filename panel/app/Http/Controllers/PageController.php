@@ -79,7 +79,7 @@ class PageController extends Controller
         return Inertia::render('Backups', $d + ['sites' => $sites, 'databases' => $databases]);
     }
 
-    public function mail(MailClient $m): Response
+    public function mail(Request $request, MailClient $m): Response
     {
         $d = $this->load(fn () => [
             'settings' => $m->settings(),
@@ -87,7 +87,7 @@ class PageController extends Controller
             'mailboxes' => collect($m->mailboxes())->groupBy('domain')->map->values()->all(),
         ], ['settings' => [], 'domains' => [], 'mailboxes' => (object) []]);
 
-        return Inertia::render('Mail', $d);
+        return Inertia::render('Mail', $d + ['clientIp' => (string) $request->ip()]);
     }
 
     public function certificates(Request $r, MailClient $m): Response

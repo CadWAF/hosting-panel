@@ -336,3 +336,41 @@ func TestExportReloadsDovecotOnceTheStackIsInstalled(t *testing.T) {
 		t.Fatalf("new mailbox must reload Dovecot: err=%v calls=%v", err, r.Calls)
 	}
 }
+
+func TestWebmailAccessListRestrictsTheVhostAndSurvivesSettingsSave(t *testing.T) {
+	m, r, dir := newMgr(t)
+	old := leLive
+	leLive = filepath.Join(dir, "live")
+	t.Cleanup(func() { leLive = old })
+
+	if strings.Contains(m.webmailVhost("/run/php/x.sock"), "deny all;\n    ") && strings.Contains(m.webmailVhost("/run/php/x.sock"), "allow ") {
+		t.Fatal("no list means no restriction")
+	}
+	if err := m.SetWebmailAllow([]string{"203.0.113.7", " 198.51.100.0/24"}); err != nil {
+		t.Fatal(err)
+	}
+	v := m.webmailVhost("/run/php/x.sock")
+	for _, want := range []string{"allow 203.0.113.7;", "allow 198.51.100.0/24;", "    deny all;\n", "acme-challenge/ { root", "allow all;"} {
+		if !strings.Contains(v, want) {
+			t.Fatalf("missing %q in:\n%s", want, v)
+		}
+	}
+	if err := m.SetSettings(Settings{Hostname: "mail.example.com", WebmailURL: "https://webmail.example.com"}); err != nil {
+		t.Fatal(err)
+	}
+	if got := m.Settings().WebmailAllow; len(got) != 2 {
+		t.Fatalf("saving the mail settings must keep the access list, got %v", got)
+	}
+	for _, bad := range []string{"nope", "1.2.3.4; deny all", "300.1.1.1"} {
+		if err := m.SetWebmailAllow([]string{bad}); !errors.Is(err, ErrInvalid) {
+			t.Fatalf("%q must be refused, got %v", bad, err)
+		}
+	}
+	if err := m.SetWebmailAllow(nil); err != nil {
+		t.Fatal(err)
+	}
+	if strings.Contains(m.webmailVhost("/run/php/x.sock"), "allow 203") {
+		t.Fatal("an empty list must open webmail again")
+	}
+	_ = r
+}

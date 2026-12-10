@@ -15,6 +15,7 @@ import { Card } from '@/components/ui/card';
 import { Dialog, DialogContent, DialogDescription, DialogFooter, DialogHeader, DialogTitle } from '@/components/ui/dialog';
 import { Field, FieldGroup, FieldLabel } from '@/components/ui/field';
 import { Input } from '@/components/ui/input';
+import { Textarea } from '@/components/ui/textarea';
 import { act, useBusy } from '@/composables/useActions';
 import { rpc } from '@/composables/useRpc';
 import { useInterval, useTask } from '@/composables/useTask';
@@ -22,11 +23,11 @@ import { useI18n } from '@/composables/useI18n';
 
 const { t } = useI18n();
 
-interface Settings { installed?: boolean; hostname?: string; server_ipv4?: string; server_ipv6?: string; webmail_url?: string }
+interface Settings { installed?: boolean; hostname?: string; server_ipv4?: string; server_ipv6?: string; webmail_url?: string; webmail_allow_ips?: string[] }
 interface Domain { name: string; mailboxes: number }
 interface Mailbox { id: number; email: string; domain: string }
 interface Rec { purpose: string; type: string; name: string; value: string; status: string; where: string; found?: string }
-const props = defineProps<{ settings: Settings; domains: Domain[]; mailboxes: Record<string, Mailbox[]>; available: boolean }>();
+const props = defineProps<{ settings: Settings; domains: Domain[]; mailboxes: Record<string, Mailbox[]>; available: boolean; clientIp?: string }>();
 
 const reload = () => router.reload({ only: ['settings', 'domains', 'mailboxes'] });
 useInterval(reload, 10000);
@@ -35,14 +36,19 @@ const { busy, run } = useBusy();
 
 // settings
 const setOpen = ref(false);
-const s = reactive({ hostname: '', ipv4: '', ipv6: '', webmail: '' });
+const s = reactive({ hostname: '', ipv4: '', ipv6: '', webmail: '', allow: '' });
 function openSettings() {
-    Object.assign(s, { hostname: props.settings.hostname ?? '', ipv4: props.settings.server_ipv4 ?? '', ipv6: props.settings.server_ipv6 ?? '', webmail: props.settings.webmail_url ?? '' });
+    Object.assign(s, { hostname: props.settings.hostname ?? '', ipv4: props.settings.server_ipv4 ?? '', ipv6: props.settings.server_ipv6 ?? '', webmail: props.settings.webmail_url ?? '', allow: (props.settings.webmail_allow_ips ?? []).join('\n') });
     setOpen.value = true;
 }
 async function saveSettings() {
     const r = await run(() => act(rpc('mail', 'saveSettings', { hostname: s.hostname, server_ipv4: s.ipv4, server_ipv6: s.ipv6, webmail_url: s.webmail }), t('Mail settings saved.')));
-    if (r.ok) { setOpen.value = false; reload(); }
+    if (r.ok) {
+        const ips = s.allow.split(/[\s,;]+/).filter(Boolean);
+        const a = await run(() => act(rpc('mail', 'setWebmailAccess', ips), t('Webmail access saved.')));
+        if (!a.ok) return;
+        setOpen.value = false; reload();
+    }
 }
 async function install() { const r = await act(rpc('mail', 'install')); if (r.ok) follow(r.data?.id); }
 
@@ -231,6 +237,12 @@ async function webmail(id: number) { const r = await act(rpc('mail', 'webmail', 
                     <Field><FieldLabel for="s-v4">{{ t('Server IPv4') }}</FieldLabel><Input id="s-v4" v-model="s.ipv4" placeholder="203.0.113.10" /></Field>
                     <Field><FieldLabel for="s-v6">{{ t('Server IPv6 (optional)') }}</FieldLabel><Input id="s-v6" v-model="s.ipv6" /></Field>
                     <Field><FieldLabel for="s-web">{{ t('Webmail address') }}</FieldLabel><Input id="s-web" v-model="s.webmail" placeholder="https://webmail.example.com" required /></Field>
+                    <Field>
+                        <FieldLabel for="s-allow">{{ t('Webmail: allowed IP addresses') }}</FieldLabel>
+                        <Textarea id="s-allow" v-model="s.allow" rows="3" class="font-mono" placeholder="203.0.113.7&#10;198.51.100.0/24" />
+                        <p class="text-muted-foreground text-xs">{{ t('One address or range per line. Leave empty to open webmail to everyone.') }}</p>
+                        <p v-if="s.allow.trim() && clientIp && !s.allow.includes(clientIp)" class="text-destructive text-xs">{{ t('Your current address is not in the list: you will lose access to this site after saving.') }}</p>
+                    </Field>
                 </FieldGroup>
                 <DialogFooter><Button type="button" variant="outline" @click="setOpen = false">{{ t('Cancel') }}</Button><Button type="submit" :disabled="busy">{{ t('Save') }}</Button></DialogFooter>
             </form>

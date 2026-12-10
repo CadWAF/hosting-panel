@@ -2,7 +2,6 @@ package sites
 
 import (
 	"fmt"
-	"net/netip"
 	"os"
 	"path/filepath"
 	"regexp"
@@ -11,6 +10,7 @@ import (
 	"golang.org/x/crypto/bcrypt"
 
 	"hostingpanel/agent/internal/store"
+	"hostingpanel/agent/internal/system"
 )
 
 var (
@@ -19,8 +19,6 @@ var (
 	redirectToRe = regexp.MustCompile(`^(https?://[^\s"'\;{}$` + "`" + `]{1,500}|/[^\s"'\;{}$` + "`" + `]{0,500})$`)
 	authUserRe   = regexp.MustCompile(`^[A-Za-z0-9._-]{1,32}$`)
 )
-
-const maxAllowIPs = 200
 
 const (
 	maxProxies   = 20
@@ -104,9 +102,9 @@ func applyWeb(cur store.WebConfig, in WebInput) (store.WebConfig, string, error)
 		w.Proxies = out
 	}
 	if in.AllowIPs != nil {
-		ips, err := normalizeIPs(*in.AllowIPs)
+		ips, err := system.NormalizeIPs(*in.AllowIPs)
 		if err != nil {
-			return w, "", err
+			return w, "", fmt.Errorf("%w: %v", ErrInvalid, err)
 		}
 		w.AllowIPs = ips
 	}
@@ -138,37 +136,6 @@ func applyWeb(cur store.WebConfig, in WebInput) (store.WebConfig, string, error)
 		hash = string(b)
 	}
 	return w, hash, nil
-}
-
-// normalizeIPs validates addresses and CIDR ranges and returns them in canonical form without duplicates.
-func normalizeIPs(in []string) ([]string, error) {
-	if len(in) > maxAllowIPs {
-		return nil, fmt.Errorf("%w: at most %d addresses", ErrInvalid, maxAllowIPs)
-	}
-	seen := map[string]bool{}
-	out := []string{}
-	for _, raw := range in {
-		v := strings.TrimSpace(raw)
-		var c string
-		if strings.Contains(v, "/") {
-			p, err := netip.ParsePrefix(v)
-			if err != nil {
-				return nil, fmt.Errorf("%w: %q is not a valid address range", ErrInvalid, raw)
-			}
-			c = p.Masked().String()
-		} else {
-			a, err := netip.ParseAddr(v)
-			if err != nil || a.Zone() != "" {
-				return nil, fmt.Errorf("%w: %q is not a valid IP address", ErrInvalid, raw)
-			}
-			c = a.Unmap().String()
-		}
-		if !seen[c] {
-			seen[c] = true
-			out = append(out, c)
-		}
-	}
-	return out, nil
 }
 
 func (s *Service) authFile(domain string) string {

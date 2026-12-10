@@ -787,5 +787,8 @@ const ru: Record<string, string> = {
     "Your current address is not in the list: you will lose access to this site after saving.": "Вашего текущего адреса нет в списке: после сохранения вы потеряете доступ к сайту.",
     "If the site is behind a CDN or proxy, the address nginx sees is the proxy, not the visitor.": "Если сайт за CDN или прокси, nginx видит адрес прокси, а не посетителя.",
     "Press Save below to apply.": "Нажмите «Сохранить» ниже, чтобы применить.",
+    "Webmail access saved.": "Доступ к webmail сохранён.",
+    "Webmail: allowed IP addresses": "Webmail: разрешённые IP-адреса",
+    "One address or range per line. Leave empty to open webmail to everyone.": "По одному адресу или диапазону в строке. Пусто — webmail открыт всем.",
 };
 export default ru;

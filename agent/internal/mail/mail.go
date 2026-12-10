@@ -40,13 +40,14 @@ var (
 )
 
 type Config struct {
-	StateDir   string // sqlite state, DKIM keys, export db
-	MailRoot   string // /var/mail/vhosts
-	Hostname   string // mail host used in MX, e.g. mail.example.com
-	ServerIPv4 string
-	ServerIPv6 string
-	WebmailURL string // https://webmail.example.com
-	Selector   string // DKIM selector
+	StateDir     string // sqlite state, DKIM keys, export db
+	MailRoot     string // /var/mail/vhosts
+	Hostname     string // mail host used in MX, e.g. mail.example.com
+	ServerIPv4   string
+	ServerIPv6   string
+	WebmailURL   string   // https://webmail.example.com
+	WebmailAllow []string // when not empty only these addresses can open webmail
+	Selector     string   // DKIM selector
 }
 
 type Domain struct {
@@ -491,19 +492,20 @@ func (m *Manager) ConsumeSSO(token string) (string, error) {
 // ---- settings ----
 
 type Settings struct {
-	Hostname   string `json:"hostname"`
-	ServerIPv4 string `json:"server_ipv4"`
-	ServerIPv6 string `json:"server_ipv6"`
-	WebmailURL string `json:"webmail_url"`
-	PHPSocket  string `json:"php_socket"`
-	Installed  bool   `json:"installed"`
+	Hostname     string   `json:"hostname"`
+	ServerIPv4   string   `json:"server_ipv4"`
+	ServerIPv6   string   `json:"server_ipv6"`
+	WebmailURL   string   `json:"webmail_url"`
+	WebmailAllow []string `json:"webmail_allow_ips"`
+	PHPSocket    string   `json:"php_socket"`
+	Installed    bool     `json:"installed"`
 }
 
 func (m *Manager) Settings() Settings {
 	m.mu.Lock()
 	defer m.mu.Unlock()
 	return Settings{Hostname: m.cfg.Hostname, ServerIPv4: m.cfg.ServerIPv4, ServerIPv6: m.cfg.ServerIPv6,
-		WebmailURL: m.cfg.WebmailURL, PHPSocket: m.phpSocket(), Installed: m.Installed()}
+		WebmailURL: m.cfg.WebmailURL, WebmailAllow: append([]string{}, m.cfg.WebmailAllow...), PHPSocket: m.phpSocket(), Installed: m.Installed()}
 }
 
 func (m *Manager) phpSocket() string {
@@ -539,6 +541,7 @@ func (m *Manager) SetSettings(s Settings) error {
 	defer m.mu.Unlock()
 	m.cfg.Hostname, m.cfg.ServerIPv4, m.cfg.ServerIPv6, m.cfg.WebmailURL = s.Hostname, s.ServerIPv4, s.ServerIPv6, strings.TrimRight(s.WebmailURL, "/")
 	m.PHPSocket = s.PHPSocket
+	s.WebmailAllow = m.cfg.WebmailAllow // the access list has its own call
 	b, _ := json.Marshal(s)
 	return os.WriteFile(filepath.Join(m.cfg.StateDir, "settings.json"), b, 0o600)
 }
@@ -551,5 +554,36 @@ func (m *Manager) loadSettings() {
 	var s Settings
 	if json.Unmarshal(b, &s) == nil {
 		m.cfg.Hostname, m.cfg.ServerIPv4, m.cfg.ServerIPv6, m.cfg.WebmailURL, m.PHPSocket = s.Hostname, s.ServerIPv4, s.ServerIPv6, s.WebmailURL, s.PHPSocket
+		m.cfg.WebmailAllow = s.WebmailAllow
 	}
+}
+
+// SetWebmailAllow restricts webmail to the given addresses (an empty list opens it to everyone) and reloads nginx.
+// A vhost nginx refuses is rolled back.
+func (m *Manager) SetWebmailAllow(ips []string) error {
+	list, err := system.NormalizeIPs(ips)
+	if err != nil {
+		return fmt.Errorf("%w: %v", ErrInvalid, err)
+	}
+	m.mu.Lock()
+	defer m.mu.Unlock()
+	old := m.cfg.WebmailAllow
+	m.cfg.WebmailAllow = list
+	rollback := func() { m.cfg.WebmailAllow = old; _ = m.writeWebmailVhost() }
+	if m.Installed() {
+		if err := m.writeWebmailVhost(); err != nil {
+			rollback()
+			return err
+		}
+		if err := m.run.Run("nginx", "-t"); err != nil {
+			rollback()
+			return err
+		}
+		if err := m.run.Run("systemctl", "reload", "nginx"); err != nil {
+			return err
+		}
+	}
+	b, _ := json.Marshal(Settings{Hostname: m.cfg.Hostname, ServerIPv4: m.cfg.ServerIPv4, ServerIPv6: m.cfg.ServerIPv6,
+		WebmailURL: m.cfg.WebmailURL, WebmailAllow: list, PHPSocket: m.PHPSocket})
+	return os.WriteFile(filepath.Join(m.cfg.StateDir, "settings.json"), b, 0o600)
 }

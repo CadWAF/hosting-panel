@@ -20,6 +20,12 @@ class MailClient extends ServiceClient
         return $this->call('PUT', '/v1/settings', $s);
     }
 
+    /** @param string[] $ips */
+    public function setWebmailAccess(array $ips): array
+    {
+        return $this->call('PUT', '/v1/webmail-access', ['ips' => array_values($ips)]);
+    }
+
     public function install(): array
     {
         return $this->call('POST', '/v1/install');

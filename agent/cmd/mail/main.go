@@ -144,6 +144,16 @@ func handler(m *mail.Manager, tm *tasks.Manager) http.Handler {
 		err := m.SetSettings(s)
 		data(w, 200, m.Settings(), err)
 	})
+	mux.HandleFunc("PUT /v1/webmail-access", func(w http.ResponseWriter, r *http.Request) {
+		var in struct {
+			IPs []string `json:"ips"`
+		}
+		if !body(w, r, &in) {
+			return
+		}
+		err := m.SetWebmailAllow(in.IPs)
+		data(w, 200, m.Settings(), err)
+	})
 	mux.HandleFunc("POST /v1/install", func(w http.ResponseWriter, r *http.Request) {
 		t, err := m.InstallStack(tm, m.Settings().PHPSocket)
 		data(w, 202, t, err)

@@ -126,6 +126,19 @@ $hp_sso = [
 // It has its own directory: the shared /run/hostingpanel is closed to the web server on purpose.
 const SSOSocket = "/run/hostingpanel-sso/mail-sso.sock"
 
+// webmailAccess renders the allow list: only the listed addresses reach webmail, everyone else gets 403.
+func (m *Manager) webmailAccess() string {
+	if len(m.cfg.WebmailAllow) == 0 {
+		return ""
+	}
+	var b strings.Builder
+	for _, ip := range m.cfg.WebmailAllow {
+		b.WriteString("    allow " + ip + ";\n")
+	}
+	b.WriteString("    deny all;\n")
+	return b.String()
+}
+
 func (m *Manager) webmailVhost(phpSocket string) string {
 	host := m.webmailHost()
 	body := fmt.Sprintf(`    root /usr/share/roundcube;
@@ -137,8 +150,8 @@ func (m *Manager) webmailVhost(phpSocket string) string {
         fastcgi_pass unix:%s;
     }
     location ~ ^/(config|temp|logs|SQL|bin|vendor)/ { deny all; }
-`, phpSocket)
-	acme := "    location ^~ /.well-known/acme-challenge/ { root " + acmeWebroot + "; default_type text/plain; }\n"
+%s`, phpSocket, m.webmailAccess())
+	acme := "    location ^~ /.well-known/acme-challenge/ { root " + acmeWebroot + "; default_type text/plain; allow all; }\n"
 	if !hasCert(host) {
 		return fmt.Sprintf("# managed by hostingpanel mail service\nserver {\n    listen 80;\n    listen [::]:80;\n    server_name %s;\n%s%s}\n", host, acme, body)
 	}
