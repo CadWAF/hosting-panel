@@ -4,7 +4,7 @@
   {
    "key": "valheim",
    "name": "Valheim",
-   "sort": 10,
+   "sort": 20,
    "category": {
     "name": "Survival & Sandbox",
     "names": {
@@ -75,7 +75,7 @@
   {
    "key": "vrising",
    "name": "V Rising",
-   "sort": 20,
+   "sort": 21,
    "category": {
     "name": "Survival & Sandbox",
     "names": {
@@ -147,7 +147,7 @@
   {
    "key": "asa",
    "name": "ARK: Survival Ascended",
-   "sort": 30,
+   "sort": 22,
    "category": {
     "name": "Survival & Sandbox",
     "names": {
@@ -223,7 +223,7 @@
   {
    "key": "abiotic",
    "name": "Abiotic Factor",
-   "sort": 40,
+   "sort": 23,
    "category": {
     "name": "Survival & Sandbox",
     "names": {
@@ -292,7 +292,7 @@
   {
    "key": "soulmask",
    "name": "Soulmask",
-   "sort": 50,
+   "sort": 24,
    "category": {
     "name": "Survival & Sandbox",
     "names": {
@@ -362,7 +362,7 @@
   {
    "key": "icarus",
    "name": "Icarus",
-   "sort": 60,
+   "sort": 25,
    "category": {
     "name": "Survival & Sandbox",
     "names": {
@@ -431,7 +431,7 @@
   {
    "key": "theforest",
    "name": "The Forest",
-   "sort": 70,
+   "sort": 26,
    "category": {
     "name": "Survival & Sandbox",
     "names": {
@@ -501,7 +501,7 @@
   {
    "key": "dst",
    "name": "Don't Starve Together",
-   "sort": 80,
+   "sort": 27,
    "category": {
     "name": "Survival & Sandbox",
     "names": {
@@ -569,7 +569,7 @@
   {
    "key": "corekeeper",
    "name": "Core Keeper",
-   "sort": 90,
+   "sort": 28,
    "category": {
     "name": "Survival & Sandbox",
     "names": {
@@ -637,7 +637,7 @@
   {
    "key": "eco",
    "name": "Eco",
-   "sort": 100,
+   "sort": 29,
    "category": {
     "name": "Survival & Sandbox",
     "names": {
@@ -707,7 +707,7 @@
   {
    "key": "empyrion",
    "name": "Empyrion: Galactic Survival",
-   "sort": 110,
+   "sort": 30,
    "category": {
     "name": "Survival & Sandbox",
     "names": {
@@ -776,7 +776,7 @@
   {
    "key": "vintagestory",
    "name": "Vintage Story",
-   "sort": 120,
+   "sort": 31,
    "category": {
     "name": "Survival & Sandbox",
     "names": {
@@ -844,7 +844,7 @@
   {
    "key": "stationeers",
    "name": "Stationeers",
-   "sort": 130,
+   "sort": 32,
    "category": {
     "name": "Survival & Sandbox",
     "names": {
@@ -915,7 +915,7 @@
   {
    "key": "vein",
    "name": "VEIN",
-   "sort": 140,
+   "sort": 33,
    "category": {
     "name": "Survival & Sandbox",
     "names": {
@@ -984,7 +984,7 @@
   {
    "key": "nightingale",
    "name": "Nightingale",
-   "sort": 150,
+   "sort": 34,
    "category": {
     "name": "Survival & Sandbox",
     "names": {
@@ -1052,7 +1052,7 @@
   {
    "key": "windrose",
    "name": "Windrose",
-   "sort": 160,
+   "sort": 35,
    "category": {
     "name": "Survival & Sandbox",
     "names": {
@@ -1121,7 +1121,7 @@
   {
    "key": "starrupture",
    "name": "StarRupture",
-   "sort": 170,
+   "sort": 36,
    "category": {
     "name": "Survival & Sandbox",
     "names": {
@@ -1190,7 +1190,7 @@
   {
    "key": "dragonwilds",
    "name": "RuneScape: Dragonwilds",
-   "sort": 180,
+   "sort": 37,
    "category": {
     "name": "Survival & Sandbox",
     "names": {
@@ -1258,7 +1258,7 @@
   {
    "key": "terraria",
    "name": "Terraria (vanilla / tShock / tModLoader)",
-   "sort": 190,
+   "sort": 38,
    "category": {
     "name": "Survival & Sandbox",
     "names": {
@@ -1329,7 +1329,7 @@
   {
    "key": "factorio",
    "name": "Factorio",
-   "sort": 200,
+   "sort": 39,
    "category": {
     "name": "Survival & Sandbox",
     "names": {
@@ -1398,7 +1398,7 @@
   {
    "key": "necesse",
    "name": "Necesse",
-   "sort": 210,
+   "sort": 40,
    "category": {
     "name": "Survival & Sandbox",
     "names": {
@@ -1466,7 +1466,7 @@
   {
    "key": "hurtworld",
    "name": "Hurtworld",
-   "sort": 220,
+   "sort": 41,
    "category": {
     "name": "Survival & Sandbox",
     "names": {
@@ -1535,7 +1535,7 @@
   {
    "key": "smalland",
    "name": "Smalland: Survive the Wilds",
-   "sort": 230,
+   "sort": 42,
    "category": {
     "name": "Survival & Sandbox",
     "names": {
@@ -1603,7 +1603,7 @@
   {
    "key": "myth",
    "name": "Myth of Empires",
-   "sort": 240,
+   "sort": 43,
    "category": {
     "name": "Survival & Sandbox",
     "names": {
@@ -1673,7 +1673,7 @@
   {
    "key": "wurm",
    "name": "Wurm Unlimited",
-   "sort": 250,
+   "sort": 44,
    "category": {
     "name": "Survival & Sandbox",
     "names": {
@@ -1742,7 +1742,7 @@
   {
    "key": "risingworld",
    "name": "Rising World",
-   "sort": 260,
+   "sort": 45,
    "category": {
     "name": "Survival & Sandbox",
     "names": {
@@ -1813,7 +1813,7 @@
   {
    "key": "starmade",
    "name": "StarMade",
-   "sort": 270,
+   "sort": 46,
    "category": {
     "name": "Survival & Sandbox",
     "names": {
@@ -1881,7 +1881,7 @@
   {
    "key": "subnautica",
    "name": "Subnautica (Nitrox)",
-   "sort": 280,
+   "sort": 47,
    "category": {
     "name": "Survival & Sandbox",
     "names": {
@@ -1949,7 +1949,7 @@
   {
    "key": "brickadia",
    "name": "Brickadia",
-   "sort": 290,
+   "sort": 48,
    "category": {
     "name": "Survival & Sandbox",
     "names": {
@@ -2017,7 +2017,7 @@
   {
    "key": "spacestation14",
    "name": "Space Station 14",
-   "sort": 300,
+   "sort": 49,
    "category": {
     "name": "Survival & Sandbox",
     "names": {
@@ -2085,7 +2085,7 @@
   {
    "key": "veloren",
    "name": "Veloren",
-   "sort": 310,
+   "sort": 50,
    "category": {
     "name": "Survival & Sandbox",
     "names": {
@@ -2154,7 +2154,7 @@
   {
    "key": "starbound",
    "name": "Starbound",
-   "sort": 320,
+   "sort": 51,
    "category": {
     "name": "Survival & Sandbox",
     "names": {
@@ -2222,7 +2222,7 @@
   {
    "key": "mindustry",
    "name": "Mindustry",
-   "sort": 330,
+   "sort": 52,
    "category": {
     "name": "Survival & Sandbox",
     "names": {
@@ -2290,7 +2290,7 @@
   {
    "key": "cryofall",
    "name": "CryoFall",
-   "sort": 340,
+   "sort": 53,
    "category": {
     "name": "Survival & Sandbox",
     "names": {
@@ -2358,7 +2358,7 @@
   {
    "key": "mordhau",
    "name": "Mordhau",
-   "sort": 350,
+   "sort": 54,
    "category": {
     "name": "Shooters",
     "names": {
@@ -2428,7 +2428,7 @@
   {
    "key": "insurgency",
    "name": "Insurgency (2014)",
-   "sort": 360,
+   "sort": 55,
    "category": {
     "name": "Shooters",
     "names": {
@@ -2496,7 +2496,7 @@
   {
    "key": "sandstorm",
    "name": "Insurgency: Sandstorm",
-   "sort": 370,
+   "sort": 56,
    "category": {
     "name": "Shooters",
     "names": {
@@ -2565,7 +2565,7 @@
   {
    "key": "postscriptum",
    "name": "Post Scriptum",
-   "sort": 380,
+   "sort": 57,
    "category": {
     "name": "Shooters",
     "names": {
@@ -2635,7 +2635,7 @@
   {
    "key": "blackmesa",
    "name": "Black Mesa",
-   "sort": 390,
+   "sort": 58,
    "category": {
     "name": "Shooters",
     "names": {
@@ -2703,7 +2703,7 @@
   {
    "key": "nmrih",
    "name": "No More Room in Hell",
-   "sort": 400,
+   "sort": 59,
    "category": {
     "name": "Shooters",
     "names": {
@@ -2771,7 +2771,7 @@
   {
    "key": "l4d1",
    "name": "Left 4 Dead",
-   "sort": 410,
+   "sort": 60,
    "category": {
     "name": "Shooters",
     "names": {
@@ -2839,7 +2839,7 @@
   {
    "key": "fof",
    "name": "Fistful of Frags",
-   "sort": 420,
+   "sort": 61,
    "category": {
     "name": "Shooters",
     "names": {
@@ -2907,7 +2907,7 @@
   {
    "key": "quakelive",
    "name": "Quake Live",
-   "sort": 430,
+   "sort": 62,
    "category": {
     "name": "Shooters",
     "names": {
@@ -2975,7 +2975,7 @@
   {
    "key": "xonotic",
    "name": "Xonotic",
-   "sort": 440,
+   "sort": 63,
    "category": {
     "name": "Shooters",
     "names": {
@@ -3043,7 +3043,7 @@
   {
    "key": "urbanterror",
    "name": "Urban Terror",
-   "sort": 450,
+   "sort": 64,
    "category": {
     "name": "Shooters",
     "names": {
@@ -3111,7 +3111,7 @@
   {
    "key": "openarena",
    "name": "OpenArena",
-   "sort": 460,
+   "sort": 65,
    "category": {
     "name": "Shooters",
     "names": {
@@ -3179,7 +3179,7 @@
   {
    "key": "assaultcube",
    "name": "AssaultCube",
-   "sort": 470,
+   "sort": 66,
    "category": {
     "name": "Shooters",
     "names": {
@@ -3249,7 +3249,7 @@
   {
    "key": "mohaa",
    "name": "Medal of Honor: Allied Assault",
-   "sort": 480,
+   "sort": 67,
    "category": {
     "name": "Shooters",
     "names": {
@@ -3317,7 +3317,7 @@
   {
    "key": "scpsl",
    "name": "SCP: Secret Laboratory",
-   "sort": 490,
+   "sort": 68,
    "category": {
     "name": "Shooters",
     "names": {
@@ -3387,7 +3387,7 @@
   {
    "key": "pavlov",
    "name": "Pavlov VR",
-   "sort": 500,
+   "sort": 69,
    "category": {
     "name": "Shooters",
     "names": {
@@ -3456,7 +3456,7 @@
   {
    "key": "groundbranch",
    "name": "Ground Branch",
-   "sort": 510,
+   "sort": 70,
    "category": {
     "name": "Shooters",
     "names": {
@@ -3525,7 +3525,7 @@
   {
    "key": "harshdoorstop",
    "name": "Operation: Harsh Doorstop",
-   "sort": 520,
+   "sort": 71,
    "category": {
     "name": "Shooters",
     "names": {
@@ -3595,7 +3595,7 @@
   {
    "key": "battalion",
    "name": "BATTALION: Legacy",
-   "sort": 530,
+   "sort": 72,
    "category": {
     "name": "Shooters",
     "names": {
@@ -3664,7 +3664,7 @@
   {
    "key": "thefront",
    "name": "The Front",
-   "sort": 540,
+   "sort": 73,
    "category": {
     "name": "Shooters",
     "names": {
@@ -3735,7 +3735,7 @@
   {
    "key": "banana",
    "name": "Banana Shooter",
-   "sort": 550,
+   "sort": 74,
    "category": {
     "name": "Shooters",
     "names": {
@@ -3803,7 +3803,7 @@
   {
    "key": "tower",
    "name": "Tower Unite",
-   "sort": 560,
+   "sort": 75,
    "category": {
     "name": "Co-op & Indie",
     "names": {
@@ -3872,7 +3872,7 @@
   {
    "key": "beammp",
    "name": "BeamNG: BeamMP",
-   "sort": 570,
+   "sort": 76,
    "category": {
     "name": "Racing & Sim",
     "names": {
@@ -3940,7 +3940,7 @@
   {
    "key": "wreckfest",
    "name": "Wreckfest",
-   "sort": 580,
+   "sort": 77,
    "category": {
     "name": "Racing & Sim",
     "names": {
@@ -4010,7 +4010,7 @@
   {
    "key": "wreckfest2",
    "name": "Wreckfest 2",
-   "sort": 590,
+   "sort": 78,
    "category": {
     "name": "Racing & Sim",
     "names": {
@@ -4078,7 +4078,7 @@
   {
    "key": "trucks",
    "name": "ETS2 / ATS Convoy",
-   "sort": 600,
+   "sort": 79,
    "category": {
     "name": "Racing & Sim",
     "names": {
@@ -4149,7 +4149,7 @@
   {
    "key": "trackmania",
    "name": "Trackmania (2020)",
-   "sort": 610,
+   "sort": 80,
    "category": {
     "name": "Racing & Sim",
     "names": {
@@ -4218,7 +4218,7 @@
   {
    "key": "stormworks",
    "name": "Stormworks",
-   "sort": 620,
+   "sort": 81,
    "category": {
     "name": "Racing & Sim",
     "names": {
@@ -4286,7 +4286,7 @@
   {
    "key": "openttd",
    "name": "OpenTTD",
-   "sort": 630,
+   "sort": 82,
    "category": {
     "name": "Strategy & Arcade",
     "names": {
@@ -4354,7 +4354,7 @@
   {
    "key": "teeworlds",
    "name": "Teeworlds / DDNet / DDRace",
-   "sort": 640,
+   "sort": 83,
    "category": {
     "name": "Strategy & Arcade",
     "names": {
@@ -4425,7 +4425,7 @@
   {
    "key": "soldat",
    "name": "Soldat",
-   "sort": 650,
+   "sort": 84,
    "category": {
     "name": "Strategy & Arcade",
     "names": {
@@ -4493,7 +4493,7 @@
   {
    "key": "bannerlord",
    "name": "Mount & Blade II: Bannerlord",
-   "sort": 660,
+   "sort": 85,
    "category": {
     "name": "Shooters",
     "names": {
@@ -4561,7 +4561,7 @@
   {
    "key": "isle",
    "name": "The Isle: Evrima",
-   "sort": 670,
+   "sort": 86,
    "category": {
     "name": "Survival & Sandbox",
     "names": {
@@ -4631,7 +4631,7 @@
   {
    "key": "pot",
    "name": "Path of Titans",
-   "sort": 680,
+   "sort": 87,
    "category": {
     "name": "Survival & Sandbox",
     "names": {
@@ -4701,7 +4701,7 @@
   {
    "key": "impostor",
    "name": "Among Us (Impostor)",
-   "sort": 690,
+   "sort": 88,
    "category": {
     "name": "Co-op & Indie",
     "names": {

@@ -69,7 +69,7 @@ for i, gm in enumerate(D.G):
     t = BT.tariffs(gm)
     cores = [x["cores"] for x in t]; rams = [x["ram"] for x in t]; disks = [x["disk"] for x in t]
     games.append({
-        "key": gm["key"], "name": gm["name"], "sort": (len(games) + 1) * 10,
+        "key": gm["key"], "name": gm["name"], "sort": 20 + len(games),  # after the games that are sold already; the column is small (max ~250)
         "category": {"name": gm["cat"], "names": {l: TR.CATS[gm["cat"]][i2] for i2, l in enumerate(TR.LANGS)}},
         "description": dict(zip(TR.LANGS, TR.T[gm["key"]])),
         "nest": egg["nest"], "egg": egg["name"], "other_eggs": [e["name"] for e in eggs if e is not egg],
