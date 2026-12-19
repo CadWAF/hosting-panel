@@ -1,0 +1,1803 @@
+{
+ "version": 1,
+ "games": [
+  {
+   "key": "valheim",
+   "name": "Valheim",
+   "category": "Survival & Sandbox",
+   "egg": "Valheim",
+   "nest": "Survival & Sandbox",
+   "notes_from_research": "2456-2458/udp",
+   "allocations_per_server": [
+    {
+     "variable": "SERVER_PORT",
+     "role": "game",
+     "default": 2456,
+     "protocol": "udp",
+     "own_allocation": true,
+     "billing_range": "2456-2555"
+    }
+   ],
+   "hints": [
+    "the game uses a CONTIGUOUS block of ports starting at the game port: 2456-2458",
+    "derived by the test: {\"query\": \"SERVER_PORT+1\"}"
+   ],
+   "probe": "a2s"
+  },
+  {
+   "key": "vrising",
+   "name": "V Rising",
+   "category": "Survival & Sandbox",
+   "egg": "V Rising",
+   "nest": "Survival & Sandbox",
+   "notes_from_research": "9876-9877/udp",
+   "allocations_per_server": [
+    {
+     "variable": "SERVER_PORT",
+     "role": "game",
+     "default": 9876,
+     "protocol": "udp",
+     "own_allocation": true,
+     "billing_range": "9876-9975"
+    },
+    {
+     "variable": "VR_QUERY_PORT",
+     "role": "query",
+     "default": 9877,
+     "protocol": "udp",
+     "own_allocation": true,
+     "billing_range": "9977-10076",
+     "description": "UDP port for Steam server list features."
+    },
+    {
+     "variable": "VR_RCON_PORT",
+     "role": "rcon",
+     "default": 25575,
+     "protocol": "tcp",
+     "own_allocation": true,
+     "billing_range": "25575-25674",
+     "description": "TCP Port used to connect to RCON. Must be allocated to the server for RCON to work."
+    }
+   ],
+   "hints": [
+    "the game uses a CONTIGUOUS block of ports starting at the game port: 9876-9877"
+   ],
+   "probe": "a2s"
+  },
+  {
+   "key": "asa",
+   "name": "ARK: Survival Ascended",
+   "category": "Survival & Sandbox",
+   "egg": "ARK: Survival Ascended",
+   "nest": "Survival & Sandbox",
+   "notes_from_research": "7777/udp, 27020/tcp (RCON)",
+   "allocations_per_server": [
+    {
+     "variable": "SERVER_PORT",
+     "role": "game",
+     "default": 7777,
+     "protocol": "udp",
+     "own_allocation": true,
+     "billing_range": "7777-7876"
+    },
+    {
+     "variable": "RCON_PORT",
+     "role": "rcon",
+     "default": 37015,
+     "protocol": "udp+tcp (unknown, check)",
+     "own_allocation": true,
+     "billing_range": "37015-37114",
+     "description": "required for console commands and proper server shutdown (saveworld/exit), doesn't have to be open to the public"
+    }
+   ],
+   "hints": [],
+   "probe": "listen"
+  },
+  {
+   "key": "abiotic",
+   "name": "Abiotic Factor",
+   "category": "Survival & Sandbox",
+   "egg": "Abiotic Factor",
+   "nest": "Survival & Sandbox",
+   "notes_from_research": "7777/udp, 27015/udp",
+   "allocations_per_server": [
+    {
+     "variable": "SERVER_PORT",
+     "role": "game",
+     "default": 7777,
+     "protocol": "udp",
+     "own_allocation": true,
+     "billing_range": "7777-7876"
+    },
+    {
+     "variable": "QUERY_PORT",
+     "role": "query",
+     "default": 27015,
+     "protocol": "udp",
+     "own_allocation": true,
+     "billing_range": "27015-27114",
+     "description": "Steam query port"
+    }
+   ],
+   "hints": [],
+   "probe": "a2s"
+  },
+  {
+   "key": "soulmask",
+   "name": "Soulmask",
+   "category": "Survival & Sandbox",
+   "egg": "Soulmask",
+   "nest": "Survival & Sandbox",
+   "notes_from_research": "8777/udp, 27015/udp",
+   "allocations_per_server": [
+    {
+     "variable": "SERVER_PORT",
+     "role": "game",
+     "default": 8777,
+     "protocol": "udp",
+     "own_allocation": true,
+     "billing_range": "8777-8876"
+    },
+    {
+     "variable": "QUERY_PORT",
+     "role": "query",
+     "default": 27015,
+     "protocol": "udp",
+     "own_allocation": true,
+     "billing_range": "27015-27114",
+     "description": "Specifies the Steam query port, UDP, needs to be open to the public."
+    },
+    {
+     "variable": "ECHO_PORT",
+     "role": "admin (local use, never public)",
+     "default": 18888,
+     "protocol": "tcp",
+     "own_allocation": true,
+     "billing_range": "18888-18987",
+     "description": "Maintenance port, used for local telnet server maintenance, TCP, does not need to be open."
+    }
+   ],
+   "hints": [],
+   "probe": "a2s"
+  },
+  {
+   "key": "icarus",
+   "name": "Icarus",
+   "category": "Survival & Sandbox",
+   "egg": "Icarus",
+   "nest": "Survival & Sandbox",
+   "notes_from_research": "17777/udp, 27015/udp",
+   "allocations_per_server": [
+    {
+     "variable": "SERVER_PORT",
+     "role": "game",
+     "default": 17777,
+     "protocol": "udp",
+     "own_allocation": true,
+     "billing_range": "17777-17876"
+    },
+    {
+     "variable": "QUERY_PORT",
+     "role": "query",
+     "default": 27015,
+     "protocol": "udp",
+     "own_allocation": true,
+     "billing_range": "27015-27114",
+     "description": "UDP port for Steam server list features."
+    }
+   ],
+   "hints": [],
+   "probe": "a2s"
+  },
+  {
+   "key": "theforest",
+   "name": "The Forest",
+   "category": "Survival & Sandbox",
+   "egg": "The Forest",
+   "nest": "Survival & Sandbox",
+   "notes_from_research": "8766/udp, 27015/udp, 27016/udp",
+   "allocations_per_server": [
+    {
+     "variable": "SERVER_PORT",
+     "role": "game",
+     "default": 8766,
+     "protocol": "udp",
+     "own_allocation": true,
+     "billing_range": "8766-8865"
+    },
+    {
+     "variable": "STEAM_PORT",
+     "role": "steam",
+     "default": 8766,
+     "protocol": "udp",
+     "own_allocation": true,
+     "billing_range": "8866-8965",
+     "description": "Steam port"
+    },
+    {
+     "variable": "QUERY_PORT",
+     "role": "query",
+     "default": 27016,
+     "protocol": "udp",
+     "own_allocation": true,
+     "billing_range": "27016-27115",
+     "description": "Query port, this port is also used for connecting to the server"
+    }
+   ],
+   "hints": [],
+   "probe": "a2s"
+  },
+  {
+   "key": "dst",
+   "name": "Don't Starve Together",
+   "category": "Survival & Sandbox",
+   "egg": "Don't Starve Together",
+   "nest": "Survival & Sandbox",
+   "notes_from_research": "10999/udp (+10998 caves)",
+   "allocations_per_server": [
+    {
+     "variable": "SERVER_PORT",
+     "role": "game",
+     "default": 10999,
+     "protocol": "udp",
+     "own_allocation": true,
+     "billing_range": "10999-11098"
+    }
+   ],
+   "hints": [
+    "the notes mention extra/derived ports: '10999/udp (+10998 caves)'"
+   ],
+   "probe": "listen"
+  },
+  {
+   "key": "corekeeper",
+   "name": "Core Keeper",
+   "category": "Survival & Sandbox",
+   "egg": "Core Keeper",
+   "nest": "Survival & Sandbox",
+   "notes_from_research": "UDP via Steam Datagram / direct",
+   "allocations_per_server": [
+    {
+     "variable": "SERVER_PORT",
+     "role": "game",
+     "default": null,
+     "protocol": "udp (check)",
+     "own_allocation": true,
+     "billing_range": "27015-27114"
+    }
+   ],
+   "hints": [
+    "no fixed port in the notes (UDP via Steam Datagram / direct): the game port is whatever the allocation gives"
+   ],
+   "probe": "log"
+  },
+  {
+   "key": "eco",
+   "name": "Eco",
+   "category": "Survival & Sandbox",
+   "egg": "Eco",
+   "nest": "Survival & Sandbox",
+   "notes_from_research": "3000/udp, 3001/tcp, 3001/udp",
+   "allocations_per_server": [
+    {
+     "variable": "SERVER_PORT",
+     "role": "game",
+     "default": 3000,
+     "protocol": "udp",
+     "own_allocation": true,
+     "billing_range": "3000-3099"
+    },
+    {
+     "variable": "WEB_PORT",
+     "role": "web",
+     "default": null,
+     "protocol": "udp+tcp (unknown, check)",
+     "own_allocation": true,
+     "billing_range": "3101-3200",
+     "description": "Port for the Webserver"
+    },
+    {
+     "variable": "RCON_PORT",
+     "role": "rcon",
+     "default": null,
+     "protocol": "udp+tcp (unknown, check)",
+     "own_allocation": true,
+     "billing_range": "3201-3300",
+     "description": ""
+    }
+   ],
+   "hints": [],
+   "probe": "tcp"
+  },
+  {
+   "key": "empyrion",
+   "name": "Empyrion: Galactic Survival",
+   "category": "Survival & Sandbox",
+   "egg": "Empyrion: Galactic Survival",
+   "nest": "Survival & Sandbox",
+   "notes_from_research": "30000/udp+",
+   "allocations_per_server": [
+    {
+     "variable": "SERVER_PORT",
+     "role": "game",
+     "default": 30000,
+     "protocol": "udp",
+     "own_allocation": true,
+     "billing_range": "30000-30099"
+    },
+    {
+     "variable": "TELNET_PORT",
+     "role": "admin (local use, never public)",
+     "default": 30004,
+     "protocol": "udp+tcp (unknown, check)",
+     "own_allocation": true,
+     "billing_range": "30104-30203",
+     "description": "Telnet Server Port DO NOT EXPOSE THIS TO THE INTERNET."
+    }
+   ],
+   "hints": [
+    "the notes mention extra/derived ports: '30000/udp+'"
+   ],
+   "probe": "listen"
+  },
+  {
+   "key": "vintagestory",
+   "name": "Vintage Story",
+   "category": "Survival & Sandbox",
+   "egg": "Vintage Story",
+   "nest": "Survival & Sandbox",
+   "notes_from_research": "42420/tcp",
+   "allocations_per_server": [
+    {
+     "variable": "SERVER_PORT",
+     "role": "game",
+     "default": 42420,
+     "protocol": "tcp",
+     "own_allocation": true,
+     "billing_range": "42420-42519"
+    }
+   ],
+   "hints": [],
+   "probe": "tcp"
+  },
+  {
+   "key": "stationeers",
+   "name": "Stationeers",
+   "category": "Survival & Sandbox",
+   "egg": "Stationeers",
+   "nest": "Survival & Sandbox",
+   "notes_from_research": "27016/udp, 27500/udp",
+   "allocations_per_server": [
+    {
+     "variable": "SERVER_PORT",
+     "role": "game",
+     "default": 27016,
+     "protocol": "udp",
+     "own_allocation": true,
+     "billing_range": "27016-27115"
+    },
+    {
+     "variable": "UPDATE_PORT",
+     "role": "extra",
+     "default": 27014,
+     "protocol": "udp+tcp (unknown, check)",
+     "own_allocation": true,
+     "billing_range": "27214-27313",
+     "description": ""
+    }
+   ],
+   "hints": [],
+   "probe": "listen"
+  },
+  {
+   "key": "vein",
+   "name": "VEIN",
+   "category": "Survival & Sandbox",
+   "egg": "VEIN",
+   "nest": "Survival & Sandbox",
+   "notes_from_research": "7777/udp, 27015/udp",
+   "allocations_per_server": [
+    {
+     "variable": "SERVER_PORT",
+     "role": "game",
+     "default": 7777,
+     "protocol": "udp",
+     "own_allocation": true,
+     "billing_range": "7777-7876"
+    },
+    {
+     "variable": "QUERY_PORT",
+     "role": "query",
+     "default": 27015,
+     "protocol": "udp",
+     "own_allocation": true,
+     "billing_range": "27015-27114",
+     "description": ""
+    }
+   ],
+   "hints": [],
+   "probe": "a2s"
+  },
+  {
+   "key": "nightingale",
+   "name": "Nightingale",
+   "category": "Survival & Sandbox",
+   "egg": "Nightingale",
+   "nest": "Survival & Sandbox",
+   "notes_from_research": "7777/udp",
+   "allocations_per_server": [
+    {
+     "variable": "SERVER_PORT",
+     "role": "game",
+     "default": 7777,
+     "protocol": "udp",
+     "own_allocation": true,
+     "billing_range": "7777-7876"
+    }
+   ],
+   "hints": [],
+   "probe": "listen"
+  },
+  {
+   "key": "windrose",
+   "name": "Windrose",
+   "category": "Survival & Sandbox",
+   "egg": "Windrose",
+   "nest": "Survival & Sandbox",
+   "notes_from_research": "7777/udp",
+   "allocations_per_server": [
+    {
+     "variable": "SERVER_PORT",
+     "role": "game",
+     "default": 7777,
+     "protocol": "udp",
+     "own_allocation": true,
+     "billing_range": "7777-7876"
+    },
+    {
+     "variable": "DIRECT_CONNECTION_PORT",
+     "role": "extra",
+     "default": 7777,
+     "protocol": "udp",
+     "own_allocation": true,
+     "billing_range": "7877-7976",
+     "description": "TCP/UDP port used when Use Direct Connection is true. Must be open on both protocols. Default 7777. Has no effect when direct connection is "
+    }
+   ],
+   "hints": [],
+   "probe": "listen"
+  },
+  {
+   "key": "starrupture",
+   "name": "StarRupture",
+   "category": "Survival & Sandbox",
+   "egg": "StarRupture",
+   "nest": "Survival & Sandbox",
+   "notes_from_research": "7777/udp",
+   "allocations_per_server": [
+    {
+     "variable": "SERVER_PORT",
+     "role": "game",
+     "default": 7777,
+     "protocol": "udp",
+     "own_allocation": true,
+     "billing_range": "7777-7876"
+    },
+    {
+     "variable": "QUERY_PORT",
+     "role": "query",
+     "default": 27015,
+     "protocol": "udp+tcp (unknown, check)",
+     "own_allocation": true,
+     "billing_range": "27015-27114",
+     "description": "Steam query port for server browser. May not be required for EOS-based servers."
+    }
+   ],
+   "hints": [],
+   "probe": "listen"
+  },
+  {
+   "key": "dragonwilds",
+   "name": "RuneScape: Dragonwilds",
+   "category": "Survival & Sandbox",
+   "egg": "RuneScape: Dragonwilds",
+   "nest": "Survival & Sandbox",
+   "notes_from_research": "7777/udp",
+   "allocations_per_server": [
+    {
+     "variable": "SERVER_PORT",
+     "role": "game",
+     "default": 7777,
+     "protocol": "udp",
+     "own_allocation": true,
+     "billing_range": "7777-7876"
+    }
+   ],
+   "hints": [],
+   "probe": "listen"
+  },
+  {
+   "key": "terraria",
+   "name": "Terraria (vanilla / tShock / tModLoader)",
+   "category": "Survival & Sandbox",
+   "egg": "Terraria Vanilla",
+   "nest": "Survival & Sandbox",
+   "notes_from_research": "7777/tcp",
+   "allocations_per_server": [
+    {
+     "variable": "SERVER_PORT",
+     "role": "game",
+     "default": 7777,
+     "protocol": "tcp",
+     "own_allocation": true,
+     "billing_range": "7777-7876"
+    }
+   ],
+   "hints": [],
+   "probe": "tcp"
+  },
+  {
+   "key": "factorio",
+   "name": "Factorio",
+   "category": "Survival & Sandbox",
+   "egg": "Factorio",
+   "nest": "Survival & Sandbox",
+   "notes_from_research": "34197/udp",
+   "allocations_per_server": [
+    {
+     "variable": "SERVER_PORT",
+     "role": "game",
+     "default": 34197,
+     "protocol": "udp",
+     "own_allocation": true,
+     "billing_range": "34197-34296"
+    },
+    {
+     "variable": "RCON_PORT",
+     "role": "rcon",
+     "default": null,
+     "protocol": "udp+tcp (unknown, check)",
+     "own_allocation": true,
+     "billing_range": "34298-34397",
+     "description": ""
+    }
+   ],
+   "hints": [],
+   "probe": "listen"
+  },
+  {
+   "key": "necesse",
+   "name": "Necesse",
+   "category": "Survival & Sandbox",
+   "egg": "Necesse",
+   "nest": "Survival & Sandbox",
+   "notes_from_research": "14159/udp",
+   "allocations_per_server": [
+    {
+     "variable": "SERVER_PORT",
+     "role": "game",
+     "default": 14159,
+     "protocol": "udp",
+     "own_allocation": true,
+     "billing_range": "14159-14258"
+    }
+   ],
+   "hints": [],
+   "probe": "listen"
+  },
+  {
+   "key": "hurtworld",
+   "name": "Hurtworld",
+   "category": "Survival & Sandbox",
+   "egg": "Hurtworld",
+   "nest": "Survival & Sandbox",
+   "notes_from_research": "12871/udp",
+   "allocations_per_server": [
+    {
+     "variable": "SERVER_PORT",
+     "role": "game",
+     "default": 12871,
+     "protocol": "udp",
+     "own_allocation": true,
+     "billing_range": "12871-12970"
+    },
+    {
+     "variable": "QUERY_PORT",
+     "role": "query",
+     "default": 13871,
+     "protocol": "udp+tcp (unknown, check)",
+     "own_allocation": true,
+     "billing_range": "13871-13970",
+     "description": "Server Query Default Port."
+    }
+   ],
+   "hints": [],
+   "probe": "a2s"
+  },
+  {
+   "key": "smalland",
+   "name": "Smalland: Survive the Wilds",
+   "category": "Survival & Sandbox",
+   "egg": "Smalland: Survive the Wilds",
+   "nest": "Survival & Sandbox",
+   "notes_from_research": "7777/udp",
+   "allocations_per_server": [
+    {
+     "variable": "SERVER_PORT",
+     "role": "game",
+     "default": 7777,
+     "protocol": "udp",
+     "own_allocation": true,
+     "billing_range": "7777-7876"
+    }
+   ],
+   "hints": [],
+   "probe": "listen"
+  },
+  {
+   "key": "myth",
+   "name": "Myth of Empires",
+   "category": "Survival & Sandbox",
+   "egg": "Myth of Empires",
+   "nest": "Survival & Sandbox",
+   "notes_from_research": "12888/udp+",
+   "allocations_per_server": [
+    {
+     "variable": "SERVER_PORT",
+     "role": "game",
+     "default": 12888,
+     "protocol": "udp",
+     "own_allocation": true,
+     "billing_range": "12888-12987"
+    },
+    {
+     "variable": "QUERY_PORT",
+     "role": "query",
+     "default": 12888,
+     "protocol": "udp",
+     "own_allocation": true,
+     "billing_range": "12988-13087",
+     "description": ""
+    },
+    {
+     "variable": "RCON_PORT",
+     "role": "rcon",
+     "default": 13888,
+     "protocol": "udp+tcp (unknown, check)",
+     "own_allocation": true,
+     "billing_range": "13888-13987",
+     "description": ""
+    }
+   ],
+   "hints": [
+    "the notes mention extra/derived ports: '12888/udp+'"
+   ],
+   "probe": "a2s"
+  },
+  {
+   "key": "wurm",
+   "name": "Wurm Unlimited",
+   "category": "Survival & Sandbox",
+   "egg": "Wurm Unlimited",
+   "nest": "Survival & Sandbox",
+   "notes_from_research": "3724/tcp, 27016/udp",
+   "allocations_per_server": [
+    {
+     "variable": "SERVER_PORT",
+     "role": "game",
+     "default": 3724,
+     "protocol": "tcp",
+     "own_allocation": true,
+     "billing_range": "3724-3823"
+    },
+    {
+     "variable": "QUERY_PORT",
+     "role": "query",
+     "default": null,
+     "protocol": "udp",
+     "own_allocation": true,
+     "billing_range": "3825-3924",
+     "description": "Used to set the steam query port (27016-27030 UDP)"
+    }
+   ],
+   "hints": [],
+   "probe": "listen"
+  },
+  {
+   "key": "risingworld",
+   "name": "Rising World",
+   "category": "Survival & Sandbox",
+   "egg": "Rising World Unity",
+   "nest": "Survival & Sandbox",
+   "notes_from_research": "4255/tcp+udp",
+   "allocations_per_server": [
+    {
+     "variable": "SERVER_PORT",
+     "role": "game",
+     "default": 4255,
+     "protocol": "tcp+udp",
+     "own_allocation": true,
+     "billing_range": "4255-4354"
+    },
+    {
+     "variable": "RCON_PORT",
+     "role": "rcon",
+     "default": 4253,
+     "protocol": "udp+tcp (unknown, check)",
+     "own_allocation": true,
+     "billing_range": "4453-4552",
+     "description": "Port used to connect to RCON. Must be allocated to the server for RCON to work."
+    }
+   ],
+   "hints": [],
+   "probe": "tcp"
+  },
+  {
+   "key": "starmade",
+   "name": "StarMade",
+   "category": "Survival & Sandbox",
+   "egg": "starmade",
+   "nest": "Survival & Sandbox",
+   "notes_from_research": "4242/tcp",
+   "allocations_per_server": [
+    {
+     "variable": "SERVER_PORT",
+     "role": "game",
+     "default": 4242,
+     "protocol": "tcp",
+     "own_allocation": true,
+     "billing_range": "4242-4341"
+    }
+   ],
+   "hints": [],
+   "probe": "tcp"
+  },
+  {
+   "key": "subnautica",
+   "name": "Subnautica (Nitrox)",
+   "category": "Survival & Sandbox",
+   "egg": "Subnautica",
+   "nest": "Survival & Sandbox",
+   "notes_from_research": "11000/udp",
+   "allocations_per_server": [
+    {
+     "variable": "SERVER_PORT",
+     "role": "game",
+     "default": 11000,
+     "protocol": "udp",
+     "own_allocation": true,
+     "billing_range": "11000-11099"
+    }
+   ],
+   "hints": [],
+   "probe": "listen"
+  },
+  {
+   "key": "brickadia",
+   "name": "Brickadia",
+   "category": "Survival & Sandbox",
+   "egg": "Brickadia",
+   "nest": "Survival & Sandbox",
+   "notes_from_research": "7777/udp",
+   "allocations_per_server": [
+    {
+     "variable": "SERVER_PORT",
+     "role": "game",
+     "default": 7777,
+     "protocol": "udp",
+     "own_allocation": true,
+     "billing_range": "7777-7876"
+    }
+   ],
+   "hints": [],
+   "probe": "listen"
+  },
+  {
+   "key": "spacestation14",
+   "name": "Space Station 14",
+   "category": "Survival & Sandbox",
+   "egg": "Space Station 14",
+   "nest": "Survival & Sandbox",
+   "notes_from_research": "1212/tcp+udp",
+   "allocations_per_server": [
+    {
+     "variable": "SERVER_PORT",
+     "role": "game",
+     "default": 1212,
+     "protocol": "tcp+udp",
+     "own_allocation": true,
+     "billing_range": "1212-1311"
+    }
+   ],
+   "hints": [],
+   "probe": "tcp"
+  },
+  {
+   "key": "veloren",
+   "name": "Veloren",
+   "category": "Survival & Sandbox",
+   "egg": "Veloren",
+   "nest": "Survival & Sandbox",
+   "notes_from_research": "14004/tcp+udp",
+   "allocations_per_server": [
+    {
+     "variable": "SERVER_PORT",
+     "role": "game",
+     "default": 14004,
+     "protocol": "tcp+udp",
+     "own_allocation": true,
+     "billing_range": "14004-14103"
+    },
+    {
+     "variable": "METRICS_PORT",
+     "role": "extra",
+     "default": 14005,
+     "protocol": "udp+tcp (unknown, check)",
+     "own_allocation": true,
+     "billing_range": "14105-14204",
+     "description": "Game port +1"
+    }
+   ],
+   "hints": [],
+   "probe": "tcp"
+  },
+  {
+   "key": "starbound",
+   "name": "Starbound",
+   "category": "Survival & Sandbox",
+   "egg": "Starbound",
+   "nest": "Survival & Sandbox",
+   "notes_from_research": "21025/tcp",
+   "allocations_per_server": [
+    {
+     "variable": "SERVER_PORT",
+     "role": "game",
+     "default": 21025,
+     "protocol": "tcp",
+     "own_allocation": true,
+     "billing_range": "21025-21124"
+    }
+   ],
+   "hints": [],
+   "probe": "tcp"
+  },
+  {
+   "key": "mindustry",
+   "name": "Mindustry",
+   "category": "Survival & Sandbox",
+   "egg": "Mindustry",
+   "nest": "Survival & Sandbox",
+   "notes_from_research": "6567/tcp+udp",
+   "allocations_per_server": [
+    {
+     "variable": "SERVER_PORT",
+     "role": "game",
+     "default": 6567,
+     "protocol": "tcp+udp",
+     "own_allocation": true,
+     "billing_range": "6567-6666"
+    }
+   ],
+   "hints": [],
+   "probe": "tcp"
+  },
+  {
+   "key": "cryofall",
+   "name": "CryoFall",
+   "category": "Survival & Sandbox",
+   "egg": "CryoFall",
+   "nest": "Survival & Sandbox",
+   "notes_from_research": "6000/udp",
+   "allocations_per_server": [
+    {
+     "variable": "SERVER_PORT",
+     "role": "game",
+     "default": 6000,
+     "protocol": "udp",
+     "own_allocation": true,
+     "billing_range": "6000-6099"
+    }
+   ],
+   "hints": [],
+   "probe": "listen"
+  },
+  {
+   "key": "mordhau",
+   "name": "Mordhau",
+   "category": "Shooters",
+   "egg": "Mordhau Wine",
+   "nest": "Shooters",
+   "notes_from_research": "7777/udp, 15000/udp",
+   "allocations_per_server": [
+    {
+     "variable": "SERVER_PORT",
+     "role": "game",
+     "default": 7777,
+     "protocol": "udp",
+     "own_allocation": true,
+     "billing_range": "7777-7876"
+    },
+    {
+     "variable": "QUERY_PORT",
+     "role": "query",
+     "default": 27015,
+     "protocol": "udp+tcp (unknown, check)",
+     "own_allocation": true,
+     "billing_range": "27015-27114",
+     "description": ""
+    },
+    {
+     "variable": "BEACON_PORT",
+     "role": "beacon",
+     "default": 15000,
+     "protocol": "udp",
+     "own_allocation": true,
+     "billing_range": "15000-15099",
+     "description": "Mordhau Beacon Port"
+    }
+   ],
+   "hints": [],
+   "probe": "a2s"
+  },
+  {
+   "key": "insurgency",
+   "name": "Insurgency (2014)",
+   "category": "Shooters",
+   "egg": "Insurgency",
+   "nest": "Shooters",
+   "notes_from_research": "27015/udp",
+   "allocations_per_server": [
+    {
+     "variable": "SERVER_PORT",
+     "role": "game",
+     "default": 27015,
+     "protocol": "udp",
+     "own_allocation": true,
+     "billing_range": "27015-27114"
+    }
+   ],
+   "hints": [],
+   "probe": "a2s"
+  },
+  {
+   "key": "sandstorm",
+   "name": "Insurgency: Sandstorm",
+   "category": "Shooters",
+   "egg": "Insurgency: Sandstorm",
+   "nest": "Shooters",
+   "notes_from_research": "27102/udp, 27131/udp",
+   "allocations_per_server": [
+    {
+     "variable": "SERVER_PORT",
+     "role": "game",
+     "default": 27102,
+     "protocol": "udp",
+     "own_allocation": true,
+     "billing_range": "27102-27201"
+    },
+    {
+     "variable": "QUERY_PORT",
+     "role": "query",
+     "default": 27131,
+     "protocol": "udp",
+     "own_allocation": true,
+     "billing_range": "27231-27330",
+     "description": "Query port for your Insurgency server."
+    }
+   ],
+   "hints": [],
+   "probe": "a2s"
+  },
+  {
+   "key": "postscriptum",
+   "name": "Post Scriptum",
+   "category": "Shooters",
+   "egg": "Post Scriptum",
+   "nest": "Shooters",
+   "notes_from_research": "10037/udp, 7787/udp",
+   "allocations_per_server": [
+    {
+     "variable": "SERVER_PORT",
+     "role": "game",
+     "default": 10037,
+     "protocol": "udp",
+     "own_allocation": true,
+     "billing_range": "10037-10136"
+    },
+    {
+     "variable": "QUERY_PORT",
+     "role": "query",
+     "default": 10037,
+     "protocol": "udp",
+     "own_allocation": true,
+     "billing_range": "10137-10236",
+     "description": "Server Query port"
+    },
+    {
+     "variable": "RCON_PORT",
+     "role": "rcon",
+     "default": 21114,
+     "protocol": "udp+tcp (unknown, check)",
+     "own_allocation": true,
+     "billing_range": "21114-21213",
+     "description": "Port used for RCON connections"
+    }
+   ],
+   "hints": [],
+   "probe": "a2s"
+  },
+  {
+   "key": "blackmesa",
+   "name": "Black Mesa",
+   "category": "Shooters",
+   "egg": "Black Mesa",
+   "nest": "Shooters",
+   "notes_from_research": "27015/udp",
+   "allocations_per_server": [
+    {
+     "variable": "SERVER_PORT",
+     "role": "game",
+     "default": 27015,
+     "protocol": "udp",
+     "own_allocation": true,
+     "billing_range": "27015-27114"
+    }
+   ],
+   "hints": [],
+   "probe": "a2s"
+  },
+  {
+   "key": "nmrih",
+   "name": "No More Room in Hell",
+   "category": "Shooters",
+   "egg": "nmrih",
+   "nest": "Shooters",
+   "notes_from_research": "27015/udp",
+   "allocations_per_server": [
+    {
+     "variable": "SERVER_PORT",
+     "role": "game",
+     "default": 27015,
+     "protocol": "udp",
+     "own_allocation": true,
+     "billing_range": "27015-27114"
+    }
+   ],
+   "hints": [],
+   "probe": "a2s"
+  },
+  {
+   "key": "l4d1",
+   "name": "Left 4 Dead",
+   "category": "Shooters",
+   "egg": "Left 4 Dead",
+   "nest": "Shooters",
+   "notes_from_research": "27015/udp",
+   "allocations_per_server": [
+    {
+     "variable": "SERVER_PORT",
+     "role": "game",
+     "default": 27015,
+     "protocol": "udp",
+     "own_allocation": true,
+     "billing_range": "27015-27114"
+    }
+   ],
+   "hints": [],
+   "probe": "a2s"
+  },
+  {
+   "key": "fof",
+   "name": "Fistful of Frags",
+   "category": "Shooters",
+   "egg": "Fof",
+   "nest": "Shooters",
+   "notes_from_research": "27015/udp",
+   "allocations_per_server": [
+    {
+     "variable": "SERVER_PORT",
+     "role": "game",
+     "default": 27015,
+     "protocol": "udp",
+     "own_allocation": true,
+     "billing_range": "27015-27114"
+    }
+   ],
+   "hints": [],
+   "probe": "a2s"
+  },
+  {
+   "key": "quakelive",
+   "name": "Quake Live",
+   "category": "Shooters",
+   "egg": "Quake Live",
+   "nest": "Shooters",
+   "notes_from_research": "27960/udp",
+   "allocations_per_server": [
+    {
+     "variable": "SERVER_PORT",
+     "role": "game",
+     "default": 27960,
+     "protocol": "udp",
+     "own_allocation": true,
+     "billing_range": "27960-28059"
+    }
+   ],
+   "hints": [],
+   "probe": "listen"
+  },
+  {
+   "key": "xonotic",
+   "name": "Xonotic",
+   "category": "Shooters",
+   "egg": "Xonotic",
+   "nest": "Shooters",
+   "notes_from_research": "26000/udp",
+   "allocations_per_server": [
+    {
+     "variable": "SERVER_PORT",
+     "role": "game",
+     "default": 26000,
+     "protocol": "udp",
+     "own_allocation": true,
+     "billing_range": "26000-26099"
+    }
+   ],
+   "hints": [],
+   "probe": "q3"
+  },
+  {
+   "key": "urbanterror",
+   "name": "Urban Terror",
+   "category": "Shooters",
+   "egg": "Urban Terror",
+   "nest": "Shooters",
+   "notes_from_research": "27960/udp",
+   "allocations_per_server": [
+    {
+     "variable": "SERVER_PORT",
+     "role": "game",
+     "default": 27960,
+     "protocol": "udp",
+     "own_allocation": true,
+     "billing_range": "27960-28059"
+    }
+   ],
+   "hints": [],
+   "probe": "q3"
+  },
+  {
+   "key": "openarena",
+   "name": "OpenArena",
+   "category": "Shooters",
+   "egg": "OpenArena",
+   "nest": "Shooters",
+   "notes_from_research": "27960/udp",
+   "allocations_per_server": [
+    {
+     "variable": "SERVER_PORT",
+     "role": "game",
+     "default": 27960,
+     "protocol": "udp",
+     "own_allocation": true,
+     "billing_range": "27960-28059"
+    }
+   ],
+   "hints": [],
+   "probe": "q3"
+  },
+  {
+   "key": "assaultcube",
+   "name": "AssaultCube",
+   "category": "Shooters",
+   "egg": "AssaultCube",
+   "nest": "Shooters",
+   "notes_from_research": "28763/udp",
+   "allocations_per_server": [
+    {
+     "variable": "SERVER_PORT",
+     "role": "game",
+     "default": 28763,
+     "protocol": "udp",
+     "own_allocation": true,
+     "billing_range": "28763-28862"
+    }
+   ],
+   "hints": [],
+   "probe": "listen"
+  },
+  {
+   "key": "mohaa",
+   "name": "Medal of Honor: Allied Assault",
+   "category": "Shooters",
+   "egg": "mohaa",
+   "nest": "Shooters",
+   "notes_from_research": "12203/udp",
+   "allocations_per_server": [
+    {
+     "variable": "SERVER_PORT",
+     "role": "game",
+     "default": 12203,
+     "protocol": "udp",
+     "own_allocation": true,
+     "billing_range": "12203-12302"
+    }
+   ],
+   "hints": [],
+   "probe": "listen"
+  },
+  {
+   "key": "scpsl",
+   "name": "SCP: Secret Laboratory",
+   "category": "Shooters",
+   "egg": "SCP:SL",
+   "nest": "Shooters",
+   "notes_from_research": "7777/udp",
+   "allocations_per_server": [
+    {
+     "variable": "SERVER_PORT",
+     "role": "game",
+     "default": 7777,
+     "protocol": "udp",
+     "own_allocation": true,
+     "billing_range": "7777-7876"
+    }
+   ],
+   "hints": [],
+   "probe": "listen"
+  },
+  {
+   "key": "pavlov",
+   "name": "Pavlov VR",
+   "category": "Shooters",
+   "egg": "Pavlov VR",
+   "nest": "Shooters",
+   "notes_from_research": "7777/udp, 8177/udp",
+   "allocations_per_server": [
+    {
+     "variable": "SERVER_PORT",
+     "role": "game",
+     "default": 7777,
+     "protocol": "udp",
+     "own_allocation": true,
+     "billing_range": "7777-7876"
+    },
+    {
+     "variable": "RCON_PORT",
+     "role": "rcon",
+     "default": 8188,
+     "protocol": "udp+tcp (unknown, check)",
+     "own_allocation": true,
+     "billing_range": "8188-8287",
+     "description": "Port for your RCON Configuration."
+    }
+   ],
+   "hints": [],
+   "probe": "listen"
+  },
+  {
+   "key": "groundbranch",
+   "name": "Ground Branch",
+   "category": "Shooters",
+   "egg": "Ground Branch",
+   "nest": "Shooters",
+   "notes_from_research": "7777/udp",
+   "allocations_per_server": [
+    {
+     "variable": "SERVER_PORT",
+     "role": "game",
+     "default": 7777,
+     "protocol": "udp",
+     "own_allocation": true,
+     "billing_range": "7777-7876"
+    },
+    {
+     "variable": "QUERY_PORT",
+     "role": "query",
+     "default": null,
+     "protocol": "udp+tcp (unknown, check)",
+     "own_allocation": true,
+     "billing_range": "7878-7977",
+     "description": "This is the port that your clients will type in and use to connect to the lobby (not the game world). Ensure this port matches your external"
+    }
+   ],
+   "hints": [],
+   "probe": "a2s"
+  },
+  {
+   "key": "harshdoorstop",
+   "name": "Operation: Harsh Doorstop",
+   "category": "Shooters",
+   "egg": "Operation Harsh Doorstop",
+   "nest": "Shooters",
+   "notes_from_research": "7777/udp",
+   "allocations_per_server": [
+    {
+     "variable": "SERVER_PORT",
+     "role": "game",
+     "default": 7777,
+     "protocol": "udp",
+     "own_allocation": true,
+     "billing_range": "7777-7876"
+    },
+    {
+     "variable": "QUERY_PORT",
+     "role": "query",
+     "default": 27005,
+     "protocol": "udp+tcp (unknown, check)",
+     "own_allocation": true,
+     "billing_range": "27005-27104",
+     "description": "Defines port for Steam master server traffic"
+    },
+    {
+     "variable": "RCON_PORT",
+     "role": "rcon",
+     "default": 7779,
+     "protocol": "udp+tcp (unknown, check)",
+     "own_allocation": true,
+     "billing_range": "7879-7978",
+     "description": "Defines port for RCON server traffic"
+    }
+   ],
+   "hints": [],
+   "probe": "a2s"
+  },
+  {
+   "key": "battalion",
+   "name": "BATTALION: Legacy",
+   "category": "Shooters",
+   "egg": "BATTALION: Legacy",
+   "nest": "Shooters",
+   "notes_from_research": "7777/udp",
+   "allocations_per_server": [
+    {
+     "variable": "SERVER_PORT",
+     "role": "game",
+     "default": 7777,
+     "protocol": "udp",
+     "own_allocation": true,
+     "billing_range": "7777-7876"
+    },
+    {
+     "variable": "QUERY_PORT",
+     "role": "query",
+     "default": 27016,
+     "protocol": "udp+tcp (unknown, check)",
+     "own_allocation": true,
+     "billing_range": "27016-27115",
+     "description": ""
+    }
+   ],
+   "hints": [],
+   "probe": "a2s"
+  },
+  {
+   "key": "thefront",
+   "name": "The Front",
+   "category": "Shooters",
+   "egg": "The Front",
+   "nest": "Shooters",
+   "notes_from_research": "7777/udp",
+   "allocations_per_server": [
+    {
+     "variable": "SERVER_PORT",
+     "role": "game",
+     "default": 7777,
+     "protocol": "udp",
+     "own_allocation": true,
+     "billing_range": "7777-7876"
+    },
+    {
+     "variable": "BEACON_PORT",
+     "role": "beacon",
+     "default": 27016,
+     "protocol": "udp+tcp (unknown, check)",
+     "own_allocation": true,
+     "billing_range": "27016-27115",
+     "description": "port+1"
+    },
+    {
+     "variable": "QUERY_PORT",
+     "role": "query",
+     "default": 27017,
+     "protocol": "udp+tcp (unknown, check)",
+     "own_allocation": true,
+     "billing_range": "27117-27216",
+     "description": "port+2"
+    },
+    {
+     "variable": "SHUTDOWN_PORT",
+     "role": "extra",
+     "default": 27017,
+     "protocol": "udp+tcp (unknown, check)",
+     "own_allocation": true,
+     "billing_range": "27217-27316",
+     "description": "port +3"
+    }
+   ],
+   "hints": [],
+   "probe": "a2s"
+  },
+  {
+   "key": "banana",
+   "name": "Banana Shooter",
+   "category": "Shooters",
+   "egg": "Banana Shooter",
+   "nest": "Shooters",
+   "notes_from_research": "7777/udp",
+   "allocations_per_server": [
+    {
+     "variable": "SERVER_PORT",
+     "role": "game",
+     "default": 7777,
+     "protocol": "udp",
+     "own_allocation": true,
+     "billing_range": "7777-7876"
+    }
+   ],
+   "hints": [],
+   "probe": "listen"
+  },
+  {
+   "key": "tower",
+   "name": "Tower Unite",
+   "category": "Co-op & Indie",
+   "egg": "Tower Unite",
+   "nest": "Co-op & Indie",
+   "notes_from_research": "7777/udp",
+   "allocations_per_server": [
+    {
+     "variable": "SERVER_PORT",
+     "role": "game",
+     "default": 7777,
+     "protocol": "udp",
+     "own_allocation": true,
+     "billing_range": "7777-7876"
+    },
+    {
+     "variable": "QUERY_PORT",
+     "role": "query",
+     "default": 27016,
+     "protocol": "udp+tcp (unknown, check)",
+     "own_allocation": true,
+     "billing_range": "27016-27115",
+     "description": ""
+    }
+   ],
+   "hints": [],
+   "probe": "a2s"
+  },
+  {
+   "key": "beammp",
+   "name": "BeamNG: BeamMP",
+   "category": "Racing & Sim",
+   "egg": "BeamMP Servers",
+   "nest": "Racing & Sim",
+   "notes_from_research": "30814/tcp+udp",
+   "allocations_per_server": [
+    {
+     "variable": "SERVER_PORT",
+     "role": "game",
+     "default": 30814,
+     "protocol": "tcp+udp",
+     "own_allocation": true,
+     "billing_range": "30814-30913"
+    }
+   ],
+   "hints": [],
+   "probe": "tcp"
+  },
+  {
+   "key": "wreckfest",
+   "name": "Wreckfest",
+   "category": "Racing & Sim",
+   "egg": "Wreckfest",
+   "nest": "Racing & Sim",
+   "notes_from_research": "33540/udp",
+   "allocations_per_server": [
+    {
+     "variable": "SERVER_PORT",
+     "role": "game",
+     "default": 33540,
+     "protocol": "udp",
+     "own_allocation": true,
+     "billing_range": "33540-33639"
+    },
+    {
+     "variable": "QUERY_PORT",
+     "role": "query",
+     "default": 27016,
+     "protocol": "udp+tcp (unknown, check)",
+     "own_allocation": true,
+     "billing_range": "27016-27115",
+     "description": "Port for server queries."
+    },
+    {
+     "variable": "STEAM_PORT",
+     "role": "steam",
+     "default": 27015,
+     "protocol": "udp+tcp (unknown, check)",
+     "own_allocation": true,
+     "billing_range": "27215-27314",
+     "description": "Port for Steam connection."
+    }
+   ],
+   "hints": [],
+   "probe": "a2s"
+  },
+  {
+   "key": "wreckfest2",
+   "name": "Wreckfest 2",
+   "category": "Racing & Sim",
+   "egg": "Wreckfest 2",
+   "nest": "Racing & Sim",
+   "notes_from_research": "7777/udp",
+   "allocations_per_server": [
+    {
+     "variable": "SERVER_PORT",
+     "role": "game",
+     "default": 7777,
+     "protocol": "udp",
+     "own_allocation": true,
+     "billing_range": "7777-7876"
+    }
+   ],
+   "hints": [],
+   "probe": "listen"
+  },
+  {
+   "key": "trucks",
+   "name": "ETS2 / ATS Convoy",
+   "category": "Racing & Sim",
+   "egg": "Euro Truck Simulator 2 Dedicated server",
+   "nest": "Racing & Sim",
+   "notes_from_research": "27015/udp, 27016/udp",
+   "allocations_per_server": [
+    {
+     "variable": "SERVER_PORT",
+     "role": "game",
+     "default": 27015,
+     "protocol": "udp",
+     "own_allocation": true,
+     "billing_range": "27015-27114"
+    },
+    {
+     "variable": "QUERY_PORT",
+     "role": "query",
+     "default": 27016,
+     "protocol": "udp",
+     "own_allocation": true,
+     "billing_range": "27116-27215",
+     "description": "By there readme of the game the query port must be between 27015-27020, but from our testing this port can be any port"
+    }
+   ],
+   "hints": [],
+   "probe": "a2s"
+  },
+  {
+   "key": "trackmania",
+   "name": "Trackmania (2020)",
+   "category": "Racing & Sim",
+   "egg": "Trackmania (2020)",
+   "nest": "Racing & Sim",
+   "notes_from_research": "2350/udp+tcp",
+   "allocations_per_server": [
+    {
+     "variable": "SERVER_PORT",
+     "role": "game",
+     "default": 2350,
+     "protocol": "tcp+udp",
+     "own_allocation": true,
+     "billing_range": "2350-2449"
+    },
+    {
+     "variable": "XMLRPC_PORT",
+     "role": "extra",
+     "default": null,
+     "protocol": "udp+tcp (unknown, check)",
+     "own_allocation": true,
+     "billing_range": "2451-2550",
+     "description": ""
+    }
+   ],
+   "hints": [],
+   "probe": "listen"
+  },
+  {
+   "key": "stormworks",
+   "name": "Stormworks",
+   "category": "Racing & Sim",
+   "egg": "Stormworks: Build and Rescue",
+   "nest": "Racing & Sim",
+   "notes_from_research": "25564/udp",
+   "allocations_per_server": [
+    {
+     "variable": "SERVER_PORT",
+     "role": "game",
+     "default": 25564,
+     "protocol": "udp",
+     "own_allocation": true,
+     "billing_range": "25564-25663"
+    }
+   ],
+   "hints": [],
+   "probe": "listen"
+  },
+  {
+   "key": "openttd",
+   "name": "OpenTTD",
+   "category": "Strategy & Arcade",
+   "egg": "OpenTTD",
+   "nest": "Strategy & Arcade",
+   "notes_from_research": "3979/tcp+udp",
+   "allocations_per_server": [
+    {
+     "variable": "SERVER_PORT",
+     "role": "game",
+     "default": 3979,
+     "protocol": "tcp+udp",
+     "own_allocation": true,
+     "billing_range": "3979-4078"
+    }
+   ],
+   "hints": [],
+   "probe": "tcp"
+  },
+  {
+   "key": "teeworlds",
+   "name": "Teeworlds / DDNet / DDRace",
+   "category": "Strategy & Arcade",
+   "egg": "Teeworlds",
+   "nest": "Strategy & Arcade",
+   "notes_from_research": "8303/udp",
+   "allocations_per_server": [
+    {
+     "variable": "SERVER_PORT",
+     "role": "game",
+     "default": 8303,
+     "protocol": "udp",
+     "own_allocation": true,
+     "billing_range": "8303-8402"
+    }
+   ],
+   "hints": [],
+   "probe": "listen"
+  },
+  {
+   "key": "soldat",
+   "name": "Soldat",
+   "category": "Strategy & Arcade",
+   "egg": "Soldat",
+   "nest": "Strategy & Arcade",
+   "notes_from_research": "23073/udp",
+   "allocations_per_server": [
+    {
+     "variable": "SERVER_PORT",
+     "role": "game",
+     "default": 23073,
+     "protocol": "udp",
+     "own_allocation": true,
+     "billing_range": "23073-23172"
+    }
+   ],
+   "hints": [],
+   "probe": "listen"
+  },
+  {
+   "key": "bannerlord",
+   "name": "Mount & Blade II: Bannerlord",
+   "category": "Shooters",
+   "egg": "Mount & Blade II: Bannerlord",
+   "nest": "Shooters",
+   "notes_from_research": "7210/udp",
+   "allocations_per_server": [
+    {
+     "variable": "SERVER_PORT",
+     "role": "game",
+     "default": 7210,
+     "protocol": "udp",
+     "own_allocation": true,
+     "billing_range": "7210-7309"
+    }
+   ],
+   "hints": [],
+   "probe": "listen"
+  },
+  {
+   "key": "isle",
+   "name": "The Isle: Evrima",
+   "category": "Survival & Sandbox",
+   "egg": "The Isle",
+   "nest": "Survival & Sandbox",
+   "notes_from_research": "7777/udp",
+   "allocations_per_server": [
+    {
+     "variable": "SERVER_PORT",
+     "role": "game",
+     "default": 7777,
+     "protocol": "udp",
+     "own_allocation": true,
+     "billing_range": "7777-7876"
+    },
+    {
+     "variable": "QUEUE_PORT",
+     "role": "extra",
+     "default": 44000,
+     "protocol": "udp+tcp (unknown, check)",
+     "own_allocation": true,
+     "billing_range": "44000-44099",
+     "description": ""
+    },
+    {
+     "variable": "RCON_PORT",
+     "role": "rcon",
+     "default": 44000,
+     "protocol": "udp+tcp (unknown, check)",
+     "own_allocation": true,
+     "billing_range": "44100-44199",
+     "description": ""
+    }
+   ],
+   "hints": [],
+   "probe": "listen"
+  },
+  {
+   "key": "pot",
+   "name": "Path of Titans",
+   "category": "Survival & Sandbox",
+   "egg": "Path Of Titans",
+   "nest": "Survival & Sandbox",
+   "notes_from_research": "7777/udp",
+   "allocations_per_server": [
+    {
+     "variable": "SERVER_PORT",
+     "role": "game",
+     "default": 7777,
+     "protocol": "udp",
+     "own_allocation": true,
+     "billing_range": "7777-7876"
+    },
+    {
+     "variable": "QUERY_PORT",
+     "role": "query",
+     "default": 7778,
+     "protocol": "udp+tcp (unknown, check)",
+     "own_allocation": true,
+     "billing_range": "7878-7977",
+     "description": ""
+    },
+    {
+     "variable": "RCON_PORT",
+     "role": "rcon",
+     "default": 7779,
+     "protocol": "udp+tcp (unknown, check)",
+     "own_allocation": true,
+     "billing_range": "7979-8078",
+     "description": ""
+    }
+   ],
+   "hints": [],
+   "probe": "a2s"
+  },
+  {
+   "key": "impostor",
+   "name": "Among Us (Impostor)",
+   "category": "Co-op & Indie",
+   "egg": "Among Us - Impostor Server",
+   "nest": "Co-op & Indie",
+   "notes_from_research": "22023/udp, 22024/udp",
+   "allocations_per_server": [
+    {
+     "variable": "SERVER_PORT",
+     "role": "game",
+     "default": 22023,
+     "protocol": "udp",
+     "own_allocation": true,
+     "billing_range": "22023-22122"
+    }
+   ],
+   "hints": [],
+   "probe": "tcp"
+  }
+ ]
+}
