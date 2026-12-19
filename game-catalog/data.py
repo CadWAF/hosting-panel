@@ -19,11 +19,11 @@ def g(key, name, cat, prio, egg, rt, maxp, tiers, ram0, rampp, cpu0, cpupp, disk
 S = "Survival & Sandbox"; SH = "Shooters"; RC = "Racing & Sim"; ST = "Strategy & Arcade"; CO = "Co-op & Indie"
 
 # ---------------- Survival & Sandbox (priority A) ----------------
-g("valheim","Valheim",S,"A","valheim","native",10,[4,6,10],3000,300,100,20,10,True,"M","2456-2458/udp","BepInEx, Valheim Plus",
+g("valheim","Valheim",S,"A","valheim","native",20,[4,6,10,20],3000,300,100,20,10,True,"M","2456-2458/udp","BepInEx, Valheim Plus",
   "Viking survival co-op: build, sail, fight bosses. Up to 10 friends on a dedicated world with BepInEx mod support.",
   "Выживание викингов в коопе: стройте, плавайте, убивайте боссов. До 10 игроков, поддержка модов BepInEx.",
   "Eggs: vanilla / BepInEx / Valheim Plus = cores. Real load grows with mods and world age.")
-g("vrising","V Rising",S,"A","v_rising","wine",40,[10,20,40],4000,200,150,15,15,True,"M","9876-9877/udp","BepInEx",
+g("vrising","V Rising",S,"A","v_rising","wine",60,[10,20,40,60],4000,200,150,15,15,True,"M","9876-9877/udp","BepInEx",
   "Vampire survival with castle building. Server simulates every castle, including offline players.",
   "Выживание за вампира со строительством замков. Сервер считает все замки, в том числе офлайн-игроков.",
   "Windows server under Wine: CPU is heavier than a native Linux server. RAM driven by castle count.")

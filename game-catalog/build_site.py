@@ -24,6 +24,10 @@ for i, b in enumerate(bill):
 json.dump({"games": out}, open(os.path.join(SITE, "database/data/site-catalog.json"), "w") if os.makedirs(os.path.join(SITE, "database/data"), exist_ok=True) is None else None, ensure_ascii=False, indent=1)
 for lang in ("en", "ru", "de", "ua"):
     tr = json.load(open(os.path.join(HERE, "translations/%s.json" % lang)))
+    # one short description per tariff: the site takes it by the key plan_desc_<game>_<tariff name>
+    for b in bill:
+        for v in b["variants"]:
+            tr["plan_desc_%s_%s" % (b["key"], v["name"].lower())] = v["description"]["ua" if lang == "ua" else lang]
     f = os.path.join(SITE, "resources/lang/%s.json" % lang)
     cur = json.load(open(f)); clash = [x for x in tr if x in cur and cur[x] != tr[x]]
     if clash: sys.exit("clash %s %s" % (lang, clash[:3]))

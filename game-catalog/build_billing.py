@@ -59,6 +59,9 @@ def port_ranges(gm, egg):
     return ranges
 
 
+# the doubling rule overshoots where a 4th tier was added by hand: (ram, cpu) maximum of the configurator
+MAX_OVERRIDE = {"valheim": (16, 8), "vrising": (32, 16)}
+
 games = []
 for i, gm in enumerate(D.G):
     if gm["key"] in SKIP or gm["key"] not in TR.T:
@@ -75,14 +78,17 @@ for i, gm in enumerate(D.G):
         "nest": egg["nest"], "egg": egg["name"], "other_eggs": [e["name"] for e in eggs if e is not egg],
         "ports_ranges": port_ranges(gm, egg),
         "server_name": gm["name"][:40],
-        "variants": [{"name": x["name"], "cpu": x["cores"] * 100, "memory": x["ram"], "disk": x["disk"], "players": x["players"]} for x in t],
-        "bounds": {"ram_min": min(rams), "ram_max": max(max(rams) * 2, 8), "ram_step": 1,
-                   "cpu_min": min(cores), "cpu_max": min(16, max(max(cores) * 2, 4)), "cpu_step": 1,
-                   "disk_min": min(disks), "disk_max": max(disks) * 3, "disk_step": 5},
+        "variants": [{"name": x["name"], "cpu": x["cores"] * 100, "memory": x["ram"], "disk": x["disk"], "players": x["players"],
+                      "description": {l: x[l] for l in TR.LANGS}} for x in t],
+        "bounds": {"ram_min": min(rams), "ram_max": BT.ceil_to(max(max(rams) * 2, 8), BT.RAM_LIMITS), "ram_step": 1,
+                   "cpu_min": min(cores), "cpu_max": min(16, BT.ceil_to(max(max(cores) * 2, 4), BT.CPU_LIMITS)), "cpu_step": 1,
+                   "disk_min": min(disks), "disk_max": BT.ceil_to(max(disks) * 3, BT.DISK_LIMITS), "disk_step": 5},
         "load_profile": {"base_ram_gb": round(gm["ram0"] / 1024, 2), "ram_per_player_mb": gm["rampp"],
                          "base_cpu": round(gm["cpu0"] / 100, 2), "cpu_per_player": round(gm["cpupp"] / 100, 4)},
         "note": gm.get("note", ""),
     })
+    if gm["key"] in MAX_OVERRIDE:
+        games[-1]["bounds"]["ram_max"], games[-1]["bounds"]["cpu_max"] = MAX_OVERRIDE[gm["key"]]
 
 out = os.path.join(os.path.dirname(os.path.abspath(__file__)), "billing-catalog.json")
 json.dump({"version": 1, "games": games}, open(out, "w"), ensure_ascii=False, indent=1)

@@ -36,32 +36,63 @@
      "cpu": 200,
      "memory": 5,
      "disk": 10,
-     "players": 4
+     "players": 4,
+     "description": {
+      "en": "Entry plan: a small group of friends, up to 4 players.",
+      "ru": "Стартовый тариф: компания друзей, до 4 игроков.",
+      "de": "Einstieg: kleine Runde mit Freunden, bis zu 4 Spieler.",
+      "ua": "Стартовий тариф: компанія друзів, до 4 гравців."
+     }
     },
     {
-     "name": "Basic",
+     "name": "Starter",
      "cpu": 300,
      "memory": 6,
      "disk": 15,
-     "players": 6
+     "players": 6,
+     "description": {
+      "en": "Balanced choice for an active server, up to 6 players.",
+      "ru": "Сбалансированный выбор для активного сервера, до 6 игроков.",
+      "de": "Ausgewogene Wahl für einen aktiven Server, bis zu 6 Spieler.",
+      "ua": "Збалансований вибір для активного сервера, до 6 гравців."
+     }
+    },
+    {
+     "name": "Plus",
+     "cpu": 300,
+     "memory": 8,
+     "disk": 15,
+     "players": 10,
+     "description": {
+      "en": "Extra headroom for mods and busy hours, up to 10 players.",
+      "ru": "Запас под моды и пиковые часы, до 10 игроков.",
+      "de": "Reserve für Mods und Stoßzeiten, bis zu 10 Spieler.",
+      "ua": "Запас під моди та пікові години, до 10 гравців."
+     }
     },
     {
      "name": "Advanced",
-     "cpu": 300,
-     "memory": 7,
-     "disk": 15,
-     "players": 10
+     "cpu": 500,
+     "memory": 10,
+     "disk": 20,
+     "players": 20,
+     "description": {
+      "en": "Maximum plan, up to 20 players.",
+      "ru": "Максимальный тариф, до 20 игроков.",
+      "de": "Maximaler Tarif, bis zu 20 Spieler.",
+      "ua": "Максимальний тариф, до 20 гравців."
+     }
     }
    ],
    "bounds": {
     "ram_min": 5,
-    "ram_max": 14,
+    "ram_max": 16,
     "ram_step": 1,
     "cpu_min": 2,
-    "cpu_max": 6,
+    "cpu_max": 8,
     "cpu_step": 1,
     "disk_min": 10,
-    "disk_max": 45,
+    "disk_max": 60,
     "disk_step": 5
    },
    "load_profile": {
@@ -106,34 +137,65 @@
     {
      "name": "Seed",
      "cpu": 300,
-     "memory": 7,
+     "memory": 8,
      "disk": 15,
-     "players": 10
+     "players": 10,
+     "description": {
+      "en": "Entry plan: a small group of friends, up to 10 players.",
+      "ru": "Стартовый тариф: компания друзей, до 10 игроков.",
+      "de": "Einstieg: kleine Runde mit Freunden, bis zu 10 Spieler.",
+      "ua": "Стартовий тариф: компанія друзів, до 10 гравців."
+     }
     },
     {
-     "name": "Basic",
+     "name": "Starter",
      "cpu": 500,
-     "memory": 9,
+     "memory": 10,
      "disk": 20,
-     "players": 20
+     "players": 20,
+     "description": {
+      "en": "Balanced choice for an active server, up to 20 players.",
+      "ru": "Сбалансированный выбор для активного сервера, до 20 игроков.",
+      "de": "Ausgewogene Wahl für einen aktiven Server, bis zu 20 Spieler.",
+      "ua": "Збалансований вибір для активного сервера, до 20 гравців."
+     }
+    },
+    {
+     "name": "Plus",
+     "cpu": 700,
+     "memory": 16,
+     "disk": 25,
+     "players": 40,
+     "description": {
+      "en": "Extra headroom for mods and busy hours, up to 40 players.",
+      "ru": "Запас под моды и пиковые часы, до 40 игроков.",
+      "de": "Reserve für Mods und Stoßzeiten, bis zu 40 Spieler.",
+      "ua": "Запас під моди та пікові години, до 40 гравців."
+     }
     },
     {
      "name": "Advanced",
-     "cpu": 700,
-     "memory": 13,
+     "cpu": 1000,
+     "memory": 20,
      "disk": 25,
-     "players": 40
+     "players": 60,
+     "description": {
+      "en": "Maximum plan, up to 60 players.",
+      "ru": "Максимальный тариф, до 60 игроков.",
+      "de": "Maximaler Tarif, bis zu 60 Spieler.",
+      "ua": "Максимальний тариф, до 60 гравців."
+     }
     }
    ],
    "bounds": {
-    "ram_min": 7,
-    "ram_max": 26,
+    "ram_min": 8,
+    "ram_max": 32,
     "ram_step": 1,
     "cpu_min": 3,
-    "cpu_max": 14,
+    "cpu_max": 16,
     "cpu_step": 1,
     "disk_min": 15,
-    "disk_max": 75,
+    "disk_max": 80,
     "disk_step": 5
    },
    "load_profile": {
@@ -175,41 +237,65 @@
     {
      "name": "Seed",
      "cpu": 500,
-     "memory": 15,
+     "memory": 16,
      "disk": 40,
-     "players": 10
+     "players": 10,
+     "description": {
+      "en": "Entry plan: a small group of friends, up to 10 players.",
+      "ru": "Стартовый тариф: компания друзей, до 10 игроков.",
+      "de": "Einstieg: kleine Runde mit Freunden, bis zu 10 Spieler.",
+      "ua": "Стартовий тариф: компанія друзів, до 10 гравців."
+     }
     },
     {
      "name": "Starter",
      "cpu": 700,
-     "memory": 18,
+     "memory": 20,
      "disk": 50,
-     "players": 20
+     "players": 20,
+     "description": {
+      "en": "Balanced choice for an active server, up to 20 players.",
+      "ru": "Сбалансированный выбор для активного сервера, до 20 игроков.",
+      "de": "Ausgewogene Wahl für einen aktiven Server, bis zu 20 Spieler.",
+      "ua": "Збалансований вибір для активного сервера, до 20 гравців."
+     }
     },
     {
      "name": "Plus",
      "cpu": 1200,
-     "memory": 23,
+     "memory": 24,
      "disk": 60,
-     "players": 40
+     "players": 40,
+     "description": {
+      "en": "Extra headroom for mods and busy hours, up to 40 players.",
+      "ru": "Запас под моды и пиковые часы, до 40 игроков.",
+      "de": "Reserve für Mods und Stoßzeiten, bis zu 40 Spieler.",
+      "ua": "Запас під моди та пікові години, до 40 гравців."
+     }
     },
     {
      "name": "Advanced",
      "cpu": 1600,
-     "memory": 31,
-     "disk": 65,
-     "players": 70
+     "memory": 32,
+     "disk": 70,
+     "players": 70,
+     "description": {
+      "en": "Maximum plan, up to 70 players.",
+      "ru": "Максимальный тариф, до 70 игроков.",
+      "de": "Maximaler Tarif, bis zu 70 Spieler.",
+      "ua": "Максимальний тариф, до 70 гравців."
+     }
     }
    ],
    "bounds": {
-    "ram_min": 15,
-    "ram_max": 62,
+    "ram_min": 16,
+    "ram_max": 64,
     "ram_step": 1,
     "cpu_min": 5,
     "cpu_max": 16,
     "cpu_step": 1,
     "disk_min": 40,
-    "disk_max": 195,
+    "disk_max": 250,
     "disk_step": 5
    },
    "load_profile": {
@@ -251,34 +337,52 @@
     {
      "name": "Seed",
      "cpu": 300,
-     "memory": 7,
+     "memory": 8,
      "disk": 20,
-     "players": 4
+     "players": 4,
+     "description": {
+      "en": "Entry plan: a small group of friends, up to 4 players.",
+      "ru": "Стартовый тариф: компания друзей, до 4 игроков.",
+      "de": "Einstieg: kleine Runde mit Freunden, bis zu 4 Spieler.",
+      "ua": "Стартовий тариф: компанія друзів, до 4 гравців."
+     }
     },
     {
      "name": "Basic",
      "cpu": 400,
-     "memory": 8,
+     "memory": 10,
      "disk": 25,
-     "players": 6
+     "players": 6,
+     "description": {
+      "en": "Balanced choice for an active server, up to 6 players.",
+      "ru": "Сбалансированный выбор для активного сервера, до 6 игроков.",
+      "de": "Ausgewogene Wahl für einen aktiven Server, bis zu 6 Spieler.",
+      "ua": "Збалансований вибір для активного сервера, до 6 гравців."
+     }
     },
     {
      "name": "Advanced",
      "cpu": 600,
-     "memory": 13,
+     "memory": 16,
      "disk": 30,
-     "players": 12
+     "players": 12,
+     "description": {
+      "en": "Maximum plan, up to 12 players.",
+      "ru": "Максимальный тариф, до 12 игроков.",
+      "de": "Maximaler Tarif, bis zu 12 Spieler.",
+      "ua": "Максимальний тариф, до 12 гравців."
+     }
     }
    ],
    "bounds": {
-    "ram_min": 7,
-    "ram_max": 26,
+    "ram_min": 8,
+    "ram_max": 32,
     "ram_step": 1,
     "cpu_min": 3,
     "cpu_max": 12,
     "cpu_step": 1,
     "disk_min": 20,
-    "disk_max": 90,
+    "disk_max": 100,
     "disk_step": 5
    },
    "load_profile": {
@@ -321,34 +425,52 @@
     {
      "name": "Seed",
      "cpu": 500,
-     "memory": 17,
+     "memory": 20,
      "disk": 30,
-     "players": 10
+     "players": 10,
+     "description": {
+      "en": "Entry plan: a small group of friends, up to 10 players.",
+      "ru": "Стартовый тариф: компания друзей, до 10 игроков.",
+      "de": "Einstieg: kleine Runde mit Freunden, bis zu 10 Spieler.",
+      "ua": "Стартовий тариф: компанія друзів, до 10 гравців."
+     }
     },
     {
      "name": "Basic",
      "cpu": 800,
-     "memory": 20,
+     "memory": 24,
      "disk": 40,
-     "players": 20
+     "players": 20,
+     "description": {
+      "en": "Balanced choice for an active server, up to 20 players.",
+      "ru": "Сбалансированный выбор для активного сервера, до 20 игроков.",
+      "de": "Ausgewogene Wahl für einen aktiven Server, bis zu 20 Spieler.",
+      "ua": "Збалансований вибір для активного сервера, до 20 гравців."
+     }
     },
     {
      "name": "Advanced",
-     "cpu": 1500,
-     "memory": 30,
+     "cpu": 1600,
+     "memory": 32,
      "disk": 45,
-     "players": 50
+     "players": 50,
+     "description": {
+      "en": "Maximum plan, up to 50 players.",
+      "ru": "Максимальный тариф, до 50 игроков.",
+      "de": "Maximaler Tarif, bis zu 50 Spieler.",
+      "ua": "Максимальний тариф, до 50 гравців."
+     }
     }
    ],
    "bounds": {
-    "ram_min": 17,
-    "ram_max": 60,
+    "ram_min": 20,
+    "ram_max": 64,
     "ram_step": 1,
     "cpu_min": 5,
     "cpu_max": 16,
     "cpu_step": 1,
     "disk_min": 30,
-    "disk_max": 135,
+    "disk_max": 150,
     "disk_step": 5
    },
    "load_profile": {
@@ -390,34 +512,52 @@
     {
      "name": "Seed",
      "cpu": 400,
-     "memory": 9,
+     "memory": 10,
      "disk": 25,
-     "players": 2
+     "players": 2,
+     "description": {
+      "en": "Entry plan: a small group of friends, up to 2 players.",
+      "ru": "Стартовый тариф: компания друзей, до 2 игроков.",
+      "de": "Einstieg: kleine Runde mit Freunden, bis zu 2 Spieler.",
+      "ua": "Стартовий тариф: компанія друзів, до 2 гравців."
+     }
     },
     {
      "name": "Basic",
      "cpu": 500,
-     "memory": 11,
+     "memory": 12,
      "disk": 30,
-     "players": 4
+     "players": 4,
+     "description": {
+      "en": "Balanced choice for an active server, up to 4 players.",
+      "ru": "Сбалансированный выбор для активного сервера, до 4 игроков.",
+      "de": "Ausgewogene Wahl für einen aktiven Server, bis zu 4 Spieler.",
+      "ua": "Збалансований вибір для активного сервера, до 4 гравців."
+     }
     },
     {
      "name": "Advanced",
      "cpu": 700,
      "memory": 16,
      "disk": 35,
-     "players": 8
+     "players": 8,
+     "description": {
+      "en": "Maximum plan, up to 8 players.",
+      "ru": "Максимальный тариф, до 8 игроков.",
+      "de": "Maximaler Tarif, bis zu 8 Spieler.",
+      "ua": "Максимальний тариф, до 8 гравців."
+     }
     }
    ],
    "bounds": {
-    "ram_min": 9,
+    "ram_min": 10,
     "ram_max": 32,
     "ram_step": 1,
     "cpu_min": 4,
-    "cpu_max": 14,
+    "cpu_max": 16,
     "cpu_step": 1,
     "disk_min": 25,
-    "disk_max": 105,
+    "disk_max": 120,
     "disk_step": 5
    },
    "load_profile": {
@@ -462,32 +602,50 @@
      "cpu": 200,
      "memory": 4,
      "disk": 10,
-     "players": 2
+     "players": 2,
+     "description": {
+      "en": "Entry plan: a small group of friends, up to 2 players.",
+      "ru": "Стартовый тариф: компания друзей, до 2 игроков.",
+      "de": "Einstieg: kleine Runde mit Freunden, bis zu 2 Spieler.",
+      "ua": "Стартовий тариф: компанія друзів, до 2 гравців."
+     }
     },
     {
      "name": "Basic",
      "cpu": 300,
      "memory": 5,
      "disk": 15,
-     "players": 4
+     "players": 4,
+     "description": {
+      "en": "Balanced choice for an active server, up to 4 players.",
+      "ru": "Сбалансированный выбор для активного сервера, до 4 игроков.",
+      "de": "Ausgewogene Wahl für einen aktiven Server, bis zu 4 Spieler.",
+      "ua": "Збалансований вибір для активного сервера, до 4 гравців."
+     }
     },
     {
      "name": "Advanced",
      "cpu": 400,
-     "memory": 7,
+     "memory": 8,
      "disk": 15,
-     "players": 8
+     "players": 8,
+     "description": {
+      "en": "Maximum plan, up to 8 players.",
+      "ru": "Максимальный тариф, до 8 игроков.",
+      "de": "Maximaler Tarif, bis zu 8 Spieler.",
+      "ua": "Максимальний тариф, до 8 гравців."
+     }
     }
    ],
    "bounds": {
     "ram_min": 4,
-    "ram_max": 14,
+    "ram_max": 16,
     "ram_step": 1,
     "cpu_min": 2,
     "cpu_max": 8,
     "cpu_step": 1,
     "disk_min": 10,
-    "disk_max": 45,
+    "disk_max": 50,
     "disk_step": 5
    },
    "load_profile": {
@@ -530,26 +688,44 @@
      "cpu": 200,
      "memory": 3,
      "disk": 5,
-     "players": 6
+     "players": 6,
+     "description": {
+      "en": "Entry plan: a small group of friends, up to 6 players.",
+      "ru": "Стартовый тариф: компания друзей, до 6 игроков.",
+      "de": "Einstieg: kleine Runde mit Freunden, bis zu 6 Spieler.",
+      "ua": "Стартовий тариф: компанія друзів, до 6 гравців."
+     }
     },
     {
      "name": "Basic",
      "cpu": 200,
      "memory": 4,
      "disk": 10,
-     "players": 12
+     "players": 12,
+     "description": {
+      "en": "Balanced choice for an active server, up to 12 players.",
+      "ru": "Сбалансированный выбор для активного сервера, до 12 игроков.",
+      "de": "Ausgewogene Wahl für einen aktiven Server, bis zu 12 Spieler.",
+      "ua": "Збалансований вибір для активного сервера, до 12 гравців."
+     }
     },
     {
      "name": "Advanced",
      "cpu": 300,
      "memory": 5,
      "disk": 10,
-     "players": 24
+     "players": 24,
+     "description": {
+      "en": "Maximum plan, up to 24 players.",
+      "ru": "Максимальный тариф, до 24 игроков.",
+      "de": "Maximaler Tarif, bis zu 24 Spieler.",
+      "ua": "Максимальний тариф, до 24 гравців."
+     }
     }
    ],
    "bounds": {
     "ram_min": 3,
-    "ram_max": 10,
+    "ram_max": 12,
     "ram_step": 1,
     "cpu_min": 2,
     "cpu_max": 6,
@@ -598,21 +774,39 @@
      "cpu": 200,
      "memory": 2,
      "disk": 10,
-     "players": 4
+     "players": 4,
+     "description": {
+      "en": "Entry plan: a small group of friends, up to 4 players.",
+      "ru": "Стартовый тариф: компания друзей, до 4 игроков.",
+      "de": "Einstieg: kleine Runde mit Freunden, bis zu 4 Spieler.",
+      "ua": "Стартовий тариф: компанія друзів, до 4 гравців."
+     }
     },
     {
      "name": "Basic",
      "cpu": 200,
      "memory": 3,
      "disk": 10,
-     "players": 8
+     "players": 8,
+     "description": {
+      "en": "Balanced choice for an active server, up to 8 players.",
+      "ru": "Сбалансированный выбор для активного сервера, до 8 игроков.",
+      "de": "Ausgewogene Wahl für einen aktiven Server, bis zu 8 Spieler.",
+      "ua": "Збалансований вибір для активного сервера, до 8 гравців."
+     }
     },
     {
      "name": "Advanced",
      "cpu": 200,
      "memory": 4,
      "disk": 10,
-     "players": 16
+     "players": 16,
+     "description": {
+      "en": "Maximum plan, up to 16 players.",
+      "ru": "Максимальный тариф, до 16 игроков.",
+      "de": "Maximaler Tarif, bis zu 16 Spieler.",
+      "ua": "Максимальний тариф, до 16 гравців."
+     }
     }
    ],
    "bounds": {
@@ -668,32 +862,50 @@
      "cpu": 300,
      "memory": 5,
      "disk": 10,
-     "players": 10
+     "players": 10,
+     "description": {
+      "en": "Entry plan: a small group of friends, up to 10 players.",
+      "ru": "Стартовый тариф: компания друзей, до 10 игроков.",
+      "de": "Einstieg: kleine Runde mit Freunden, bis zu 10 Spieler.",
+      "ua": "Стартовий тариф: компанія друзів, до 10 гравців."
+     }
     },
     {
      "name": "Basic",
      "cpu": 300,
      "memory": 6,
      "disk": 15,
-     "players": 25
+     "players": 25,
+     "description": {
+      "en": "Balanced choice for an active server, up to 25 players.",
+      "ru": "Сбалансированный выбор для активного сервера, до 25 игроков.",
+      "de": "Ausgewogene Wahl für einen aktiven Server, bis zu 25 Spieler.",
+      "ua": "Збалансований вибір для активного сервера, до 25 гравців."
+     }
     },
     {
      "name": "Advanced",
      "cpu": 500,
-     "memory": 9,
+     "memory": 10,
      "disk": 15,
-     "players": 50
+     "players": 50,
+     "description": {
+      "en": "Maximum plan, up to 50 players.",
+      "ru": "Максимальный тариф, до 50 игроков.",
+      "de": "Maximaler Tarif, bis zu 50 Spieler.",
+      "ua": "Максимальний тариф, до 50 гравців."
+     }
     }
    ],
    "bounds": {
     "ram_min": 5,
-    "ram_max": 18,
+    "ram_max": 24,
     "ram_step": 1,
     "cpu_min": 3,
-    "cpu_max": 10,
+    "cpu_max": 12,
     "cpu_step": 1,
     "disk_min": 10,
-    "disk_max": 45,
+    "disk_max": 50,
     "disk_step": 5
    },
    "load_profile": {
@@ -735,34 +947,52 @@
     {
      "name": "Seed",
      "cpu": 300,
-     "memory": 7,
+     "memory": 8,
      "disk": 20,
-     "players": 6
+     "players": 6,
+     "description": {
+      "en": "Entry plan: a small group of friends, up to 6 players.",
+      "ru": "Стартовый тариф: компания друзей, до 6 игроков.",
+      "de": "Einstieg: kleine Runde mit Freunden, bis zu 6 Spieler.",
+      "ua": "Стартовий тариф: компанія друзів, до 6 гравців."
+     }
     },
     {
      "name": "Basic",
      "cpu": 500,
-     "memory": 9,
+     "memory": 10,
      "disk": 25,
-     "players": 12
+     "players": 12,
+     "description": {
+      "en": "Balanced choice for an active server, up to 12 players.",
+      "ru": "Сбалансированный выбор для активного сервера, до 12 игроков.",
+      "de": "Ausgewogene Wahl für einen aktiven Server, bis zu 12 Spieler.",
+      "ua": "Збалансований вибір для активного сервера, до 12 гравців."
+     }
     },
     {
      "name": "Advanced",
      "cpu": 600,
-     "memory": 11,
+     "memory": 12,
      "disk": 30,
-     "players": 20
+     "players": 20,
+     "description": {
+      "en": "Maximum plan, up to 20 players.",
+      "ru": "Максимальный тариф, до 20 игроков.",
+      "de": "Maximaler Tarif, bis zu 20 Spieler.",
+      "ua": "Максимальний тариф, до 20 гравців."
+     }
     }
    ],
    "bounds": {
-    "ram_min": 7,
-    "ram_max": 22,
+    "ram_min": 8,
+    "ram_max": 24,
     "ram_step": 1,
     "cpu_min": 3,
     "cpu_max": 12,
     "cpu_step": 1,
     "disk_min": 20,
-    "disk_max": 90,
+    "disk_max": 100,
     "disk_step": 5
    },
    "load_profile": {
@@ -805,21 +1035,39 @@
      "cpu": 200,
      "memory": 3,
      "disk": 5,
-     "players": 6
+     "players": 6,
+     "description": {
+      "en": "Entry plan: a small group of friends, up to 6 players.",
+      "ru": "Стартовый тариф: компания друзей, до 6 игроков.",
+      "de": "Einstieg: kleine Runde mit Freunden, bis zu 6 Spieler.",
+      "ua": "Стартовий тариф: компанія друзів, до 6 гравців."
+     }
     },
     {
      "name": "Basic",
      "cpu": 200,
      "memory": 4,
      "disk": 10,
-     "players": 12
+     "players": 12,
+     "description": {
+      "en": "Balanced choice for an active server, up to 12 players.",
+      "ru": "Сбалансированный выбор для активного сервера, до 12 игроков.",
+      "de": "Ausgewogene Wahl für einen aktiven Server, bis zu 12 Spieler.",
+      "ua": "Збалансований вибір для активного сервера, до 12 гравців."
+     }
     },
     {
      "name": "Advanced",
      "cpu": 300,
      "memory": 6,
      "disk": 10,
-     "players": 24
+     "players": 24,
+     "description": {
+      "en": "Maximum plan, up to 24 players.",
+      "ru": "Максимальный тариф, до 24 игроков.",
+      "de": "Maximaler Tarif, bis zu 24 Spieler.",
+      "ua": "Максимальний тариф, до 24 гравців."
+     }
     }
    ],
    "bounds": {
@@ -876,32 +1124,50 @@
      "cpu": 200,
      "memory": 6,
      "disk": 10,
-     "players": 4
+     "players": 4,
+     "description": {
+      "en": "Entry plan: a small group of friends, up to 4 players.",
+      "ru": "Стартовый тариф: компания друзей, до 4 игроков.",
+      "de": "Einstieg: kleine Runde mit Freunden, bis zu 4 Spieler.",
+      "ua": "Стартовий тариф: компанія друзів, до 4 гравців."
+     }
     },
     {
      "name": "Basic",
      "cpu": 300,
-     "memory": 7,
+     "memory": 8,
      "disk": 15,
-     "players": 8
+     "players": 8,
+     "description": {
+      "en": "Balanced choice for an active server, up to 8 players.",
+      "ru": "Сбалансированный выбор для активного сервера, до 8 игроков.",
+      "de": "Ausgewogene Wahl für einen aktiven Server, bis zu 8 Spieler.",
+      "ua": "Збалансований вибір для активного сервера, до 8 гравців."
+     }
     },
     {
      "name": "Advanced",
      "cpu": 300,
-     "memory": 7,
+     "memory": 8,
      "disk": 15,
-     "players": 10
+     "players": 10,
+     "description": {
+      "en": "Maximum plan, up to 10 players.",
+      "ru": "Максимальный тариф, до 10 игроков.",
+      "de": "Maximaler Tarif, bis zu 10 Spieler.",
+      "ua": "Максимальний тариф, до 10 гравців."
+     }
     }
    ],
    "bounds": {
     "ram_min": 6,
-    "ram_max": 14,
+    "ram_max": 16,
     "ram_step": 1,
     "cpu_min": 2,
     "cpu_max": 6,
     "cpu_step": 1,
     "disk_min": 10,
-    "disk_max": 45,
+    "disk_max": 50,
     "disk_step": 5
    },
    "load_profile": {
@@ -945,32 +1211,50 @@
      "cpu": 300,
      "memory": 6,
      "disk": 15,
-     "players": 4
+     "players": 4,
+     "description": {
+      "en": "Entry plan: a small group of friends, up to 4 players.",
+      "ru": "Стартовый тариф: компания друзей, до 4 игроков.",
+      "de": "Einstieg: kleine Runde mit Freunden, bis zu 4 Spieler.",
+      "ua": "Стартовий тариф: компанія друзів, до 4 гравців."
+     }
     },
     {
      "name": "Basic",
      "cpu": 400,
-     "memory": 7,
+     "memory": 8,
      "disk": 20,
-     "players": 8
+     "players": 8,
+     "description": {
+      "en": "Balanced choice for an active server, up to 8 players.",
+      "ru": "Сбалансированный выбор для активного сервера, до 8 игроков.",
+      "de": "Ausgewogene Wahl für einen aktiven Server, bis zu 8 Spieler.",
+      "ua": "Збалансований вибір для активного сервера, до 8 гравців."
+     }
     },
     {
      "name": "Advanced",
      "cpu": 500,
-     "memory": 9,
+     "memory": 10,
      "disk": 25,
-     "players": 16
+     "players": 16,
+     "description": {
+      "en": "Maximum plan, up to 16 players.",
+      "ru": "Максимальный тариф, до 16 игроков.",
+      "de": "Maximaler Tarif, bis zu 16 Spieler.",
+      "ua": "Максимальний тариф, до 16 гравців."
+     }
     }
    ],
    "bounds": {
     "ram_min": 6,
-    "ram_max": 18,
+    "ram_max": 24,
     "ram_step": 1,
     "cpu_min": 3,
-    "cpu_max": 10,
+    "cpu_max": 12,
     "cpu_step": 1,
     "disk_min": 15,
-    "disk_max": 75,
+    "disk_max": 80,
     "disk_step": 5
    },
    "load_profile": {
@@ -1011,34 +1295,52 @@
     {
      "name": "Seed",
      "cpu": 300,
-     "memory": 9,
+     "memory": 10,
      "disk": 30,
-     "players": 2
+     "players": 2,
+     "description": {
+      "en": "Entry plan: a small group of friends, up to 2 players.",
+      "ru": "Стартовый тариф: компания друзей, до 2 игроков.",
+      "de": "Einstieg: kleine Runde mit Freunden, bis zu 2 Spieler.",
+      "ua": "Стартовий тариф: компанія друзів, до 2 гравців."
+     }
     },
     {
      "name": "Basic",
      "cpu": 400,
-     "memory": 10,
+     "memory": 12,
      "disk": 40,
-     "players": 4
+     "players": 4,
+     "description": {
+      "en": "Balanced choice for an active server, up to 4 players.",
+      "ru": "Сбалансированный выбор для активного сервера, до 4 игроков.",
+      "de": "Ausgewogene Wahl für einen aktiven Server, bis zu 4 Spieler.",
+      "ua": "Збалансований вибір для активного сервера, до 4 гравців."
+     }
     },
     {
      "name": "Advanced",
      "cpu": 500,
-     "memory": 12,
+     "memory": 16,
      "disk": 45,
-     "players": 6
+     "players": 6,
+     "description": {
+      "en": "Maximum plan, up to 6 players.",
+      "ru": "Максимальный тариф, до 6 игроков.",
+      "de": "Maximaler Tarif, bis zu 6 Spieler.",
+      "ua": "Максимальний тариф, до 6 гравців."
+     }
     }
    ],
    "bounds": {
-    "ram_min": 9,
-    "ram_max": 24,
+    "ram_min": 10,
+    "ram_max": 32,
     "ram_step": 1,
     "cpu_min": 3,
-    "cpu_max": 10,
+    "cpu_max": 12,
     "cpu_step": 1,
     "disk_min": 30,
-    "disk_max": 135,
+    "disk_max": 150,
     "disk_step": 5
    },
    "load_profile": {
@@ -1080,31 +1382,49 @@
     {
      "name": "Seed",
      "cpu": 300,
-     "memory": 9,
+     "memory": 10,
      "disk": 35,
-     "players": 2
+     "players": 2,
+     "description": {
+      "en": "Entry plan: a small group of friends, up to 2 players.",
+      "ru": "Стартовый тариф: компания друзей, до 2 игроков.",
+      "de": "Einstieg: kleine Runde mit Freunden, bis zu 2 Spieler.",
+      "ua": "Стартовий тариф: компанія друзів, до 2 гравців."
+     }
     },
     {
      "name": "Basic",
      "cpu": 400,
-     "memory": 11,
+     "memory": 12,
      "disk": 45,
-     "players": 4
+     "players": 4,
+     "description": {
+      "en": "Balanced choice for an active server, up to 4 players.",
+      "ru": "Сбалансированный выбор для активного сервера, до 4 игроков.",
+      "de": "Ausgewogene Wahl für einen aktiven Server, bis zu 4 Spieler.",
+      "ua": "Збалансований вибір для активного сервера, до 4 гравців."
+     }
     },
     {
      "name": "Advanced",
      "cpu": 700,
-     "memory": 18,
+     "memory": 20,
      "disk": 50,
-     "players": 10
+     "players": 10,
+     "description": {
+      "en": "Maximum plan, up to 10 players.",
+      "ru": "Максимальный тариф, до 10 игроков.",
+      "de": "Maximaler Tarif, bis zu 10 Spieler.",
+      "ua": "Максимальний тариф, до 10 гравців."
+     }
     }
    ],
    "bounds": {
-    "ram_min": 9,
-    "ram_max": 36,
+    "ram_min": 10,
+    "ram_max": 48,
     "ram_step": 1,
     "cpu_min": 3,
-    "cpu_max": 14,
+    "cpu_max": 16,
     "cpu_step": 1,
     "disk_min": 35,
     "disk_max": 150,
@@ -1151,32 +1471,50 @@
      "cpu": 300,
      "memory": 8,
      "disk": 30,
-     "players": 1
+     "players": 1,
+     "description": {
+      "en": "Entry plan: a small group of friends, up to 1 players.",
+      "ru": "Стартовый тариф: компания друзей, до 1 игроков.",
+      "de": "Einstieg: kleine Runde mit Freunden, bis zu 1 Spieler.",
+      "ua": "Стартовий тариф: компанія друзів, до 1 гравців."
+     }
     },
     {
      "name": "Basic",
      "cpu": 300,
-     "memory": 9,
+     "memory": 10,
      "disk": 40,
-     "players": 2
+     "players": 2,
+     "description": {
+      "en": "Balanced choice for an active server, up to 2 players.",
+      "ru": "Сбалансированный выбор для активного сервера, до 2 игроков.",
+      "de": "Ausgewogene Wahl für einen aktiven Server, bis zu 2 Spieler.",
+      "ua": "Збалансований вибір для активного сервера, до 2 гравців."
+     }
     },
     {
      "name": "Advanced",
      "cpu": 400,
-     "memory": 11,
+     "memory": 12,
      "disk": 45,
-     "players": 4
+     "players": 4,
+     "description": {
+      "en": "Maximum plan, up to 4 players.",
+      "ru": "Максимальный тариф, до 4 игроков.",
+      "de": "Maximaler Tarif, bis zu 4 Spieler.",
+      "ua": "Максимальний тариф, до 4 гравців."
+     }
     }
    ],
    "bounds": {
     "ram_min": 8,
-    "ram_max": 22,
+    "ram_max": 24,
     "ram_step": 1,
     "cpu_min": 3,
     "cpu_max": 8,
     "cpu_step": 1,
     "disk_min": 30,
-    "disk_max": 135,
+    "disk_max": 150,
     "disk_step": 5
    },
    "load_profile": {
@@ -1217,34 +1555,52 @@
     {
      "name": "Seed",
      "cpu": 300,
-     "memory": 7,
+     "memory": 8,
      "disk": 15,
-     "players": 4
+     "players": 4,
+     "description": {
+      "en": "Entry plan: a small group of friends, up to 4 players.",
+      "ru": "Стартовый тариф: компания друзей, до 4 игроков.",
+      "de": "Einstieg: kleine Runde mit Freunden, bis zu 4 Spieler.",
+      "ua": "Стартовий тариф: компанія друзів, до 4 гравців."
+     }
     },
     {
      "name": "Basic",
      "cpu": 400,
-     "memory": 9,
+     "memory": 10,
      "disk": 20,
-     "players": 6
+     "players": 6,
+     "description": {
+      "en": "Balanced choice for an active server, up to 6 players.",
+      "ru": "Сбалансированный выбор для активного сервера, до 6 игроков.",
+      "de": "Ausgewogene Wahl für einen aktiven Server, bis zu 6 Spieler.",
+      "ua": "Збалансований вибір для активного сервера, до 6 гравців."
+     }
     },
     {
      "name": "Advanced",
      "cpu": 500,
-     "memory": 13,
+     "memory": 16,
      "disk": 25,
-     "players": 10
+     "players": 10,
+     "description": {
+      "en": "Maximum plan, up to 10 players.",
+      "ru": "Максимальный тариф, до 10 игроков.",
+      "de": "Maximaler Tarif, bis zu 10 Spieler.",
+      "ua": "Максимальний тариф, до 10 гравців."
+     }
     }
    ],
    "bounds": {
-    "ram_min": 7,
-    "ram_max": 26,
+    "ram_min": 8,
+    "ram_max": 32,
     "ram_step": 1,
     "cpu_min": 3,
-    "cpu_max": 10,
+    "cpu_max": 12,
     "cpu_step": 1,
     "disk_min": 15,
-    "disk_max": 75,
+    "disk_max": 80,
     "disk_step": 5
    },
    "load_profile": {
@@ -1290,26 +1646,44 @@
      "cpu": 200,
      "memory": 3,
      "disk": 5,
-     "players": 4
+     "players": 4,
+     "description": {
+      "en": "Entry plan: a small group of friends, up to 4 players.",
+      "ru": "Стартовый тариф: компания друзей, до 4 игроков.",
+      "de": "Einstieg: kleine Runde mit Freunden, bis zu 4 Spieler.",
+      "ua": "Стартовий тариф: компанія друзів, до 4 гравців."
+     }
     },
     {
      "name": "Basic",
      "cpu": 200,
      "memory": 3,
      "disk": 10,
-     "players": 8
+     "players": 8,
+     "description": {
+      "en": "Balanced choice for an active server, up to 8 players.",
+      "ru": "Сбалансированный выбор для активного сервера, до 8 игроков.",
+      "de": "Ausgewogene Wahl für einen aktiven Server, bis zu 8 Spieler.",
+      "ua": "Збалансований вибір для активного сервера, до 8 гравців."
+     }
     },
     {
      "name": "Advanced",
      "cpu": 300,
      "memory": 5,
      "disk": 10,
-     "players": 16
+     "players": 16,
+     "description": {
+      "en": "Maximum plan, up to 16 players.",
+      "ru": "Максимальный тариф, до 16 игроков.",
+      "de": "Maximaler Tarif, bis zu 16 Spieler.",
+      "ua": "Максимальний тариф, до 16 гравців."
+     }
     }
    ],
    "bounds": {
     "ram_min": 3,
-    "ram_max": 10,
+    "ram_max": 12,
     "ram_step": 1,
     "cpu_min": 2,
     "cpu_max": 6,
@@ -1359,21 +1733,39 @@
      "cpu": 200,
      "memory": 2,
      "disk": 5,
-     "players": 5
+     "players": 5,
+     "description": {
+      "en": "Entry plan: a small group of friends, up to 5 players.",
+      "ru": "Стартовый тариф: компания друзей, до 5 игроков.",
+      "de": "Einstieg: kleine Runde mit Freunden, bis zu 5 Spieler.",
+      "ua": "Стартовий тариф: компанія друзів, до 5 гравців."
+     }
     },
     {
      "name": "Basic",
      "cpu": 200,
      "memory": 2,
      "disk": 10,
-     "players": 10
+     "players": 10,
+     "description": {
+      "en": "Balanced choice for an active server, up to 10 players.",
+      "ru": "Сбалансированный выбор для активного сервера, до 10 игроков.",
+      "de": "Ausgewogene Wahl für einen aktiven Server, bis zu 10 Spieler.",
+      "ua": "Збалансований вибір для активного сервера, до 10 гравців."
+     }
     },
     {
      "name": "Advanced",
      "cpu": 200,
      "memory": 4,
      "disk": 10,
-     "players": 25
+     "players": 25,
+     "description": {
+      "en": "Maximum plan, up to 25 players.",
+      "ru": "Максимальный тариф, до 25 игроков.",
+      "de": "Maximaler Tarif, bis zu 25 Spieler.",
+      "ua": "Максимальний тариф, до 25 гравців."
+     }
     }
    ],
    "bounds": {
@@ -1427,21 +1819,39 @@
      "cpu": 200,
      "memory": 1,
      "disk": 5,
-     "players": 4
+     "players": 4,
+     "description": {
+      "en": "Entry plan: a small group of friends, up to 4 players.",
+      "ru": "Стартовый тариф: компания друзей, до 4 игроков.",
+      "de": "Einstieg: kleine Runde mit Freunden, bis zu 4 Spieler.",
+      "ua": "Стартовий тариф: компанія друзів, до 4 гравців."
+     }
     },
     {
      "name": "Basic",
      "cpu": 200,
      "memory": 1,
      "disk": 5,
-     "players": 10
+     "players": 10,
+     "description": {
+      "en": "Balanced choice for an active server, up to 10 players.",
+      "ru": "Сбалансированный выбор для активного сервера, до 10 игроков.",
+      "de": "Ausgewogene Wahl für einen aktiven Server, bis zu 10 Spieler.",
+      "ua": "Збалансований вибір для активного сервера, до 10 гравців."
+     }
     },
     {
      "name": "Advanced",
      "cpu": 200,
      "memory": 1,
      "disk": 5,
-     "players": 20
+     "players": 20,
+     "description": {
+      "en": "Maximum plan, up to 20 players.",
+      "ru": "Максимальный тариф, до 20 игроков.",
+      "de": "Maximaler Tarif, bis zu 20 Spieler.",
+      "ua": "Максимальний тариф, до 20 гравців."
+     }
     }
    ],
    "bounds": {
@@ -1452,7 +1862,7 @@
     "cpu_max": 4,
     "cpu_step": 1,
     "disk_min": 5,
-    "disk_max": 15,
+    "disk_max": 20,
     "disk_step": 5
    },
    "load_profile": {
@@ -1496,32 +1906,50 @@
      "cpu": 200,
      "memory": 4,
      "disk": 10,
-     "players": 20
+     "players": 20,
+     "description": {
+      "en": "Entry plan: a small group of friends, up to 20 players.",
+      "ru": "Стартовый тариф: компания друзей, до 20 игроков.",
+      "de": "Einstieg: kleine Runde mit Freunden, bis zu 20 Spieler.",
+      "ua": "Стартовий тариф: компанія друзів, до 20 гравців."
+     }
     },
     {
      "name": "Basic",
      "cpu": 300,
      "memory": 5,
      "disk": 15,
-     "players": 50
+     "players": 50,
+     "description": {
+      "en": "Balanced choice for an active server, up to 50 players.",
+      "ru": "Сбалансированный выбор для активного сервера, до 50 игроков.",
+      "de": "Ausgewogene Wahl für einen aktiven Server, bis zu 50 Spieler.",
+      "ua": "Збалансований вибір для активного сервера, до 50 гравців."
+     }
     },
     {
      "name": "Advanced",
      "cpu": 400,
-     "memory": 7,
+     "memory": 8,
      "disk": 15,
-     "players": 100
+     "players": 100,
+     "description": {
+      "en": "Maximum plan, up to 100 players.",
+      "ru": "Максимальный тариф, до 100 игроков.",
+      "de": "Maximaler Tarif, bis zu 100 Spieler.",
+      "ua": "Максимальний тариф, до 100 гравців."
+     }
     }
    ],
    "bounds": {
     "ram_min": 4,
-    "ram_max": 14,
+    "ram_max": 16,
     "ram_step": 1,
     "cpu_min": 2,
     "cpu_max": 8,
     "cpu_step": 1,
     "disk_min": 10,
-    "disk_max": 45,
+    "disk_max": 50,
     "disk_step": 5
    },
    "load_profile": {
@@ -1562,34 +1990,52 @@
     {
      "name": "Seed",
      "cpu": 400,
-     "memory": 7,
+     "memory": 8,
      "disk": 25,
-     "players": 4
+     "players": 4,
+     "description": {
+      "en": "Entry plan: a small group of friends, up to 4 players.",
+      "ru": "Стартовый тариф: компания друзей, до 4 игроков.",
+      "de": "Einstieg: kleine Runde mit Freunden, bis zu 4 Spieler.",
+      "ua": "Стартовий тариф: компанія друзів, до 4 гравців."
+     }
     },
     {
      "name": "Basic",
      "cpu": 400,
-     "memory": 8,
+     "memory": 10,
      "disk": 30,
-     "players": 6
+     "players": 6,
+     "description": {
+      "en": "Balanced choice for an active server, up to 6 players.",
+      "ru": "Сбалансированный выбор для активного сервера, до 6 игроков.",
+      "de": "Ausgewogene Wahl für einen aktiven Server, bis zu 6 Spieler.",
+      "ua": "Збалансований вибір для активного сервера, до 6 гравців."
+     }
     },
     {
      "name": "Advanced",
      "cpu": 500,
-     "memory": 9,
+     "memory": 12,
      "disk": 35,
-     "players": 10
+     "players": 10,
+     "description": {
+      "en": "Maximum plan, up to 10 players.",
+      "ru": "Максимальный тариф, до 10 игроков.",
+      "de": "Maximaler Tarif, bis zu 10 Spieler.",
+      "ua": "Максимальний тариф, до 10 гравців."
+     }
     }
    ],
    "bounds": {
-    "ram_min": 7,
-    "ram_max": 18,
+    "ram_min": 8,
+    "ram_max": 24,
     "ram_step": 1,
     "cpu_min": 4,
-    "cpu_max": 10,
+    "cpu_max": 12,
     "cpu_step": 1,
     "disk_min": 25,
-    "disk_max": 105,
+    "disk_max": 120,
     "disk_step": 5
    },
    "load_profile": {
@@ -1634,32 +2080,50 @@
      "cpu": 400,
      "memory": 10,
      "disk": 40,
-     "players": 10
+     "players": 10,
+     "description": {
+      "en": "Entry plan: a small group of friends, up to 10 players.",
+      "ru": "Стартовый тариф: компания друзей, до 10 игроков.",
+      "de": "Einstieg: kleine Runde mit Freunden, bis zu 10 Spieler.",
+      "ua": "Стартовий тариф: компанія друзів, до 10 гравців."
+     }
     },
     {
      "name": "Basic",
      "cpu": 600,
-     "memory": 11,
+     "memory": 12,
      "disk": 50,
-     "players": 20
+     "players": 20,
+     "description": {
+      "en": "Balanced choice for an active server, up to 20 players.",
+      "ru": "Сбалансированный выбор для активного сервера, до 20 игроков.",
+      "de": "Ausgewogene Wahl für einen aktiven Server, bis zu 20 Spieler.",
+      "ua": "Збалансований вибір для активного сервера, до 20 гравців."
+     }
     },
     {
      "name": "Advanced",
      "cpu": 700,
-     "memory": 14,
+     "memory": 16,
      "disk": 60,
-     "players": 50
+     "players": 50,
+     "description": {
+      "en": "Maximum plan, up to 50 players.",
+      "ru": "Максимальный тариф, до 50 игроков.",
+      "de": "Maximaler Tarif, bis zu 50 Spieler.",
+      "ua": "Максимальний тариф, до 50 гравців."
+     }
     }
    ],
    "bounds": {
     "ram_min": 10,
-    "ram_max": 28,
+    "ram_max": 32,
     "ram_step": 1,
     "cpu_min": 4,
-    "cpu_max": 14,
+    "cpu_max": 16,
     "cpu_step": 1,
     "disk_min": 40,
-    "disk_max": 180,
+    "disk_max": 200,
     "disk_step": 5
    },
    "load_profile": {
@@ -1703,21 +2167,39 @@
      "cpu": 200,
      "memory": 2,
      "disk": 5,
-     "players": 6
+     "players": 6,
+     "description": {
+      "en": "Entry plan: a small group of friends, up to 6 players.",
+      "ru": "Стартовый тариф: компания друзей, до 6 игроков.",
+      "de": "Einstieg: kleine Runde mit Freunden, bis zu 6 Spieler.",
+      "ua": "Стартовий тариф: компанія друзів, до 6 гравців."
+     }
     },
     {
      "name": "Basic",
      "cpu": 200,
      "memory": 3,
      "disk": 10,
-     "players": 12
+     "players": 12,
+     "description": {
+      "en": "Balanced choice for an active server, up to 12 players.",
+      "ru": "Сбалансированный выбор для активного сервера, до 12 игроков.",
+      "de": "Ausgewogene Wahl für einen aktiven Server, bis zu 12 Spieler.",
+      "ua": "Збалансований вибір для активного сервера, до 12 гравців."
+     }
     },
     {
      "name": "Advanced",
      "cpu": 200,
      "memory": 3,
      "disk": 10,
-     "players": 20
+     "players": 20,
+     "description": {
+      "en": "Maximum plan, up to 20 players.",
+      "ru": "Максимальный тариф, до 20 игроков.",
+      "de": "Maximaler Tarif, bis zu 20 Spieler.",
+      "ua": "Максимальний тариф, до 20 гравців."
+     }
     }
    ],
    "bounds": {
@@ -1774,21 +2256,39 @@
      "cpu": 200,
      "memory": 2,
      "disk": 5,
-     "players": 6
+     "players": 6,
+     "description": {
+      "en": "Entry plan: a small group of friends, up to 6 players.",
+      "ru": "Стартовый тариф: компания друзей, до 6 игроков.",
+      "de": "Einstieg: kleine Runde mit Freunden, bis zu 6 Spieler.",
+      "ua": "Стартовий тариф: компанія друзів, до 6 гравців."
+     }
     },
     {
      "name": "Basic",
      "cpu": 200,
      "memory": 2,
      "disk": 10,
-     "players": 12
+     "players": 12,
+     "description": {
+      "en": "Balanced choice for an active server, up to 12 players.",
+      "ru": "Сбалансированный выбор для активного сервера, до 12 игроков.",
+      "de": "Ausgewogene Wahl für einen aktiven Server, bis zu 12 Spieler.",
+      "ua": "Збалансований вибір для активного сервера, до 12 гравців."
+     }
     },
     {
      "name": "Advanced",
      "cpu": 200,
      "memory": 3,
      "disk": 10,
-     "players": 25
+     "players": 25,
+     "description": {
+      "en": "Maximum plan, up to 25 players.",
+      "ru": "Максимальный тариф, до 25 игроков.",
+      "de": "Maximaler Tarif, bis zu 25 Spieler.",
+      "ua": "Максимальний тариф, до 25 гравців."
+     }
     }
    ],
    "bounds": {
@@ -1842,21 +2342,39 @@
      "cpu": 200,
      "memory": 3,
      "disk": 5,
-     "players": 6
+     "players": 6,
+     "description": {
+      "en": "Entry plan: a small group of friends, up to 6 players.",
+      "ru": "Стартовый тариф: компания друзей, до 6 игроков.",
+      "de": "Einstieg: kleine Runde mit Freunden, bis zu 6 Spieler.",
+      "ua": "Стартовий тариф: компанія друзів, до 6 гравців."
+     }
     },
     {
      "name": "Basic",
      "cpu": 200,
      "memory": 4,
      "disk": 10,
-     "players": 12
+     "players": 12,
+     "description": {
+      "en": "Balanced choice for an active server, up to 12 players.",
+      "ru": "Сбалансированный выбор для активного сервера, до 12 игроков.",
+      "de": "Ausgewogene Wahl für einen aktiven Server, bis zu 12 Spieler.",
+      "ua": "Збалансований вибір для активного сервера, до 12 гравців."
+     }
     },
     {
      "name": "Advanced",
      "cpu": 300,
      "memory": 6,
      "disk": 10,
-     "players": 32
+     "players": 32,
+     "description": {
+      "en": "Maximum plan, up to 32 players.",
+      "ru": "Максимальный тариф, до 32 игроков.",
+      "de": "Maximaler Tarif, bis zu 32 Spieler.",
+      "ua": "Максимальний тариф, до 32 гравців."
+     }
     }
    ],
    "bounds": {
@@ -1910,21 +2428,39 @@
      "cpu": 200,
      "memory": 2,
      "disk": 5,
-     "players": 2
+     "players": 2,
+     "description": {
+      "en": "Entry plan: a small group of friends, up to 2 players.",
+      "ru": "Стартовый тариф: компания друзей, до 2 игроков.",
+      "de": "Einstieg: kleine Runde mit Freunden, bis zu 2 Spieler.",
+      "ua": "Стартовий тариф: компанія друзів, до 2 гравців."
+     }
     },
     {
      "name": "Basic",
      "cpu": 200,
      "memory": 2,
      "disk": 10,
-     "players": 4
+     "players": 4,
+     "description": {
+      "en": "Balanced choice for an active server, up to 4 players.",
+      "ru": "Сбалансированный выбор для активного сервера, до 4 игроков.",
+      "de": "Ausgewogene Wahl für einen aktiven Server, bis zu 4 Spieler.",
+      "ua": "Збалансований вибір для активного сервера, до 4 гравців."
+     }
     },
     {
      "name": "Advanced",
      "cpu": 200,
      "memory": 2,
      "disk": 10,
-     "players": 8
+     "players": 8,
+     "description": {
+      "en": "Maximum plan, up to 8 players.",
+      "ru": "Максимальный тариф, до 8 игроков.",
+      "de": "Maximaler Tarif, bis zu 8 Spieler.",
+      "ua": "Максимальний тариф, до 8 гравців."
+     }
     }
    ],
    "bounds": {
@@ -1978,32 +2514,50 @@
      "cpu": 200,
      "memory": 4,
      "disk": 10,
-     "players": 8
+     "players": 8,
+     "description": {
+      "en": "Entry plan: a small group of friends, up to 8 players.",
+      "ru": "Стартовый тариф: компания друзей, до 8 игроков.",
+      "de": "Einstieg: kleine Runde mit Freunden, bis zu 8 Spieler.",
+      "ua": "Стартовий тариф: компанія друзів, до 8 гравців."
+     }
     },
     {
      "name": "Basic",
      "cpu": 300,
      "memory": 5,
      "disk": 15,
-     "players": 16
+     "players": 16,
+     "description": {
+      "en": "Balanced choice for an active server, up to 16 players.",
+      "ru": "Сбалансированный выбор для активного сервера, до 16 игроков.",
+      "de": "Ausgewogene Wahl für einen aktiven Server, bis zu 16 Spieler.",
+      "ua": "Збалансований вибір для активного сервера, до 16 гравців."
+     }
     },
     {
      "name": "Advanced",
      "cpu": 400,
-     "memory": 7,
+     "memory": 8,
      "disk": 15,
-     "players": 32
+     "players": 32,
+     "description": {
+      "en": "Maximum plan, up to 32 players.",
+      "ru": "Максимальный тариф, до 32 игроков.",
+      "de": "Maximaler Tarif, bis zu 32 Spieler.",
+      "ua": "Максимальний тариф, до 32 гравців."
+     }
     }
    ],
    "bounds": {
     "ram_min": 4,
-    "ram_max": 14,
+    "ram_max": 16,
     "ram_step": 1,
     "cpu_min": 2,
     "cpu_max": 8,
     "cpu_step": 1,
     "disk_min": 10,
-    "disk_max": 45,
+    "disk_max": 50,
     "disk_step": 5
    },
    "load_profile": {
@@ -2046,26 +2600,44 @@
      "cpu": 200,
      "memory": 3,
      "disk": 5,
-     "players": 20
+     "players": 20,
+     "description": {
+      "en": "Entry plan: a small group of friends, up to 20 players.",
+      "ru": "Стартовый тариф: компания друзей, до 20 игроков.",
+      "de": "Einstieg: kleine Runde mit Freunden, bis zu 20 Spieler.",
+      "ua": "Стартовий тариф: компанія друзів, до 20 гравців."
+     }
     },
     {
      "name": "Basic",
      "cpu": 200,
      "memory": 4,
      "disk": 10,
-     "players": 50
+     "players": 50,
+     "description": {
+      "en": "Balanced choice for an active server, up to 50 players.",
+      "ru": "Сбалансированный выбор для активного сервера, до 50 игроков.",
+      "de": "Ausgewogene Wahl für einen aktiven Server, bis zu 50 Spieler.",
+      "ua": "Збалансований вибір для активного сервера, до 50 гравців."
+     }
     },
     {
      "name": "Advanced",
      "cpu": 300,
      "memory": 5,
      "disk": 10,
-     "players": 100
+     "players": 100,
+     "description": {
+      "en": "Maximum plan, up to 100 players.",
+      "ru": "Максимальный тариф, до 100 игроков.",
+      "de": "Maximaler Tarif, bis zu 100 Spieler.",
+      "ua": "Максимальний тариф, до 100 гравців."
+     }
     }
    ],
    "bounds": {
     "ram_min": 3,
-    "ram_max": 10,
+    "ram_max": 12,
     "ram_step": 1,
     "cpu_min": 2,
     "cpu_max": 6,
@@ -2115,21 +2687,39 @@
      "cpu": 200,
      "memory": 2,
      "disk": 5,
-     "players": 20
+     "players": 20,
+     "description": {
+      "en": "Entry plan: a small group of friends, up to 20 players.",
+      "ru": "Стартовый тариф: компания друзей, до 20 игроков.",
+      "de": "Einstieg: kleine Runde mit Freunden, bis zu 20 Spieler.",
+      "ua": "Стартовий тариф: компанія друзів, до 20 гравців."
+     }
     },
     {
      "name": "Basic",
      "cpu": 200,
      "memory": 3,
      "disk": 10,
-     "players": 50
+     "players": 50,
+     "description": {
+      "en": "Balanced choice for an active server, up to 50 players.",
+      "ru": "Сбалансированный выбор для активного сервера, до 50 игроков.",
+      "de": "Ausgewogene Wahl für einen aktiven Server, bis zu 50 Spieler.",
+      "ua": "Збалансований вибір для активного сервера, до 50 гравців."
+     }
     },
     {
      "name": "Advanced",
      "cpu": 200,
      "memory": 4,
      "disk": 10,
-     "players": 100
+     "players": 100,
+     "description": {
+      "en": "Maximum plan, up to 100 players.",
+      "ru": "Максимальный тариф, до 100 игроков.",
+      "de": "Maximaler Tarif, bis zu 100 Spieler.",
+      "ua": "Максимальний тариф, до 100 гравців."
+     }
     }
    ],
    "bounds": {
@@ -2183,21 +2773,39 @@
      "cpu": 200,
      "memory": 1,
      "disk": 5,
-     "players": 4
+     "players": 4,
+     "description": {
+      "en": "Entry plan: a small group of friends, up to 4 players.",
+      "ru": "Стартовый тариф: компания друзей, до 4 игроков.",
+      "de": "Einstieg: kleine Runde mit Freunden, bis zu 4 Spieler.",
+      "ua": "Стартовий тариф: компанія друзів, до 4 гравців."
+     }
     },
     {
      "name": "Basic",
      "cpu": 200,
      "memory": 1,
      "disk": 10,
-     "players": 8
+     "players": 8,
+     "description": {
+      "en": "Balanced choice for an active server, up to 8 players.",
+      "ru": "Сбалансированный выбор для активного сервера, до 8 игроков.",
+      "de": "Ausgewogene Wahl für einen aktiven Server, bis zu 8 Spieler.",
+      "ua": "Збалансований вибір для активного сервера, до 8 гравців."
+     }
     },
     {
      "name": "Advanced",
      "cpu": 200,
      "memory": 1,
      "disk": 10,
-     "players": 16
+     "players": 16,
+     "description": {
+      "en": "Maximum plan, up to 16 players.",
+      "ru": "Максимальный тариф, до 16 игроков.",
+      "de": "Maximaler Tarif, bis zu 16 Spieler.",
+      "ua": "Максимальний тариф, до 16 гравців."
+     }
     }
    ],
    "bounds": {
@@ -2251,21 +2859,39 @@
      "cpu": 200,
      "memory": 1,
      "disk": 5,
-     "players": 8
+     "players": 8,
+     "description": {
+      "en": "Entry plan: a small group of friends, up to 8 players.",
+      "ru": "Стартовый тариф: компания друзей, до 8 игроков.",
+      "de": "Einstieg: kleine Runde mit Freunden, bis zu 8 Spieler.",
+      "ua": "Стартовий тариф: компанія друзів, до 8 гравців."
+     }
     },
     {
      "name": "Basic",
      "cpu": 200,
      "memory": 1,
      "disk": 5,
-     "players": 20
+     "players": 20,
+     "description": {
+      "en": "Balanced choice for an active server, up to 20 players.",
+      "ru": "Сбалансированный выбор для активного сервера, до 20 игроков.",
+      "de": "Ausgewogene Wahl für einen aktiven Server, bis zu 20 Spieler.",
+      "ua": "Збалансований вибір для активного сервера, до 20 гравців."
+     }
     },
     {
      "name": "Advanced",
      "cpu": 200,
      "memory": 1,
      "disk": 5,
-     "players": 50
+     "players": 50,
+     "description": {
+      "en": "Maximum plan, up to 50 players.",
+      "ru": "Максимальный тариф, до 50 игроков.",
+      "de": "Maximaler Tarif, bis zu 50 Spieler.",
+      "ua": "Максимальний тариф, до 50 гравців."
+     }
     }
    ],
    "bounds": {
@@ -2276,7 +2902,7 @@
     "cpu_max": 4,
     "cpu_step": 1,
     "disk_min": 5,
-    "disk_max": 15,
+    "disk_max": 20,
     "disk_step": 5
    },
    "load_profile": {
@@ -2319,21 +2945,39 @@
      "cpu": 200,
      "memory": 2,
      "disk": 5,
-     "players": 10
+     "players": 10,
+     "description": {
+      "en": "Entry plan: a small group of friends, up to 10 players.",
+      "ru": "Стартовый тариф: компания друзей, до 10 игроков.",
+      "de": "Einstieg: kleine Runde mit Freunden, bis zu 10 Spieler.",
+      "ua": "Стартовий тариф: компанія друзів, до 10 гравців."
+     }
     },
     {
      "name": "Basic",
      "cpu": 200,
      "memory": 2,
      "disk": 5,
-     "players": 25
+     "players": 25,
+     "description": {
+      "en": "Balanced choice for an active server, up to 25 players.",
+      "ru": "Сбалансированный выбор для активного сервера, до 25 игроков.",
+      "de": "Ausgewogene Wahl für einen aktiven Server, bis zu 25 Spieler.",
+      "ua": "Збалансований вибір для активного сервера, до 25 гравців."
+     }
     },
     {
      "name": "Advanced",
      "cpu": 200,
      "memory": 2,
      "disk": 5,
-     "players": 50
+     "players": 50,
+     "description": {
+      "en": "Maximum plan, up to 50 players.",
+      "ru": "Максимальный тариф, до 50 игроков.",
+      "de": "Maximaler Tarif, bis zu 50 Spieler.",
+      "ua": "Максимальний тариф, до 50 гравців."
+     }
     }
    ],
    "bounds": {
@@ -2344,7 +2988,7 @@
     "cpu_max": 4,
     "cpu_step": 1,
     "disk_min": 5,
-    "disk_max": 15,
+    "disk_max": 20,
     "disk_step": 5
    },
    "load_profile": {
@@ -2389,32 +3033,50 @@
      "cpu": 200,
      "memory": 4,
      "disk": 20,
-     "players": 16
+     "players": 16,
+     "description": {
+      "en": "Entry plan: a small group of friends, up to 16 players.",
+      "ru": "Стартовый тариф: компания друзей, до 16 игроков.",
+      "de": "Einstieg: kleine Runde mit Freunden, bis zu 16 Spieler.",
+      "ua": "Стартовий тариф: компанія друзів, до 16 гравців."
+     }
     },
     {
      "name": "Basic",
      "cpu": 300,
      "memory": 5,
      "disk": 25,
-     "players": 32
+     "players": 32,
+     "description": {
+      "en": "Balanced choice for an active server, up to 32 players.",
+      "ru": "Сбалансированный выбор для активного сервера, до 32 игроков.",
+      "de": "Ausgewogene Wahl für einen aktiven Server, bis zu 32 Spieler.",
+      "ua": "Збалансований вибір для активного сервера, до 32 гравців."
+     }
     },
     {
      "name": "Advanced",
      "cpu": 300,
      "memory": 5,
      "disk": 30,
-     "players": 40
+     "players": 40,
+     "description": {
+      "en": "Maximum plan, up to 40 players.",
+      "ru": "Максимальный тариф, до 40 игроков.",
+      "de": "Maximaler Tarif, bis zu 40 Spieler.",
+      "ua": "Максимальний тариф, до 40 гравців."
+     }
     }
    ],
    "bounds": {
     "ram_min": 4,
-    "ram_max": 10,
+    "ram_max": 12,
     "ram_step": 1,
     "cpu_min": 2,
     "cpu_max": 6,
     "cpu_step": 1,
     "disk_min": 20,
-    "disk_max": 90,
+    "disk_max": 100,
     "disk_step": 5
    },
    "load_profile": {
@@ -2457,21 +3119,39 @@
      "cpu": 200,
      "memory": 2,
      "disk": 10,
-     "players": 16
+     "players": 16,
+     "description": {
+      "en": "Entry plan: a small group of friends, up to 16 players.",
+      "ru": "Стартовый тариф: компания друзей, до 16 игроков.",
+      "de": "Einstieg: kleine Runde mit Freunden, bis zu 16 Spieler.",
+      "ua": "Стартовий тариф: компанія друзів, до 16 гравців."
+     }
     },
     {
      "name": "Basic",
      "cpu": 200,
      "memory": 2,
      "disk": 10,
-     "players": 24
+     "players": 24,
+     "description": {
+      "en": "Balanced choice for an active server, up to 24 players.",
+      "ru": "Сбалансированный выбор для активного сервера, до 24 игроков.",
+      "de": "Ausgewogene Wahl für einen aktiven Server, bis zu 24 Spieler.",
+      "ua": "Збалансований вибір для активного сервера, до 24 гравців."
+     }
     },
     {
      "name": "Advanced",
      "cpu": 200,
      "memory": 2,
      "disk": 15,
-     "players": 32
+     "players": 32,
+     "description": {
+      "en": "Maximum plan, up to 32 players.",
+      "ru": "Максимальный тариф, до 32 игроков.",
+      "de": "Maximaler Tarif, bis zu 32 Spieler.",
+      "ua": "Максимальний тариф, до 32 гравців."
+     }
     }
    ],
    "bounds": {
@@ -2482,7 +3162,7 @@
     "cpu_max": 4,
     "cpu_step": 1,
     "disk_min": 10,
-    "disk_max": 45,
+    "disk_max": 50,
     "disk_step": 5
    },
    "load_profile": {
@@ -2526,32 +3206,50 @@
      "cpu": 300,
      "memory": 6,
      "disk": 25,
-     "players": 16
+     "players": 16,
+     "description": {
+      "en": "Entry plan: a small group of friends, up to 16 players.",
+      "ru": "Стартовый тариф: компания друзей, до 16 игроков.",
+      "de": "Einstieg: kleine Runde mit Freunden, bis zu 16 Spieler.",
+      "ua": "Стартовий тариф: компанія друзів, до 16 гравців."
+     }
     },
     {
      "name": "Basic",
      "cpu": 400,
-     "memory": 7,
+     "memory": 8,
      "disk": 30,
-     "players": 24
+     "players": 24,
+     "description": {
+      "en": "Balanced choice for an active server, up to 24 players.",
+      "ru": "Сбалансированный выбор для активного сервера, до 24 игроков.",
+      "de": "Ausgewogene Wahl für einen aktiven Server, bis zu 24 Spieler.",
+      "ua": "Збалансований вибір для активного сервера, до 24 гравців."
+     }
     },
     {
      "name": "Advanced",
      "cpu": 400,
-     "memory": 8,
+     "memory": 10,
      "disk": 35,
-     "players": 32
+     "players": 32,
+     "description": {
+      "en": "Maximum plan, up to 32 players.",
+      "ru": "Максимальный тариф, до 32 игроков.",
+      "de": "Maximaler Tarif, bis zu 32 Spieler.",
+      "ua": "Максимальний тариф, до 32 гравців."
+     }
     }
    ],
    "bounds": {
     "ram_min": 6,
-    "ram_max": 16,
+    "ram_max": 24,
     "ram_step": 1,
     "cpu_min": 3,
     "cpu_max": 8,
     "cpu_step": 1,
     "disk_min": 25,
-    "disk_max": 105,
+    "disk_max": 120,
     "disk_step": 5
    },
    "load_profile": {
@@ -2594,34 +3292,52 @@
     {
      "name": "Seed",
      "cpu": 400,
-     "memory": 7,
+     "memory": 8,
      "disk": 45,
-     "players": 40
+     "players": 40,
+     "description": {
+      "en": "Entry plan: a small group of friends, up to 40 players.",
+      "ru": "Стартовый тариф: компания друзей, до 40 игроков.",
+      "de": "Einstieg: kleine Runde mit Freunden, bis zu 40 Spieler.",
+      "ua": "Стартовий тариф: компанія друзів, до 40 гравців."
+     }
     },
     {
      "name": "Basic",
      "cpu": 400,
-     "memory": 8,
-     "disk": 55,
-     "players": 64
+     "memory": 10,
+     "disk": 60,
+     "players": 64,
+     "description": {
+      "en": "Balanced choice for an active server, up to 64 players.",
+      "ru": "Сбалансированный выбор для активного сервера, до 64 игроков.",
+      "de": "Ausgewogene Wahl für einen aktiven Server, bis zu 64 Spieler.",
+      "ua": "Збалансований вибір для активного сервера, до 64 гравців."
+     }
     },
     {
      "name": "Advanced",
      "cpu": 500,
-     "memory": 9,
-     "disk": 65,
-     "players": 80
+     "memory": 12,
+     "disk": 70,
+     "players": 80,
+     "description": {
+      "en": "Maximum plan, up to 80 players.",
+      "ru": "Максимальный тариф, до 80 игроков.",
+      "de": "Maximaler Tarif, bis zu 80 Spieler.",
+      "ua": "Максимальний тариф, до 80 гравців."
+     }
     }
    ],
    "bounds": {
-    "ram_min": 7,
-    "ram_max": 18,
+    "ram_min": 8,
+    "ram_max": 24,
     "ram_step": 1,
     "cpu_min": 4,
-    "cpu_max": 10,
+    "cpu_max": 12,
     "cpu_step": 1,
     "disk_min": 45,
-    "disk_max": 195,
+    "disk_max": 250,
     "disk_step": 5
    },
    "load_profile": {
@@ -2664,21 +3380,39 @@
      "cpu": 200,
      "memory": 2,
      "disk": 40,
-     "players": 16
+     "players": 16,
+     "description": {
+      "en": "Entry plan: a small group of friends, up to 16 players.",
+      "ru": "Стартовый тариф: компания друзей, до 16 игроков.",
+      "de": "Einstieg: kleine Runde mit Freunden, bis zu 16 Spieler.",
+      "ua": "Стартовий тариф: компанія друзів, до 16 гравців."
+     }
     },
     {
      "name": "Basic",
      "cpu": 200,
      "memory": 2,
      "disk": 50,
-     "players": 24
+     "players": 24,
+     "description": {
+      "en": "Balanced choice for an active server, up to 24 players.",
+      "ru": "Сбалансированный выбор для активного сервера, до 24 игроков.",
+      "de": "Ausgewogene Wahl für einen aktiven Server, bis zu 24 Spieler.",
+      "ua": "Збалансований вибір для активного сервера, до 24 гравців."
+     }
     },
     {
      "name": "Advanced",
      "cpu": 200,
      "memory": 2,
      "disk": 60,
-     "players": 32
+     "players": 32,
+     "description": {
+      "en": "Maximum plan, up to 32 players.",
+      "ru": "Максимальный тариф, до 32 игроков.",
+      "de": "Maximaler Tarif, bis zu 32 Spieler.",
+      "ua": "Максимальний тариф, до 32 гравців."
+     }
     }
    ],
    "bounds": {
@@ -2689,7 +3423,7 @@
     "cpu_max": 4,
     "cpu_step": 1,
     "disk_min": 40,
-    "disk_max": 180,
+    "disk_max": 200,
     "disk_step": 5
    },
    "load_profile": {
@@ -2732,21 +3466,39 @@
      "cpu": 200,
      "memory": 1,
      "disk": 10,
-     "players": 8
+     "players": 8,
+     "description": {
+      "en": "Entry plan: a small group of friends, up to 8 players.",
+      "ru": "Стартовый тариф: компания друзей, до 8 игроков.",
+      "de": "Einstieg: kleine Runde mit Freunden, bis zu 8 Spieler.",
+      "ua": "Стартовий тариф: компанія друзів, до 8 гравців."
+     }
     },
     {
      "name": "Basic",
      "cpu": 200,
      "memory": 1,
      "disk": 10,
-     "players": 12
+     "players": 12,
+     "description": {
+      "en": "Balanced choice for an active server, up to 12 players.",
+      "ru": "Сбалансированный выбор для активного сервера, до 12 игроков.",
+      "de": "Ausgewogene Wahl für einen aktiven Server, bis zu 12 Spieler.",
+      "ua": "Збалансований вибір для активного сервера, до 12 гравців."
+     }
     },
     {
      "name": "Advanced",
      "cpu": 200,
      "memory": 1,
      "disk": 15,
-     "players": 16
+     "players": 16,
+     "description": {
+      "en": "Maximum plan, up to 16 players.",
+      "ru": "Максимальный тариф, до 16 игроков.",
+      "de": "Maximaler Tarif, bis zu 16 Spieler.",
+      "ua": "Максимальний тариф, до 16 гравців."
+     }
     }
    ],
    "bounds": {
@@ -2757,7 +3509,7 @@
     "cpu_max": 4,
     "cpu_step": 1,
     "disk_min": 10,
-    "disk_max": 45,
+    "disk_max": 50,
     "disk_step": 5
    },
    "load_profile": {
@@ -2800,21 +3552,39 @@
      "cpu": 200,
      "memory": 1,
      "disk": 10,
-     "players": 2
+     "players": 2,
+     "description": {
+      "en": "Entry plan: a small group of friends, up to 2 players.",
+      "ru": "Стартовый тариф: компания друзей, до 2 игроков.",
+      "de": "Einstieg: kleine Runde mit Freunden, bis zu 2 Spieler.",
+      "ua": "Стартовий тариф: компанія друзів, до 2 гравців."
+     }
     },
     {
      "name": "Basic",
      "cpu": 200,
      "memory": 1,
      "disk": 10,
-     "players": 4
+     "players": 4,
+     "description": {
+      "en": "Balanced choice for an active server, up to 4 players.",
+      "ru": "Сбалансированный выбор для активного сервера, до 4 игроков.",
+      "de": "Ausgewogene Wahl für einen aktiven Server, bis zu 4 Spieler.",
+      "ua": "Збалансований вибір для активного сервера, до 4 гравців."
+     }
     },
     {
      "name": "Advanced",
      "cpu": 200,
      "memory": 2,
      "disk": 10,
-     "players": 8
+     "players": 8,
+     "description": {
+      "en": "Maximum plan, up to 8 players.",
+      "ru": "Максимальный тариф, до 8 игроков.",
+      "de": "Maximaler Tarif, bis zu 8 Spieler.",
+      "ua": "Максимальний тариф, до 8 гравців."
+     }
     }
    ],
    "bounds": {
@@ -2868,21 +3638,39 @@
      "cpu": 200,
      "memory": 1,
      "disk": 5,
-     "players": 12
+     "players": 12,
+     "description": {
+      "en": "Entry plan: a small group of friends, up to 12 players.",
+      "ru": "Стартовый тариф: компания друзей, до 12 игроков.",
+      "de": "Einstieg: kleine Runde mit Freunden, bis zu 12 Spieler.",
+      "ua": "Стартовий тариф: компанія друзів, до 12 гравців."
+     }
     },
     {
      "name": "Basic",
      "cpu": 200,
      "memory": 1,
      "disk": 10,
-     "players": 24
+     "players": 24,
+     "description": {
+      "en": "Balanced choice for an active server, up to 24 players.",
+      "ru": "Сбалансированный выбор для активного сервера, до 24 игроков.",
+      "de": "Ausgewogene Wahl für einen aktiven Server, bis zu 24 Spieler.",
+      "ua": "Збалансований вибір для активного сервера, до 24 гравців."
+     }
     },
     {
      "name": "Advanced",
      "cpu": 200,
      "memory": 2,
      "disk": 10,
-     "players": 32
+     "players": 32,
+     "description": {
+      "en": "Maximum plan, up to 32 players.",
+      "ru": "Максимальный тариф, до 32 игроков.",
+      "de": "Maximaler Tarif, bis zu 32 Spieler.",
+      "ua": "Максимальний тариф, до 32 гравців."
+     }
     }
    ],
    "bounds": {
@@ -2936,21 +3724,39 @@
      "cpu": 200,
      "memory": 1,
      "disk": 5,
-     "players": 4
+     "players": 4,
+     "description": {
+      "en": "Entry plan: a small group of friends, up to 4 players.",
+      "ru": "Стартовый тариф: компания друзей, до 4 игроков.",
+      "de": "Einstieg: kleine Runde mit Freunden, bis zu 4 Spieler.",
+      "ua": "Стартовий тариф: компанія друзів, до 4 гравців."
+     }
     },
     {
      "name": "Basic",
      "cpu": 200,
      "memory": 1,
      "disk": 5,
-     "players": 8
+     "players": 8,
+     "description": {
+      "en": "Balanced choice for an active server, up to 8 players.",
+      "ru": "Сбалансированный выбор для активного сервера, до 8 игроков.",
+      "de": "Ausgewogene Wahl für einen aktiven Server, bis zu 8 Spieler.",
+      "ua": "Збалансований вибір для активного сервера, до 8 гравців."
+     }
     },
     {
      "name": "Advanced",
      "cpu": 200,
      "memory": 1,
      "disk": 5,
-     "players": 16
+     "players": 16,
+     "description": {
+      "en": "Maximum plan, up to 16 players.",
+      "ru": "Максимальный тариф, до 16 игроков.",
+      "de": "Maximaler Tarif, bis zu 16 Spieler.",
+      "ua": "Максимальний тариф, до 16 гравців."
+     }
     }
    ],
    "bounds": {
@@ -2961,7 +3767,7 @@
     "cpu_max": 4,
     "cpu_step": 1,
     "disk_min": 5,
-    "disk_max": 15,
+    "disk_max": 20,
     "disk_step": 5
    },
    "load_profile": {
@@ -3004,21 +3810,39 @@
      "cpu": 200,
      "memory": 1,
      "disk": 5,
-     "players": 12
+     "players": 12,
+     "description": {
+      "en": "Entry plan: a small group of friends, up to 12 players.",
+      "ru": "Стартовый тариф: компания друзей, до 12 игроков.",
+      "de": "Einstieg: kleine Runde mit Freunden, bis zu 12 Spieler.",
+      "ua": "Стартовий тариф: компанія друзів, до 12 гравців."
+     }
     },
     {
      "name": "Basic",
      "cpu": 200,
      "memory": 1,
      "disk": 5,
-     "players": 24
+     "players": 24,
+     "description": {
+      "en": "Balanced choice for an active server, up to 24 players.",
+      "ru": "Сбалансированный выбор для активного сервера, до 24 игроков.",
+      "de": "Ausgewogene Wahl für einen aktiven Server, bis zu 24 Spieler.",
+      "ua": "Збалансований вибір для активного сервера, до 24 гравців."
+     }
     },
     {
      "name": "Advanced",
      "cpu": 200,
      "memory": 1,
      "disk": 5,
-     "players": 32
+     "players": 32,
+     "description": {
+      "en": "Maximum plan, up to 32 players.",
+      "ru": "Максимальный тариф, до 32 игроков.",
+      "de": "Maximaler Tarif, bis zu 32 Spieler.",
+      "ua": "Максимальний тариф, до 32 гравців."
+     }
     }
    ],
    "bounds": {
@@ -3029,7 +3853,7 @@
     "cpu_max": 4,
     "cpu_step": 1,
     "disk_min": 5,
-    "disk_max": 15,
+    "disk_max": 20,
     "disk_step": 5
    },
    "load_profile": {
@@ -3072,21 +3896,39 @@
      "cpu": 200,
      "memory": 1,
      "disk": 5,
-     "players": 12
+     "players": 12,
+     "description": {
+      "en": "Entry plan: a small group of friends, up to 12 players.",
+      "ru": "Стартовый тариф: компания друзей, до 12 игроков.",
+      "de": "Einstieg: kleine Runde mit Freunden, bis zu 12 Spieler.",
+      "ua": "Стартовий тариф: компанія друзів, до 12 гравців."
+     }
     },
     {
      "name": "Basic",
      "cpu": 200,
      "memory": 1,
      "disk": 5,
-     "players": 24
+     "players": 24,
+     "description": {
+      "en": "Balanced choice for an active server, up to 24 players.",
+      "ru": "Сбалансированный выбор для активного сервера, до 24 игроков.",
+      "de": "Ausgewogene Wahl für einen aktiven Server, bis zu 24 Spieler.",
+      "ua": "Збалансований вибір для активного сервера, до 24 гравців."
+     }
     },
     {
      "name": "Advanced",
      "cpu": 200,
      "memory": 1,
      "disk": 5,
-     "players": 32
+     "players": 32,
+     "description": {
+      "en": "Maximum plan, up to 32 players.",
+      "ru": "Максимальный тариф, до 32 игроков.",
+      "de": "Maximaler Tarif, bis zu 32 Spieler.",
+      "ua": "Максимальний тариф, до 32 гравців."
+     }
     }
    ],
    "bounds": {
@@ -3097,7 +3939,7 @@
     "cpu_max": 4,
     "cpu_step": 1,
     "disk_min": 5,
-    "disk_max": 15,
+    "disk_max": 20,
     "disk_step": 5
    },
    "load_profile": {
@@ -3140,21 +3982,39 @@
      "cpu": 200,
      "memory": 1,
      "disk": 5,
-     "players": 12
+     "players": 12,
+     "description": {
+      "en": "Entry plan: a small group of friends, up to 12 players.",
+      "ru": "Стартовый тариф: компания друзей, до 12 игроков.",
+      "de": "Einstieg: kleine Runde mit Freunden, bis zu 12 Spieler.",
+      "ua": "Стартовий тариф: компанія друзів, до 12 гравців."
+     }
     },
     {
      "name": "Basic",
      "cpu": 200,
      "memory": 1,
      "disk": 5,
-     "players": 24
+     "players": 24,
+     "description": {
+      "en": "Balanced choice for an active server, up to 24 players.",
+      "ru": "Сбалансированный выбор для активного сервера, до 24 игроков.",
+      "de": "Ausgewogene Wahl für einen aktiven Server, bis zu 24 Spieler.",
+      "ua": "Збалансований вибір для активного сервера, до 24 гравців."
+     }
     },
     {
      "name": "Advanced",
      "cpu": 200,
      "memory": 1,
      "disk": 5,
-     "players": 32
+     "players": 32,
+     "description": {
+      "en": "Maximum plan, up to 32 players.",
+      "ru": "Максимальный тариф, до 32 игроков.",
+      "de": "Maximaler Tarif, bis zu 32 Spieler.",
+      "ua": "Максимальний тариф, до 32 гравців."
+     }
     }
    ],
    "bounds": {
@@ -3165,7 +4025,7 @@
     "cpu_max": 4,
     "cpu_step": 1,
     "disk_min": 5,
-    "disk_max": 15,
+    "disk_max": 20,
     "disk_step": 5
    },
    "load_profile": {
@@ -3210,21 +4070,39 @@
      "cpu": 100,
      "memory": 1,
      "disk": 5,
-     "players": 5
+     "players": 5,
+     "description": {
+      "en": "Entry plan: a small group of friends, up to 5 players.",
+      "ru": "Стартовый тариф: компания друзей, до 5 игроков.",
+      "de": "Einstieg: kleine Runde mit Freunden, bis zu 5 Spieler.",
+      "ua": "Стартовий тариф: компанія друзів, до 5 гравців."
+     }
     },
     {
      "name": "Basic",
      "cpu": 100,
      "memory": 1,
      "disk": 5,
-     "players": 10
+     "players": 10,
+     "description": {
+      "en": "Balanced choice for an active server, up to 10 players.",
+      "ru": "Сбалансированный выбор для активного сервера, до 10 игроков.",
+      "de": "Ausgewogene Wahl für einen aktiven Server, bis zu 10 Spieler.",
+      "ua": "Збалансований вибір для активного сервера, до 10 гравців."
+     }
     },
     {
      "name": "Advanced",
      "cpu": 200,
      "memory": 1,
      "disk": 5,
-     "players": 20
+     "players": 20,
+     "description": {
+      "en": "Maximum plan, up to 20 players.",
+      "ru": "Максимальный тариф, до 20 игроков.",
+      "de": "Maximaler Tarif, bis zu 20 Spieler.",
+      "ua": "Максимальний тариф, до 20 гравців."
+     }
     }
    ],
    "bounds": {
@@ -3235,7 +4113,7 @@
     "cpu_max": 4,
     "cpu_step": 1,
     "disk_min": 5,
-    "disk_max": 15,
+    "disk_max": 20,
     "disk_step": 5
    },
    "load_profile": {
@@ -3278,21 +4156,39 @@
      "cpu": 200,
      "memory": 1,
      "disk": 5,
-     "players": 16
+     "players": 16,
+     "description": {
+      "en": "Entry plan: a small group of friends, up to 16 players.",
+      "ru": "Стартовый тариф: компания друзей, до 16 игроков.",
+      "de": "Einstieg: kleine Runde mit Freunden, bis zu 16 Spieler.",
+      "ua": "Стартовий тариф: компанія друзів, до 16 гравців."
+     }
     },
     {
      "name": "Basic",
      "cpu": 200,
      "memory": 1,
      "disk": 5,
-     "players": 32
+     "players": 32,
+     "description": {
+      "en": "Balanced choice for an active server, up to 32 players.",
+      "ru": "Сбалансированный выбор для активного сервера, до 32 игроков.",
+      "de": "Ausgewogene Wahl für einen aktiven Server, bis zu 32 Spieler.",
+      "ua": "Збалансований вибір для активного сервера, до 32 гравців."
+     }
     },
     {
      "name": "Advanced",
      "cpu": 200,
      "memory": 1,
      "disk": 5,
-     "players": 64
+     "players": 64,
+     "description": {
+      "en": "Maximum plan, up to 64 players.",
+      "ru": "Максимальный тариф, до 64 игроков.",
+      "de": "Maximaler Tarif, bis zu 64 Spieler.",
+      "ua": "Максимальний тариф, до 64 гравців."
+     }
     }
    ],
    "bounds": {
@@ -3303,7 +4199,7 @@
     "cpu_max": 4,
     "cpu_step": 1,
     "disk_min": 5,
-    "disk_max": 15,
+    "disk_max": 20,
     "disk_step": 5
    },
    "load_profile": {
@@ -3348,21 +4244,39 @@
      "cpu": 200,
      "memory": 3,
      "disk": 10,
-     "players": 10
+     "players": 10,
+     "description": {
+      "en": "Entry plan: a small group of friends, up to 10 players.",
+      "ru": "Стартовый тариф: компания друзей, до 10 игроков.",
+      "de": "Einstieg: kleine Runde mit Freunden, bis zu 10 Spieler.",
+      "ua": "Стартовий тариф: компанія друзів, до 10 гравців."
+     }
     },
     {
      "name": "Basic",
      "cpu": 200,
      "memory": 3,
      "disk": 10,
-     "players": 20
+     "players": 20,
+     "description": {
+      "en": "Balanced choice for an active server, up to 20 players.",
+      "ru": "Сбалансированный выбор для активного сервера, до 20 игроков.",
+      "de": "Ausgewogene Wahl für einen aktiven Server, bis zu 20 Spieler.",
+      "ua": "Збалансований вибір для активного сервера, до 20 гравців."
+     }
     },
     {
      "name": "Advanced",
      "cpu": 200,
      "memory": 4,
      "disk": 10,
-     "players": 35
+     "players": 35,
+     "description": {
+      "en": "Maximum plan, up to 35 players.",
+      "ru": "Максимальный тариф, до 35 игроков.",
+      "de": "Maximaler Tarif, bis zu 35 Spieler.",
+      "ua": "Максимальний тариф, до 35 гравців."
+     }
     }
    ],
    "bounds": {
@@ -3417,21 +4331,39 @@
      "cpu": 200,
      "memory": 4,
      "disk": 20,
-     "players": 10
+     "players": 10,
+     "description": {
+      "en": "Entry plan: a small group of friends, up to 10 players.",
+      "ru": "Стартовый тариф: компания друзей, до 10 игроков.",
+      "de": "Einstieg: kleine Runde mit Freunden, bis zu 10 Spieler.",
+      "ua": "Стартовий тариф: компанія друзів, до 10 гравців."
+     }
     },
     {
      "name": "Basic",
      "cpu": 300,
      "memory": 5,
      "disk": 25,
-     "players": 16
+     "players": 16,
+     "description": {
+      "en": "Balanced choice for an active server, up to 16 players.",
+      "ru": "Сбалансированный выбор для активного сервера, до 16 игроков.",
+      "de": "Ausgewogene Wahl für einen aktiven Server, bis zu 16 Spieler.",
+      "ua": "Збалансований вибір для активного сервера, до 16 гравців."
+     }
     },
     {
      "name": "Advanced",
      "cpu": 300,
      "memory": 6,
      "disk": 30,
-     "players": 24
+     "players": 24,
+     "description": {
+      "en": "Maximum plan, up to 24 players.",
+      "ru": "Максимальный тариф, до 24 игроков.",
+      "de": "Maximaler Tarif, bis zu 24 Spieler.",
+      "ua": "Максимальний тариф, до 24 гравців."
+     }
     }
    ],
    "bounds": {
@@ -3442,7 +4374,7 @@
     "cpu_max": 6,
     "cpu_step": 1,
     "disk_min": 20,
-    "disk_max": 90,
+    "disk_max": 100,
     "disk_step": 5
    },
    "load_profile": {
@@ -3486,21 +4418,39 @@
      "cpu": 300,
      "memory": 5,
      "disk": 20,
-     "players": 8
+     "players": 8,
+     "description": {
+      "en": "Entry plan: a small group of friends, up to 8 players.",
+      "ru": "Стартовый тариф: компания друзей, до 8 игроков.",
+      "de": "Einstieg: kleine Runde mit Freunden, bis zu 8 Spieler.",
+      "ua": "Стартовий тариф: компанія друзів, до 8 гравців."
+     }
     },
     {
      "name": "Basic",
      "cpu": 300,
      "memory": 5,
      "disk": 25,
-     "players": 12
+     "players": 12,
+     "description": {
+      "en": "Balanced choice for an active server, up to 12 players.",
+      "ru": "Сбалансированный выбор для активного сервера, до 12 игроков.",
+      "de": "Ausgewogene Wahl für einen aktiven Server, bis zu 12 Spieler.",
+      "ua": "Збалансований вибір для активного сервера, до 12 гравців."
+     }
     },
     {
      "name": "Advanced",
      "cpu": 300,
      "memory": 6,
      "disk": 30,
-     "players": 16
+     "players": 16,
+     "description": {
+      "en": "Maximum plan, up to 16 players.",
+      "ru": "Максимальный тариф, до 16 игроков.",
+      "de": "Maximaler Tarif, bis zu 16 Spieler.",
+      "ua": "Максимальний тариф, до 16 гравців."
+     }
     }
    ],
    "bounds": {
@@ -3511,7 +4461,7 @@
     "cpu_max": 6,
     "cpu_step": 1,
     "disk_min": 20,
-    "disk_max": 90,
+    "disk_max": 100,
     "disk_step": 5
    },
    "load_profile": {
@@ -3556,32 +4506,50 @@
      "cpu": 300,
      "memory": 6,
      "disk": 15,
-     "players": 16
+     "players": 16,
+     "description": {
+      "en": "Entry plan: a small group of friends, up to 16 players.",
+      "ru": "Стартовый тариф: компания друзей, до 16 игроков.",
+      "de": "Einstieg: kleine Runde mit Freunden, bis zu 16 Spieler.",
+      "ua": "Стартовий тариф: компанія друзів, до 16 гравців."
+     }
     },
     {
      "name": "Basic",
      "cpu": 400,
-     "memory": 7,
+     "memory": 8,
      "disk": 20,
-     "players": 24
+     "players": 24,
+     "description": {
+      "en": "Balanced choice for an active server, up to 24 players.",
+      "ru": "Сбалансированный выбор для активного сервера, до 24 игроков.",
+      "de": "Ausgewogene Wahl für einen aktiven Server, bis zu 24 Spieler.",
+      "ua": "Збалансований вибір для активного сервера, до 24 гравців."
+     }
     },
     {
      "name": "Advanced",
      "cpu": 400,
-     "memory": 8,
+     "memory": 10,
      "disk": 25,
-     "players": 32
+     "players": 32,
+     "description": {
+      "en": "Maximum plan, up to 32 players.",
+      "ru": "Максимальный тариф, до 32 игроков.",
+      "de": "Maximaler Tarif, bis zu 32 Spieler.",
+      "ua": "Максимальний тариф, до 32 гравців."
+     }
     }
    ],
    "bounds": {
     "ram_min": 6,
-    "ram_max": 16,
+    "ram_max": 24,
     "ram_step": 1,
     "cpu_min": 3,
     "cpu_max": 8,
     "cpu_step": 1,
     "disk_min": 15,
-    "disk_max": 75,
+    "disk_max": 80,
     "disk_step": 5
    },
    "load_profile": {
@@ -3625,32 +4593,50 @@
      "cpu": 300,
      "memory": 5,
      "disk": 20,
-     "players": 16
+     "players": 16,
+     "description": {
+      "en": "Entry plan: a small group of friends, up to 16 players.",
+      "ru": "Стартовый тариф: компания друзей, до 16 игроков.",
+      "de": "Einstieg: kleine Runde mit Freunden, bis zu 16 Spieler.",
+      "ua": "Стартовий тариф: компанія друзів, до 16 гравців."
+     }
     },
     {
      "name": "Basic",
      "cpu": 300,
      "memory": 6,
      "disk": 25,
-     "players": 24
+     "players": 24,
+     "description": {
+      "en": "Balanced choice for an active server, up to 24 players.",
+      "ru": "Сбалансированный выбор для активного сервера, до 24 игроков.",
+      "de": "Ausgewogene Wahl für einen aktiven Server, bis zu 24 Spieler.",
+      "ua": "Збалансований вибір для активного сервера, до 24 гравців."
+     }
     },
     {
      "name": "Advanced",
      "cpu": 400,
-     "memory": 7,
+     "memory": 8,
      "disk": 30,
-     "players": 32
+     "players": 32,
+     "description": {
+      "en": "Maximum plan, up to 32 players.",
+      "ru": "Максимальный тариф, до 32 игроков.",
+      "de": "Maximaler Tarif, bis zu 32 Spieler.",
+      "ua": "Максимальний тариф, до 32 гравців."
+     }
     }
    ],
    "bounds": {
     "ram_min": 5,
-    "ram_max": 14,
+    "ram_max": 16,
     "ram_step": 1,
     "cpu_min": 3,
     "cpu_max": 8,
     "cpu_step": 1,
     "disk_min": 20,
-    "disk_max": 90,
+    "disk_max": 100,
     "disk_step": 5
    },
    "load_profile": {
@@ -3694,34 +4680,52 @@
     {
      "name": "Seed",
      "cpu": 400,
-     "memory": 9,
+     "memory": 10,
      "disk": 30,
-     "players": 16
+     "players": 16,
+     "description": {
+      "en": "Entry plan: a small group of friends, up to 16 players.",
+      "ru": "Стартовый тариф: компания друзей, до 16 игроков.",
+      "de": "Einstieg: kleine Runde mit Freunden, bis zu 16 Spieler.",
+      "ua": "Стартовий тариф: компанія друзів, до 16 гравців."
+     }
     },
     {
      "name": "Basic",
      "cpu": 500,
-     "memory": 10,
+     "memory": 12,
      "disk": 40,
-     "players": 32
+     "players": 32,
+     "description": {
+      "en": "Balanced choice for an active server, up to 32 players.",
+      "ru": "Сбалансированный выбор для активного сервера, до 32 игроков.",
+      "de": "Ausgewogene Wahl für einen aktiven Server, bis zu 32 Spieler.",
+      "ua": "Збалансований вибір для активного сервера, до 32 гравців."
+     }
     },
     {
      "name": "Advanced",
      "cpu": 600,
-     "memory": 12,
+     "memory": 16,
      "disk": 45,
-     "players": 50
+     "players": 50,
+     "description": {
+      "en": "Maximum plan, up to 50 players.",
+      "ru": "Максимальный тариф, до 50 игроков.",
+      "de": "Maximaler Tarif, bis zu 50 Spieler.",
+      "ua": "Максимальний тариф, до 50 гравців."
+     }
     }
    ],
    "bounds": {
-    "ram_min": 9,
-    "ram_max": 24,
+    "ram_min": 10,
+    "ram_max": 32,
     "ram_step": 1,
     "cpu_min": 4,
     "cpu_max": 12,
     "cpu_step": 1,
     "disk_min": 30,
-    "disk_max": 135,
+    "disk_max": 150,
     "disk_step": 5
    },
    "load_profile": {
@@ -3764,21 +4768,39 @@
      "cpu": 200,
      "memory": 2,
      "disk": 5,
-     "players": 8
+     "players": 8,
+     "description": {
+      "en": "Entry plan: a small group of friends, up to 8 players.",
+      "ru": "Стартовый тариф: компания друзей, до 8 игроков.",
+      "de": "Einstieg: kleine Runde mit Freunden, bis zu 8 Spieler.",
+      "ua": "Стартовий тариф: компанія друзів, до 8 гравців."
+     }
     },
     {
      "name": "Basic",
      "cpu": 200,
      "memory": 2,
      "disk": 5,
-     "players": 12
+     "players": 12,
+     "description": {
+      "en": "Balanced choice for an active server, up to 12 players.",
+      "ru": "Сбалансированный выбор для активного сервера, до 12 игроков.",
+      "de": "Ausgewogene Wahl für einen aktiven Server, bis zu 12 Spieler.",
+      "ua": "Збалансований вибір для активного сервера, до 12 гравців."
+     }
     },
     {
      "name": "Advanced",
      "cpu": 200,
      "memory": 2,
      "disk": 5,
-     "players": 16
+     "players": 16,
+     "description": {
+      "en": "Maximum plan, up to 16 players.",
+      "ru": "Максимальный тариф, до 16 игроков.",
+      "de": "Maximaler Tarif, bis zu 16 Spieler.",
+      "ua": "Максимальний тариф, до 16 гравців."
+     }
     }
    ],
    "bounds": {
@@ -3789,7 +4811,7 @@
     "cpu_max": 4,
     "cpu_step": 1,
     "disk_min": 5,
-    "disk_max": 15,
+    "disk_max": 20,
     "disk_step": 5
    },
    "load_profile": {
@@ -3833,32 +4855,50 @@
      "cpu": 200,
      "memory": 3,
      "disk": 10,
-     "players": 8
+     "players": 8,
+     "description": {
+      "en": "Entry plan: a small group of friends, up to 8 players.",
+      "ru": "Стартовый тариф: компания друзей, до 8 игроков.",
+      "de": "Einstieg: kleine Runde mit Freunden, bis zu 8 Spieler.",
+      "ua": "Стартовий тариф: компанія друзів, до 8 гравців."
+     }
     },
     {
      "name": "Basic",
      "cpu": 200,
      "memory": 4,
      "disk": 15,
-     "players": 16
+     "players": 16,
+     "description": {
+      "en": "Balanced choice for an active server, up to 16 players.",
+      "ru": "Сбалансированный выбор для активного сервера, до 16 игроков.",
+      "de": "Ausgewogene Wahl für einen aktiven Server, bis zu 16 Spieler.",
+      "ua": "Збалансований вибір для активного сервера, до 16 гравців."
+     }
     },
     {
      "name": "Advanced",
      "cpu": 300,
      "memory": 5,
      "disk": 15,
-     "players": 24
+     "players": 24,
+     "description": {
+      "en": "Maximum plan, up to 24 players.",
+      "ru": "Максимальный тариф, до 24 игроков.",
+      "de": "Maximaler Tarif, bis zu 24 Spieler.",
+      "ua": "Максимальний тариф, до 24 гравців."
+     }
     }
    ],
    "bounds": {
     "ram_min": 3,
-    "ram_max": 10,
+    "ram_max": 12,
     "ram_step": 1,
     "cpu_min": 2,
     "cpu_max": 6,
     "cpu_step": 1,
     "disk_min": 10,
-    "disk_max": 45,
+    "disk_max": 50,
     "disk_step": 5
    },
    "load_profile": {
@@ -3901,21 +4941,39 @@
      "cpu": 200,
      "memory": 1,
      "disk": 15,
-     "players": 10
+     "players": 10,
+     "description": {
+      "en": "Entry plan: a small group of friends, up to 10 players.",
+      "ru": "Стартовый тариф: компания друзей, до 10 игроков.",
+      "de": "Einstieg: kleine Runde mit Freunden, bis zu 10 Spieler.",
+      "ua": "Стартовий тариф: компанія друзів, до 10 гравців."
+     }
     },
     {
      "name": "Basic",
      "cpu": 200,
      "memory": 2,
      "disk": 20,
-     "players": 20
+     "players": 20,
+     "description": {
+      "en": "Balanced choice for an active server, up to 20 players.",
+      "ru": "Сбалансированный выбор для активного сервера, до 20 игроков.",
+      "de": "Ausgewogene Wahl für einen aktiven Server, bis zu 20 Spieler.",
+      "ua": "Збалансований вибір для активного сервера, до 20 гравців."
+     }
     },
     {
      "name": "Advanced",
      "cpu": 200,
      "memory": 3,
      "disk": 25,
-     "players": 40
+     "players": 40,
+     "description": {
+      "en": "Maximum plan, up to 40 players.",
+      "ru": "Максимальный тариф, до 40 игроков.",
+      "de": "Maximaler Tarif, bis zu 40 Spieler.",
+      "ua": "Максимальний тариф, до 40 гравців."
+     }
     }
    ],
    "bounds": {
@@ -3926,7 +4984,7 @@
     "cpu_max": 4,
     "cpu_step": 1,
     "disk_min": 15,
-    "disk_max": 75,
+    "disk_max": 80,
     "disk_step": 5
    },
    "load_profile": {
@@ -3971,21 +5029,39 @@
      "cpu": 200,
      "memory": 2,
      "disk": 10,
-     "players": 8
+     "players": 8,
+     "description": {
+      "en": "Entry plan: a small group of friends, up to 8 players.",
+      "ru": "Стартовый тариф: компания друзей, до 8 игроков.",
+      "de": "Einstieg: kleine Runde mit Freunden, bis zu 8 Spieler.",
+      "ua": "Стартовий тариф: компанія друзів, до 8 гравців."
+     }
     },
     {
      "name": "Basic",
      "cpu": 200,
      "memory": 3,
      "disk": 15,
-     "players": 16
+     "players": 16,
+     "description": {
+      "en": "Balanced choice for an active server, up to 16 players.",
+      "ru": "Сбалансированный выбор для активного сервера, до 16 игроков.",
+      "de": "Ausgewogene Wahl für einen aktiven Server, bis zu 16 Spieler.",
+      "ua": "Збалансований вибір для активного сервера, до 16 гравців."
+     }
     },
     {
      "name": "Advanced",
      "cpu": 200,
      "memory": 4,
      "disk": 15,
-     "players": 24
+     "players": 24,
+     "description": {
+      "en": "Maximum plan, up to 24 players.",
+      "ru": "Максимальный тариф, до 24 игроков.",
+      "de": "Maximaler Tarif, bis zu 24 Spieler.",
+      "ua": "Максимальний тариф, до 24 гравців."
+     }
     }
    ],
    "bounds": {
@@ -3996,7 +5072,7 @@
     "cpu_max": 4,
     "cpu_step": 1,
     "disk_min": 10,
-    "disk_max": 45,
+    "disk_max": 50,
     "disk_step": 5
    },
    "load_profile": {
@@ -4039,32 +5115,50 @@
      "cpu": 200,
      "memory": 4,
      "disk": 15,
-     "players": 8
+     "players": 8,
+     "description": {
+      "en": "Entry plan: a small group of friends, up to 8 players.",
+      "ru": "Стартовый тариф: компания друзей, до 8 игроков.",
+      "de": "Einstieg: kleine Runde mit Freunden, bis zu 8 Spieler.",
+      "ua": "Стартовий тариф: компанія друзів, до 8 гравців."
+     }
     },
     {
      "name": "Basic",
      "cpu": 200,
      "memory": 4,
      "disk": 20,
-     "players": 16
+     "players": 16,
+     "description": {
+      "en": "Balanced choice for an active server, up to 16 players.",
+      "ru": "Сбалансированный выбор для активного сервера, до 16 игроков.",
+      "de": "Ausgewogene Wahl für einen aktiven Server, bis zu 16 Spieler.",
+      "ua": "Збалансований вибір для активного сервера, до 16 гравців."
+     }
     },
     {
      "name": "Advanced",
      "cpu": 300,
      "memory": 5,
      "disk": 25,
-     "players": 24
+     "players": 24,
+     "description": {
+      "en": "Maximum plan, up to 24 players.",
+      "ru": "Максимальный тариф, до 24 игроков.",
+      "de": "Maximaler Tarif, bis zu 24 Spieler.",
+      "ua": "Максимальний тариф, до 24 гравців."
+     }
     }
    ],
    "bounds": {
     "ram_min": 4,
-    "ram_max": 10,
+    "ram_max": 12,
     "ram_step": 1,
     "cpu_min": 2,
     "cpu_max": 6,
     "cpu_step": 1,
     "disk_min": 15,
-    "disk_max": 75,
+    "disk_max": 80,
     "disk_step": 5
    },
    "load_profile": {
@@ -4110,21 +5204,39 @@
      "cpu": 200,
      "memory": 1,
      "disk": 10,
-     "players": 2
+     "players": 2,
+     "description": {
+      "en": "Entry plan: a small group of friends, up to 2 players.",
+      "ru": "Стартовый тариф: компания друзей, до 2 игроков.",
+      "de": "Einstieg: kleine Runde mit Freunden, bis zu 2 Spieler.",
+      "ua": "Стартовий тариф: компанія друзів, до 2 гравців."
+     }
     },
     {
      "name": "Basic",
      "cpu": 200,
      "memory": 1,
      "disk": 10,
-     "players": 4
+     "players": 4,
+     "description": {
+      "en": "Balanced choice for an active server, up to 4 players.",
+      "ru": "Сбалансированный выбор для активного сервера, до 4 игроков.",
+      "de": "Ausgewogene Wahl für einen aktiven Server, bis zu 4 Spieler.",
+      "ua": "Збалансований вибір для активного сервера, до 4 гравців."
+     }
     },
     {
      "name": "Advanced",
      "cpu": 200,
      "memory": 2,
      "disk": 10,
-     "players": 8
+     "players": 8,
+     "description": {
+      "en": "Maximum plan, up to 8 players.",
+      "ru": "Максимальный тариф, до 8 игроков.",
+      "de": "Maximaler Tarif, bis zu 8 Spieler.",
+      "ua": "Максимальний тариф, до 8 гравців."
+     }
     }
    ],
    "bounds": {
@@ -4179,21 +5291,39 @@
      "cpu": 200,
      "memory": 2,
      "disk": 5,
-     "players": 20
+     "players": 20,
+     "description": {
+      "en": "Entry plan: a small group of friends, up to 20 players.",
+      "ru": "Стартовый тариф: компания друзей, до 20 игроков.",
+      "de": "Einstieg: kleine Runde mit Freunden, bis zu 20 Spieler.",
+      "ua": "Стартовий тариф: компанія друзів, до 20 гравців."
+     }
     },
     {
      "name": "Basic",
      "cpu": 200,
      "memory": 2,
      "disk": 5,
-     "players": 50
+     "players": 50,
+     "description": {
+      "en": "Balanced choice for an active server, up to 50 players.",
+      "ru": "Сбалансированный выбор для активного сервера, до 50 игроков.",
+      "de": "Ausgewogene Wahl für einen aktiven Server, bis zu 50 Spieler.",
+      "ua": "Збалансований вибір для активного сервера, до 50 гравців."
+     }
     },
     {
      "name": "Advanced",
      "cpu": 200,
      "memory": 2,
      "disk": 5,
-     "players": 100
+     "players": 100,
+     "description": {
+      "en": "Maximum plan, up to 100 players.",
+      "ru": "Максимальный тариф, до 100 игроков.",
+      "de": "Maximaler Tarif, bis zu 100 Spieler.",
+      "ua": "Максимальний тариф, до 100 гравців."
+     }
     }
    ],
    "bounds": {
@@ -4204,7 +5334,7 @@
     "cpu_max": 4,
     "cpu_step": 1,
     "disk_min": 5,
-    "disk_max": 15,
+    "disk_max": 20,
     "disk_step": 5
    },
    "load_profile": {
@@ -4247,21 +5377,39 @@
      "cpu": 200,
      "memory": 2,
      "disk": 5,
-     "players": 4
+     "players": 4,
+     "description": {
+      "en": "Entry plan: a small group of friends, up to 4 players.",
+      "ru": "Стартовый тариф: компания друзей, до 4 игроков.",
+      "de": "Einstieg: kleine Runde mit Freunden, bis zu 4 Spieler.",
+      "ua": "Стартовий тариф: компанія друзів, до 4 гравців."
+     }
     },
     {
      "name": "Basic",
      "cpu": 200,
      "memory": 2,
      "disk": 5,
-     "players": 8
+     "players": 8,
+     "description": {
+      "en": "Balanced choice for an active server, up to 8 players.",
+      "ru": "Сбалансированный выбор для активного сервера, до 8 игроков.",
+      "de": "Ausgewogene Wahl für einen aktiven Server, bis zu 8 Spieler.",
+      "ua": "Збалансований вибір для активного сервера, до 8 гравців."
+     }
     },
     {
      "name": "Advanced",
      "cpu": 200,
      "memory": 2,
      "disk": 5,
-     "players": 16
+     "players": 16,
+     "description": {
+      "en": "Maximum plan, up to 16 players.",
+      "ru": "Максимальный тариф, до 16 игроков.",
+      "de": "Maximaler Tarif, bis zu 16 Spieler.",
+      "ua": "Максимальний тариф, до 16 гравців."
+     }
     }
    ],
    "bounds": {
@@ -4272,7 +5420,7 @@
     "cpu_max": 4,
     "cpu_step": 1,
     "disk_min": 5,
-    "disk_max": 15,
+    "disk_max": 20,
     "disk_step": 5
    },
    "load_profile": {
@@ -4315,21 +5463,39 @@
      "cpu": 200,
      "memory": 1,
      "disk": 5,
-     "players": 10
+     "players": 10,
+     "description": {
+      "en": "Entry plan: a small group of friends, up to 10 players.",
+      "ru": "Стартовый тариф: компания друзей, до 10 игроков.",
+      "de": "Einstieg: kleine Runde mit Freunden, bis zu 10 Spieler.",
+      "ua": "Стартовий тариф: компанія друзів, до 10 гравців."
+     }
     },
     {
      "name": "Basic",
      "cpu": 200,
      "memory": 1,
      "disk": 5,
-     "players": 25
+     "players": 25,
+     "description": {
+      "en": "Balanced choice for an active server, up to 25 players.",
+      "ru": "Сбалансированный выбор для активного сервера, до 25 игроков.",
+      "de": "Ausgewogene Wahl für einen aktiven Server, bis zu 25 Spieler.",
+      "ua": "Збалансований вибір для активного сервера, до 25 гравців."
+     }
     },
     {
      "name": "Advanced",
      "cpu": 200,
      "memory": 1,
      "disk": 5,
-     "players": 50
+     "players": 50,
+     "description": {
+      "en": "Maximum plan, up to 50 players.",
+      "ru": "Максимальный тариф, до 50 игроков.",
+      "de": "Maximaler Tarif, bis zu 50 Spieler.",
+      "ua": "Максимальний тариф, до 50 гравців."
+     }
     }
    ],
    "bounds": {
@@ -4340,7 +5506,7 @@
     "cpu_max": 4,
     "cpu_step": 1,
     "disk_min": 5,
-    "disk_max": 15,
+    "disk_max": 20,
     "disk_step": 5
    },
    "load_profile": {
@@ -4386,21 +5552,39 @@
      "cpu": 100,
      "memory": 1,
      "disk": 5,
-     "players": 16
+     "players": 16,
+     "description": {
+      "en": "Entry plan: a small group of friends, up to 16 players.",
+      "ru": "Стартовый тариф: компания друзей, до 16 игроков.",
+      "de": "Einstieg: kleine Runde mit Freunden, bis zu 16 Spieler.",
+      "ua": "Стартовий тариф: компанія друзів, до 16 гравців."
+     }
     },
     {
      "name": "Basic",
      "cpu": 200,
      "memory": 1,
      "disk": 5,
-     "players": 32
+     "players": 32,
+     "description": {
+      "en": "Balanced choice for an active server, up to 32 players.",
+      "ru": "Сбалансированный выбор для активного сервера, до 32 игроков.",
+      "de": "Ausgewogene Wahl für einen aktiven Server, bis zu 32 Spieler.",
+      "ua": "Збалансований вибір для активного сервера, до 32 гравців."
+     }
     },
     {
      "name": "Advanced",
      "cpu": 200,
      "memory": 1,
      "disk": 5,
-     "players": 64
+     "players": 64,
+     "description": {
+      "en": "Maximum plan, up to 64 players.",
+      "ru": "Максимальный тариф, до 64 игроков.",
+      "de": "Maximaler Tarif, bis zu 64 Spieler.",
+      "ua": "Максимальний тариф, до 64 гравців."
+     }
     }
    ],
    "bounds": {
@@ -4411,7 +5595,7 @@
     "cpu_max": 4,
     "cpu_step": 1,
     "disk_min": 5,
-    "disk_max": 15,
+    "disk_max": 20,
     "disk_step": 5
    },
    "load_profile": {
@@ -4454,21 +5638,39 @@
      "cpu": 100,
      "memory": 1,
      "disk": 5,
-     "players": 8
+     "players": 8,
+     "description": {
+      "en": "Entry plan: a small group of friends, up to 8 players.",
+      "ru": "Стартовый тариф: компания друзей, до 8 игроков.",
+      "de": "Einstieg: kleine Runde mit Freunden, bis zu 8 Spieler.",
+      "ua": "Стартовий тариф: компанія друзів, до 8 гравців."
+     }
     },
     {
      "name": "Basic",
      "cpu": 100,
      "memory": 1,
      "disk": 5,
-     "players": 16
+     "players": 16,
+     "description": {
+      "en": "Balanced choice for an active server, up to 16 players.",
+      "ru": "Сбалансированный выбор для активного сервера, до 16 игроков.",
+      "de": "Ausgewogene Wahl für einen aktiven Server, bis zu 16 Spieler.",
+      "ua": "Збалансований вибір для активного сервера, до 16 гравців."
+     }
     },
     {
      "name": "Advanced",
      "cpu": 200,
      "memory": 1,
      "disk": 5,
-     "players": 32
+     "players": 32,
+     "description": {
+      "en": "Maximum plan, up to 32 players.",
+      "ru": "Максимальный тариф, до 32 игроков.",
+      "de": "Maximaler Tarif, bis zu 32 Spieler.",
+      "ua": "Максимальний тариф, до 32 гравців."
+     }
     }
    ],
    "bounds": {
@@ -4479,7 +5681,7 @@
     "cpu_max": 4,
     "cpu_step": 1,
     "disk_min": 5,
-    "disk_max": 15,
+    "disk_max": 20,
     "disk_step": 5
    },
    "load_profile": {
@@ -4522,21 +5724,39 @@
      "cpu": 200,
      "memory": 4,
      "disk": 15,
-     "players": 32
+     "players": 32,
+     "description": {
+      "en": "Entry plan: a small group of friends, up to 32 players.",
+      "ru": "Стартовый тариф: компания друзей, до 32 игроков.",
+      "de": "Einstieg: kleine Runde mit Freunden, bis zu 32 Spieler.",
+      "ua": "Стартовий тариф: компанія друзів, до 32 гравців."
+     }
     },
     {
      "name": "Basic",
      "cpu": 300,
      "memory": 5,
      "disk": 20,
-     "players": 64
+     "players": 64,
+     "description": {
+      "en": "Balanced choice for an active server, up to 64 players.",
+      "ru": "Сбалансированный выбор для активного сервера, до 64 игроков.",
+      "de": "Ausgewogene Wahl für einen aktiven Server, bis zu 64 Spieler.",
+      "ua": "Збалансований вибір для активного сервера, до 64 гравців."
+     }
     },
     {
      "name": "Advanced",
      "cpu": 300,
      "memory": 6,
      "disk": 25,
-     "players": 120
+     "players": 120,
+     "description": {
+      "en": "Maximum plan, up to 120 players.",
+      "ru": "Максимальный тариф, до 120 игроков.",
+      "de": "Maximaler Tarif, bis zu 120 Spieler.",
+      "ua": "Максимальний тариф, до 120 гравців."
+     }
     }
    ],
    "bounds": {
@@ -4547,7 +5767,7 @@
     "cpu_max": 6,
     "cpu_step": 1,
     "disk_min": 15,
-    "disk_max": 75,
+    "disk_max": 80,
     "disk_step": 5
    },
    "load_profile": {
@@ -4592,32 +5812,50 @@
      "cpu": 500,
      "memory": 10,
      "disk": 25,
-     "players": 25
+     "players": 25,
+     "description": {
+      "en": "Entry plan: a small group of friends, up to 25 players.",
+      "ru": "Стартовый тариф: компания друзей, до 25 игроков.",
+      "de": "Einstieg: kleine Runde mit Freunden, bis zu 25 Spieler.",
+      "ua": "Стартовий тариф: компанія друзів, до 25 гравців."
+     }
     },
     {
      "name": "Basic",
      "cpu": 600,
      "memory": 12,
      "disk": 30,
-     "players": 50
+     "players": 50,
+     "description": {
+      "en": "Balanced choice for an active server, up to 50 players.",
+      "ru": "Сбалансированный выбор для активного сервера, до 50 игроков.",
+      "de": "Ausgewogene Wahl für einen aktiven Server, bis zu 50 Spieler.",
+      "ua": "Збалансований вибір для активного сервера, до 50 гравців."
+     }
     },
     {
      "name": "Advanced",
-     "cpu": 900,
-     "memory": 18,
+     "cpu": 1000,
+     "memory": 20,
      "disk": 35,
-     "players": 100
+     "players": 100,
+     "description": {
+      "en": "Maximum plan, up to 100 players.",
+      "ru": "Максимальный тариф, до 100 игроков.",
+      "de": "Maximaler Tarif, bis zu 100 Spieler.",
+      "ua": "Максимальний тариф, до 100 гравців."
+     }
     }
    ],
    "bounds": {
     "ram_min": 10,
-    "ram_max": 36,
+    "ram_max": 48,
     "ram_step": 1,
     "cpu_min": 5,
     "cpu_max": 16,
     "cpu_step": 1,
     "disk_min": 25,
-    "disk_max": 105,
+    "disk_max": 120,
     "disk_step": 5
    },
    "load_profile": {
@@ -4662,32 +5900,50 @@
      "cpu": 300,
      "memory": 5,
      "disk": 15,
-     "players": 25
+     "players": 25,
+     "description": {
+      "en": "Entry plan: a small group of friends, up to 25 players.",
+      "ru": "Стартовый тариф: компания друзей, до 25 игроков.",
+      "de": "Einstieg: kleine Runde mit Freunden, bis zu 25 Spieler.",
+      "ua": "Стартовий тариф: компанія друзів, до 25 гравців."
+     }
     },
     {
      "name": "Basic",
      "cpu": 300,
      "memory": 6,
      "disk": 20,
-     "players": 50
+     "players": 50,
+     "description": {
+      "en": "Balanced choice for an active server, up to 50 players.",
+      "ru": "Сбалансированный выбор для активного сервера, до 50 игроков.",
+      "de": "Ausgewogene Wahl für einen aktiven Server, bis zu 50 Spieler.",
+      "ua": "Збалансований вибір для активного сервера, до 50 гравців."
+     }
     },
     {
      "name": "Advanced",
      "cpu": 500,
-     "memory": 9,
+     "memory": 10,
      "disk": 25,
-     "players": 100
+     "players": 100,
+     "description": {
+      "en": "Maximum plan, up to 100 players.",
+      "ru": "Максимальный тариф, до 100 игроков.",
+      "de": "Maximaler Tarif, bis zu 100 Spieler.",
+      "ua": "Максимальний тариф, до 100 гравців."
+     }
     }
    ],
    "bounds": {
     "ram_min": 5,
-    "ram_max": 18,
+    "ram_max": 24,
     "ram_step": 1,
     "cpu_min": 3,
-    "cpu_max": 10,
+    "cpu_max": 12,
     "cpu_step": 1,
     "disk_min": 15,
-    "disk_max": 75,
+    "disk_max": 80,
     "disk_step": 5
    },
    "load_profile": {
@@ -4730,21 +5986,39 @@
      "cpu": 100,
      "memory": 1,
      "disk": 5,
-     "players": 10
+     "players": 10,
+     "description": {
+      "en": "Entry plan: a small group of friends, up to 10 players.",
+      "ru": "Стартовый тариф: компания друзей, до 10 игроков.",
+      "de": "Einstieg: kleine Runde mit Freunden, bis zu 10 Spieler.",
+      "ua": "Стартовий тариф: компанія друзів, до 10 гравців."
+     }
     },
     {
      "name": "Basic",
      "cpu": 200,
      "memory": 1,
      "disk": 5,
-     "players": 50
+     "players": 50,
+     "description": {
+      "en": "Balanced choice for an active server, up to 50 players.",
+      "ru": "Сбалансированный выбор для активного сервера, до 50 игроков.",
+      "de": "Ausgewogene Wahl für einen aktiven Server, bis zu 50 Spieler.",
+      "ua": "Збалансований вибір для активного сервера, до 50 гравців."
+     }
     },
     {
      "name": "Advanced",
      "cpu": 200,
      "memory": 1,
      "disk": 5,
-     "players": 100
+     "players": 100,
+     "description": {
+      "en": "Maximum plan, up to 100 players.",
+      "ru": "Максимальный тариф, до 100 игроков.",
+      "de": "Maximaler Tarif, bis zu 100 Spieler.",
+      "ua": "Максимальний тариф, до 100 гравців."
+     }
     }
    ],
    "bounds": {
@@ -4755,7 +6029,7 @@
     "cpu_max": 4,
     "cpu_step": 1,
     "disk_min": 5,
-    "disk_max": 15,
+    "disk_max": 20,
     "disk_step": 5
    },
    "load_profile": {
