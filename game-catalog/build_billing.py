@@ -15,7 +15,10 @@ PANEL = sys.argv[1] if len(sys.argv) > 1 else "/Users/nikita/NewProjects/MyGameH
 # games with problems that were decided to be skipped for now (see e2e-status.md)
 SKIP = {"longvinter", "etlegacy", "wesnoth", "cs2d", "minetest", "rimworld", "openra", "hytale", "tf2", "zandronum",
         "iosoccer", "humanitz", "svencoop", "nwn", "enshrouded", "midnightghost"}
-RANGE = 100  # ports offered per port variable
+RANGE = 100  # (old proposal, not used any more: the ports come from alloc-plan.json, the pools created on the node)
+ALLOC = {}
+for _p in json.load(open(os.path.join(os.path.dirname(os.path.abspath(__file__)), "alloc-plan.json")))["pools"]:
+    ALLOC.setdefault(_p["game"], {})[_p["variable"]] = "%d-%d" % (_p["first"], _p["last"])
 
 cat = json.load(open(os.path.join(PANEL, "database/eggs-catalog/catalog.json")))
 by_key = {}
@@ -76,7 +79,7 @@ for i, gm in enumerate(D.G):
         "category": {"name": gm["cat"], "names": {l: TR.CATS[gm["cat"]][i2] for i2, l in enumerate(TR.LANGS)}},
         "description": dict(zip(TR.LANGS, TR.T[gm["key"]])),
         "nest": egg["nest"], "egg": egg["name"], "other_eggs": [e["name"] for e in eggs if e is not egg],
-        "ports_ranges": port_ranges(gm, egg),
+        "ports_ranges": ALLOC[gm["key"]],
         "server_name": gm["name"][:40],
         "variants": [{"name": x["name"], "cpu": x["cores"] * 100, "memory": x["ram"], "disk": x["disk"], "players": x["players"],
                       "description": {l: x[l] for l in TR.LANGS}} for x in t],

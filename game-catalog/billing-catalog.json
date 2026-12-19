@@ -15,10 +15,10 @@
     }
    },
    "description": {
-    "en": "Viking survival co-op: build, sail and fight bosses with up to 10 friends.",
-    "ru": "Выживание викингов в коопе: стройте, плавайте и убивайте боссов вместе с друзьями.",
-    "de": "Wikinger-Überleben im Koop: bauen, segeln und Bosse besiegen, mit bis zu 10 Freunden.",
-    "ua": "Виживання вікінгів у коопі: будуйте, плавайте та вбивайте босів разом з друзями."
+    "en": "Viking survival co-op: build, sail and fight bosses with up to 20 players (with mods).",
+    "ru": "Выживание викингов в коопе: стройте, плавайте и убивайте боссов вместе с друзьями, до 20 игроков с модами.",
+    "de": "Wikinger-Überleben im Koop: bauen, segeln und Bosse besiegen, mit bis zu 20 Spielern (mit Mods).",
+    "ua": "Виживання вікінгів у коопі: будуйте, плавайте та вбивайте босів разом з друзями, до 20 гравців з модами."
    },
    "nest": "Survival & Sandbox",
    "egg": "Valheim",
@@ -27,7 +27,7 @@
     "Valheim Plus Mod"
    ],
    "ports_ranges": {
-    "SERVER_PORT": "2456-2555"
+    "SERVER_PORT": "9100-9219"
    },
    "server_name": "Valheim",
    "variants": [
@@ -128,9 +128,9 @@
     "V Rising BepInEx"
    ],
    "ports_ranges": {
-    "SERVER_PORT": "9876-9975",
-    "VR_QUERY_PORT": "9977-10076",
-    "VR_RCON_PORT": "25575-25674"
+    "SERVER_PORT": "9221-9250",
+    "VR_QUERY_PORT": "9252-9281",
+    "VR_RCON_PORT": "9283-9312"
    },
    "server_name": "V Rising",
    "variants": [
@@ -229,8 +229,8 @@
    "egg": "ARK: Survival Ascended",
    "other_eggs": [],
    "ports_ranges": {
-    "SERVER_PORT": "7777-7876",
-    "RCON_PORT": "37015-37114"
+    "SERVER_PORT": "9314-9343",
+    "RCON_PORT": "9345-9374"
    },
    "server_name": "ARK: Survival Ascended",
    "variants": [
@@ -329,8 +329,8 @@
    "egg": "Abiotic Factor",
    "other_eggs": [],
    "ports_ranges": {
-    "SERVER_PORT": "7777-7876",
-    "QUERY_PORT": "27015-27114"
+    "SERVER_PORT": "9376-9405",
+    "QUERY_PORT": "9407-9436"
    },
    "server_name": "Abiotic Factor",
    "variants": [
@@ -416,9 +416,9 @@
    "egg": "Soulmask",
    "other_eggs": [],
    "ports_ranges": {
-    "SERVER_PORT": "8777-8876",
-    "QUERY_PORT": "27015-27114",
-    "ECHO_PORT": "18888-18987"
+    "SERVER_PORT": "9438-9467",
+    "QUERY_PORT": "9469-9498",
+    "ECHO_PORT": "9500-9529"
    },
    "server_name": "Soulmask",
    "variants": [
@@ -504,8 +504,8 @@
    "egg": "Icarus",
    "other_eggs": [],
    "ports_ranges": {
-    "SERVER_PORT": "17777-17876",
-    "QUERY_PORT": "27015-27114"
+    "SERVER_PORT": "9531-9560",
+    "QUERY_PORT": "9562-9591"
    },
    "server_name": "Icarus",
    "variants": [
@@ -591,9 +591,9 @@
    "egg": "The Forest",
    "other_eggs": [],
    "ports_ranges": {
-    "SERVER_PORT": "8766-8865",
-    "STEAM_PORT": "8866-8965",
-    "QUERY_PORT": "27016-27115"
+    "SERVER_PORT": "9593-9652",
+    "STEAM_PORT": "9654-9683",
+    "QUERY_PORT": "9685-9714"
    },
    "server_name": "The Forest",
    "variants": [
@@ -679,7 +679,7 @@
    "egg": "Don't Starve Together",
    "other_eggs": [],
    "ports_ranges": {
-    "SERVER_PORT": "10999-11098"
+    "SERVER_PORT": "9716-9775"
    },
    "server_name": "Don't Starve Together",
    "variants": [
@@ -765,7 +765,7 @@
    "egg": "Core Keeper",
    "other_eggs": [],
    "ports_ranges": {
-    "SERVER_PORT": "27015-27114"
+    "SERVER_PORT": "9777-9796"
    },
    "server_name": "Core Keeper",
    "variants": [
@@ -851,9 +851,9 @@
    "egg": "Eco",
    "other_eggs": [],
    "ports_ranges": {
-    "SERVER_PORT": "3000-3099",
-    "WEB_PORT": "3101-3200",
-    "RCON_PORT": "3201-3300"
+    "SERVER_PORT": "9798-9817",
+    "WEB_PORT": "9819-9838",
+    "RCON_PORT": "9840-9859"
    },
    "server_name": "Eco",
    "variants": [
@@ -939,8 +939,8 @@
    "egg": "Empyrion: Galactic Survival",
    "other_eggs": [],
    "ports_ranges": {
-    "SERVER_PORT": "30000-30099",
-    "TELNET_PORT": "30104-30203"
+    "SERVER_PORT": "9861-9940",
+    "TELNET_PORT": "9942-9961"
    },
    "server_name": "Empyrion: Galactic Survival",
    "variants": [
@@ -1026,7 +1026,7 @@
    "egg": "Vintage Story",
    "other_eggs": [],
    "ports_ranges": {
-    "SERVER_PORT": "42420-42519"
+    "SERVER_PORT": "9963-9982"
    },
    "server_name": "Vintage Story",
    "variants": [
@@ -1114,8 +1114,8 @@
     "Stationeers (BepInEx)"
    ],
    "ports_ranges": {
-    "SERVER_PORT": "27016-27115",
-    "UPDATE_PORT": "27214-27313"
+    "SERVER_PORT": "9984-10003",
+    "UPDATE_PORT": "10005-10024"
    },
    "server_name": "Stationeers",
    "variants": [
@@ -1201,8 +1201,8 @@
    "egg": "VEIN",
    "other_eggs": [],
    "ports_ranges": {
-    "SERVER_PORT": "7777-7876",
-    "QUERY_PORT": "27015-27114"
+    "SERVER_PORT": "10026-10045",
+    "QUERY_PORT": "10047-10066"
    },
    "server_name": "VEIN",
    "variants": [
@@ -1288,7 +1288,7 @@
    "egg": "Nightingale",
    "other_eggs": [],
    "ports_ranges": {
-    "SERVER_PORT": "7777-7876"
+    "SERVER_PORT": "10068-10087"
    },
    "server_name": "Nightingale",
    "variants": [
@@ -1374,8 +1374,8 @@
    "egg": "Windrose",
    "other_eggs": [],
    "ports_ranges": {
-    "SERVER_PORT": "7777-7876",
-    "DIRECT_CONNECTION_PORT": "7877-7976"
+    "SERVER_PORT": "10089-10108",
+    "DIRECT_CONNECTION_PORT": "10110-10129"
    },
    "server_name": "Windrose",
    "variants": [
@@ -1461,8 +1461,8 @@
    "egg": "StarRupture",
    "other_eggs": [],
    "ports_ranges": {
-    "SERVER_PORT": "7777-7876",
-    "QUERY_PORT": "27015-27114"
+    "SERVER_PORT": "10131-10150",
+    "QUERY_PORT": "10152-10171"
    },
    "server_name": "StarRupture",
    "variants": [
@@ -1548,7 +1548,7 @@
    "egg": "RuneScape: Dragonwilds",
    "other_eggs": [],
    "ports_ranges": {
-    "SERVER_PORT": "7777-7876"
+    "SERVER_PORT": "10173-10192"
    },
    "server_name": "RuneScape: Dragonwilds",
    "variants": [
@@ -1637,7 +1637,7 @@
     "tshock legacy"
    ],
    "ports_ranges": {
-    "SERVER_PORT": "7777-7876"
+    "SERVER_PORT": "10194-10223"
    },
    "server_name": "Terraria (vanilla / tShock / tModLoader)",
    "variants": [
@@ -1723,8 +1723,8 @@
    "egg": "Factorio",
    "other_eggs": [],
    "ports_ranges": {
-    "SERVER_PORT": "34197-34296",
-    "RCON_PORT": "34298-34397"
+    "SERVER_PORT": "10225-10254",
+    "RCON_PORT": "10256-10285"
    },
    "server_name": "Factorio",
    "variants": [
@@ -1810,7 +1810,7 @@
    "egg": "Necesse",
    "other_eggs": [],
    "ports_ranges": {
-    "SERVER_PORT": "14159-14258"
+    "SERVER_PORT": "10287-10306"
    },
    "server_name": "Necesse",
    "variants": [
@@ -1896,8 +1896,8 @@
    "egg": "Hurtworld",
    "other_eggs": [],
    "ports_ranges": {
-    "SERVER_PORT": "12871-12970",
-    "QUERY_PORT": "13871-13970"
+    "SERVER_PORT": "10308-10327",
+    "QUERY_PORT": "10329-10348"
    },
    "server_name": "Hurtworld",
    "variants": [
@@ -1983,7 +1983,7 @@
    "egg": "Smalland: Survive the Wilds",
    "other_eggs": [],
    "ports_ranges": {
-    "SERVER_PORT": "7777-7876"
+    "SERVER_PORT": "10350-10369"
    },
    "server_name": "Smalland: Survive the Wilds",
    "variants": [
@@ -2069,9 +2069,9 @@
    "egg": "Myth of Empires",
    "other_eggs": [],
    "ports_ranges": {
-    "SERVER_PORT": "12888-12987",
-    "QUERY_PORT": "12988-13087",
-    "RCON_PORT": "13888-13987"
+    "SERVER_PORT": "10371-10450",
+    "QUERY_PORT": "10452-10471",
+    "RCON_PORT": "10473-10492"
    },
    "server_name": "Myth of Empires",
    "variants": [
@@ -2157,8 +2157,8 @@
    "egg": "Wurm Unlimited",
    "other_eggs": [],
    "ports_ranges": {
-    "SERVER_PORT": "3724-3823",
-    "QUERY_PORT": "3825-3924"
+    "SERVER_PORT": "10494-10513",
+    "QUERY_PORT": "10515-10534"
    },
    "server_name": "Wurm Unlimited",
    "variants": [
@@ -2246,8 +2246,8 @@
     "Rising World Java Legacy"
    ],
    "ports_ranges": {
-    "SERVER_PORT": "4255-4354",
-    "RCON_PORT": "4453-4552"
+    "SERVER_PORT": "10536-10555",
+    "RCON_PORT": "10557-10576"
    },
    "server_name": "Rising World",
    "variants": [
@@ -2333,7 +2333,7 @@
    "egg": "starmade",
    "other_eggs": [],
    "ports_ranges": {
-    "SERVER_PORT": "4242-4341"
+    "SERVER_PORT": "10578-10597"
    },
    "server_name": "StarMade",
    "variants": [
@@ -2419,7 +2419,7 @@
    "egg": "Subnautica",
    "other_eggs": [],
    "ports_ranges": {
-    "SERVER_PORT": "11000-11099"
+    "SERVER_PORT": "10599-10618"
    },
    "server_name": "Subnautica (Nitrox)",
    "variants": [
@@ -2505,7 +2505,7 @@
    "egg": "Brickadia",
    "other_eggs": [],
    "ports_ranges": {
-    "SERVER_PORT": "7777-7876"
+    "SERVER_PORT": "10620-10639"
    },
    "server_name": "Brickadia",
    "variants": [
@@ -2591,7 +2591,7 @@
    "egg": "Space Station 14",
    "other_eggs": [],
    "ports_ranges": {
-    "SERVER_PORT": "1212-1311"
+    "SERVER_PORT": "10641-10660"
    },
    "server_name": "Space Station 14",
    "variants": [
@@ -2677,8 +2677,8 @@
    "egg": "Veloren",
    "other_eggs": [],
    "ports_ranges": {
-    "SERVER_PORT": "14004-14103",
-    "METRICS_PORT": "14105-14204"
+    "SERVER_PORT": "10662-10681",
+    "METRICS_PORT": "10683-10702"
    },
    "server_name": "Veloren",
    "variants": [
@@ -2764,7 +2764,7 @@
    "egg": "Starbound",
    "other_eggs": [],
    "ports_ranges": {
-    "SERVER_PORT": "21025-21124"
+    "SERVER_PORT": "10704-10723"
    },
    "server_name": "Starbound",
    "variants": [
@@ -2850,7 +2850,7 @@
    "egg": "Mindustry",
    "other_eggs": [],
    "ports_ranges": {
-    "SERVER_PORT": "6567-6666"
+    "SERVER_PORT": "10725-10744"
    },
    "server_name": "Mindustry",
    "variants": [
@@ -2936,7 +2936,7 @@
    "egg": "CryoFall",
    "other_eggs": [],
    "ports_ranges": {
-    "SERVER_PORT": "6000-6099"
+    "SERVER_PORT": "10746-10765"
    },
    "server_name": "CryoFall",
    "variants": [
@@ -3022,9 +3022,9 @@
    "egg": "Mordhau Wine",
    "other_eggs": [],
    "ports_ranges": {
-    "SERVER_PORT": "7777-7876",
-    "QUERY_PORT": "27015-27114",
-    "BEACON_PORT": "15000-15099"
+    "SERVER_PORT": "10767-10786",
+    "QUERY_PORT": "10788-10807",
+    "BEACON_PORT": "10809-10828"
    },
    "server_name": "Mordhau",
    "variants": [
@@ -3110,7 +3110,7 @@
    "egg": "Insurgency",
    "other_eggs": [],
    "ports_ranges": {
-    "SERVER_PORT": "27015-27114"
+    "SERVER_PORT": "10830-10849"
    },
    "server_name": "Insurgency (2014)",
    "variants": [
@@ -3196,8 +3196,8 @@
    "egg": "Insurgency: Sandstorm",
    "other_eggs": [],
    "ports_ranges": {
-    "SERVER_PORT": "27102-27201",
-    "QUERY_PORT": "27231-27330"
+    "SERVER_PORT": "10851-10870",
+    "QUERY_PORT": "10872-10891"
    },
    "server_name": "Insurgency: Sandstorm",
    "variants": [
@@ -3283,9 +3283,9 @@
    "egg": "Post Scriptum",
    "other_eggs": [],
    "ports_ranges": {
-    "SERVER_PORT": "10037-10136",
-    "QUERY_PORT": "10137-10236",
-    "RCON_PORT": "21114-21213"
+    "SERVER_PORT": "10893-10912",
+    "QUERY_PORT": "10914-10933",
+    "RCON_PORT": "10935-10954"
    },
    "server_name": "Post Scriptum",
    "variants": [
@@ -3371,7 +3371,7 @@
    "egg": "Black Mesa",
    "other_eggs": [],
    "ports_ranges": {
-    "SERVER_PORT": "27015-27114"
+    "SERVER_PORT": "10956-10975"
    },
    "server_name": "Black Mesa",
    "variants": [
@@ -3457,7 +3457,7 @@
    "egg": "nmrih",
    "other_eggs": [],
    "ports_ranges": {
-    "SERVER_PORT": "27015-27114"
+    "SERVER_PORT": "10977-10996"
    },
    "server_name": "No More Room in Hell",
    "variants": [
@@ -3543,7 +3543,7 @@
    "egg": "Left 4 Dead",
    "other_eggs": [],
    "ports_ranges": {
-    "SERVER_PORT": "27015-27114"
+    "SERVER_PORT": "10998-11017"
    },
    "server_name": "Left 4 Dead",
    "variants": [
@@ -3629,7 +3629,7 @@
    "egg": "Fof",
    "other_eggs": [],
    "ports_ranges": {
-    "SERVER_PORT": "27015-27114"
+    "SERVER_PORT": "11019-11038"
    },
    "server_name": "Fistful of Frags",
    "variants": [
@@ -3715,7 +3715,7 @@
    "egg": "Quake Live",
    "other_eggs": [],
    "ports_ranges": {
-    "SERVER_PORT": "27960-28059"
+    "SERVER_PORT": "11040-11059"
    },
    "server_name": "Quake Live",
    "variants": [
@@ -3801,7 +3801,7 @@
    "egg": "Xonotic",
    "other_eggs": [],
    "ports_ranges": {
-    "SERVER_PORT": "26000-26099"
+    "SERVER_PORT": "11061-11080"
    },
    "server_name": "Xonotic",
    "variants": [
@@ -3887,7 +3887,7 @@
    "egg": "Urban Terror",
    "other_eggs": [],
    "ports_ranges": {
-    "SERVER_PORT": "27960-28059"
+    "SERVER_PORT": "11082-11101"
    },
    "server_name": "Urban Terror",
    "variants": [
@@ -3973,7 +3973,7 @@
    "egg": "OpenArena",
    "other_eggs": [],
    "ports_ranges": {
-    "SERVER_PORT": "27960-28059"
+    "SERVER_PORT": "11103-11122"
    },
    "server_name": "OpenArena",
    "variants": [
@@ -4061,7 +4061,7 @@
     "Cube 2: Sauerbraten"
    ],
    "ports_ranges": {
-    "SERVER_PORT": "28763-28862"
+    "SERVER_PORT": "11124-11143"
    },
    "server_name": "AssaultCube",
    "variants": [
@@ -4147,7 +4147,7 @@
    "egg": "mohaa",
    "other_eggs": [],
    "ports_ranges": {
-    "SERVER_PORT": "12203-12302"
+    "SERVER_PORT": "11145-11164"
    },
    "server_name": "Medal of Honor: Allied Assault",
    "variants": [
@@ -4235,7 +4235,7 @@
     "SCP:SL - Exiled"
    ],
    "ports_ranges": {
-    "SERVER_PORT": "7777-7876"
+    "SERVER_PORT": "11166-11185"
    },
    "server_name": "SCP: Secret Laboratory",
    "variants": [
@@ -4321,8 +4321,8 @@
    "egg": "Pavlov VR",
    "other_eggs": [],
    "ports_ranges": {
-    "SERVER_PORT": "7777-7876",
-    "RCON_PORT": "8188-8287"
+    "SERVER_PORT": "11187-11206",
+    "RCON_PORT": "11208-11227"
    },
    "server_name": "Pavlov VR",
    "variants": [
@@ -4408,8 +4408,8 @@
    "egg": "Ground Branch",
    "other_eggs": [],
    "ports_ranges": {
-    "SERVER_PORT": "7777-7876",
-    "QUERY_PORT": "7878-7977"
+    "SERVER_PORT": "11229-11248",
+    "QUERY_PORT": "11250-11269"
    },
    "server_name": "Ground Branch",
    "variants": [
@@ -4495,9 +4495,9 @@
    "egg": "Operation Harsh Doorstop",
    "other_eggs": [],
    "ports_ranges": {
-    "SERVER_PORT": "7777-7876",
-    "QUERY_PORT": "27005-27104",
-    "RCON_PORT": "7879-7978"
+    "SERVER_PORT": "11271-11290",
+    "QUERY_PORT": "11292-11311",
+    "RCON_PORT": "11313-11332"
    },
    "server_name": "Operation: Harsh Doorstop",
    "variants": [
@@ -4583,8 +4583,8 @@
    "egg": "BATTALION: Legacy",
    "other_eggs": [],
    "ports_ranges": {
-    "SERVER_PORT": "7777-7876",
-    "QUERY_PORT": "27016-27115"
+    "SERVER_PORT": "11334-11353",
+    "QUERY_PORT": "11355-11374"
    },
    "server_name": "BATTALION: Legacy",
    "variants": [
@@ -4670,10 +4670,10 @@
    "egg": "The Front",
    "other_eggs": [],
    "ports_ranges": {
-    "SERVER_PORT": "7777-7876",
-    "BEACON_PORT": "27016-27115",
-    "QUERY_PORT": "27117-27216",
-    "SHUTDOWN_PORT": "27217-27316"
+    "SERVER_PORT": "11376-11395",
+    "BEACON_PORT": "11397-11416",
+    "QUERY_PORT": "11418-11437",
+    "SHUTDOWN_PORT": "11439-11458"
    },
    "server_name": "The Front",
    "variants": [
@@ -4759,7 +4759,7 @@
    "egg": "Banana Shooter",
    "other_eggs": [],
    "ports_ranges": {
-    "SERVER_PORT": "7777-7876"
+    "SERVER_PORT": "11460-11479"
    },
    "server_name": "Banana Shooter",
    "variants": [
@@ -4845,8 +4845,8 @@
    "egg": "Tower Unite",
    "other_eggs": [],
    "ports_ranges": {
-    "SERVER_PORT": "7777-7876",
-    "QUERY_PORT": "27016-27115"
+    "SERVER_PORT": "11481-11500",
+    "QUERY_PORT": "11502-11521"
    },
    "server_name": "Tower Unite",
    "variants": [
@@ -4932,7 +4932,7 @@
    "egg": "BeamMP Servers",
    "other_eggs": [],
    "ports_ranges": {
-    "SERVER_PORT": "30814-30913"
+    "SERVER_PORT": "11523-11542"
    },
    "server_name": "BeamNG: BeamMP",
    "variants": [
@@ -5018,9 +5018,9 @@
    "egg": "Wreckfest",
    "other_eggs": [],
    "ports_ranges": {
-    "SERVER_PORT": "33540-33639",
-    "QUERY_PORT": "27016-27115",
-    "STEAM_PORT": "27215-27314"
+    "SERVER_PORT": "11544-11563",
+    "QUERY_PORT": "11565-11584",
+    "STEAM_PORT": "11586-11605"
    },
    "server_name": "Wreckfest",
    "variants": [
@@ -5106,7 +5106,7 @@
    "egg": "Wreckfest 2",
    "other_eggs": [],
    "ports_ranges": {
-    "SERVER_PORT": "7777-7876"
+    "SERVER_PORT": "11607-11626"
    },
    "server_name": "Wreckfest 2",
    "variants": [
@@ -5194,8 +5194,8 @@
     "American Truck Simulator Dedicated Server"
    ],
    "ports_ranges": {
-    "SERVER_PORT": "27015-27114",
-    "QUERY_PORT": "27116-27215"
+    "SERVER_PORT": "11628-11647",
+    "QUERY_PORT": "11649-11668"
    },
    "server_name": "ETS2 / ATS Convoy",
    "variants": [
@@ -5281,8 +5281,8 @@
    "egg": "Trackmania (2020)",
    "other_eggs": [],
    "ports_ranges": {
-    "SERVER_PORT": "2350-2449",
-    "XMLRPC_PORT": "2451-2550"
+    "SERVER_PORT": "11670-11689",
+    "XMLRPC_PORT": "11691-11710"
    },
    "server_name": "Trackmania (2020)",
    "variants": [
@@ -5368,7 +5368,7 @@
    "egg": "Stormworks: Build and Rescue",
    "other_eggs": [],
    "ports_ranges": {
-    "SERVER_PORT": "25564-25663"
+    "SERVER_PORT": "11712-11731"
    },
    "server_name": "Stormworks",
    "variants": [
@@ -5454,7 +5454,7 @@
    "egg": "OpenTTD",
    "other_eggs": [],
    "ports_ranges": {
-    "SERVER_PORT": "3979-4078"
+    "SERVER_PORT": "11733-11752"
    },
    "server_name": "OpenTTD",
    "variants": [
@@ -5543,7 +5543,7 @@
     "DDRaceNetwork"
    ],
    "ports_ranges": {
-    "SERVER_PORT": "8303-8402"
+    "SERVER_PORT": "11754-11773"
    },
    "server_name": "Teeworlds / DDNet / DDRace",
    "variants": [
@@ -5629,7 +5629,7 @@
    "egg": "Soldat",
    "other_eggs": [],
    "ports_ranges": {
-    "SERVER_PORT": "23073-23172"
+    "SERVER_PORT": "11775-11794"
    },
    "server_name": "Soldat",
    "variants": [
@@ -5715,7 +5715,7 @@
    "egg": "Mount & Blade II: Bannerlord",
    "other_eggs": [],
    "ports_ranges": {
-    "SERVER_PORT": "7210-7309"
+    "SERVER_PORT": "11796-11815"
    },
    "server_name": "Mount & Blade II: Bannerlord",
    "variants": [
@@ -5801,9 +5801,9 @@
    "egg": "The Isle",
    "other_eggs": [],
    "ports_ranges": {
-    "SERVER_PORT": "7777-7876",
-    "QUEUE_PORT": "44000-44099",
-    "RCON_PORT": "44100-44199"
+    "SERVER_PORT": "11817-11836",
+    "QUEUE_PORT": "11838-11857",
+    "RCON_PORT": "11859-11878"
    },
    "server_name": "The Isle: Evrima",
    "variants": [
@@ -5889,9 +5889,9 @@
    "egg": "Path Of Titans",
    "other_eggs": [],
    "ports_ranges": {
-    "SERVER_PORT": "7777-7876",
-    "QUERY_PORT": "7878-7977",
-    "RCON_PORT": "7979-8078"
+    "SERVER_PORT": "11880-11899",
+    "QUERY_PORT": "11901-11920",
+    "RCON_PORT": "11922-11941"
    },
    "server_name": "Path of Titans",
    "variants": [
@@ -5977,7 +5977,7 @@
    "egg": "Among Us - Impostor Server",
    "other_eggs": [],
    "ports_ranges": {
-    "SERVER_PORT": "22023-22122"
+    "SERVER_PORT": "11943-11962"
    },
    "server_name": "Among Us (Impostor)",
    "variants": [
