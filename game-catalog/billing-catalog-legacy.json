@@ -1,0 +1,1215 @@
+{
+ "version": 1,
+ "games": [
+  {
+   "key": "css",
+   "name": "Counter-Strike Source",
+   "sort": 90,
+   "nest": "Counter-Strike",
+   "egg": "Counter-Strike: Source",
+   "egg_id": 277,
+   "server_name": "Counter-Strike Source",
+   "description": {
+    "en": "Classic tactical shooter with custom maps and SourceMod plugins."
+   },
+   "ports_ranges": {
+    "SERVER_PORT": "11970-11989"
+   },
+   "variants": [
+    {
+     "name": "Seed",
+     "cpu": 200,
+     "memory": 1,
+     "disk": 10,
+     "players": 16,
+     "description": {
+      "en": "Entry plan: a small group of friends, up to 16 players.",
+      "ru": "Стартовый тариф: компания друзей, до 16 игроков.",
+      "de": "Einstieg: kleine Runde mit Freunden, bis zu 16 Spieler.",
+      "ua": "Стартовий тариф: компанія друзів, до 16 гравців."
+     }
+    },
+    {
+     "name": "Basic",
+     "cpu": 200,
+     "memory": 2,
+     "disk": 10,
+     "players": 24,
+     "description": {
+      "en": "Balanced choice for an active server, up to 24 players.",
+      "ru": "Сбалансированный выбор для активного сервера, до 24 игроков.",
+      "de": "Ausgewogene Wahl für einen aktiven Server, bis zu 24 Spieler.",
+      "ua": "Збалансований вибір для активного сервера, до 24 гравців."
+     }
+    },
+    {
+     "name": "Advanced",
+     "cpu": 200,
+     "memory": 2,
+     "disk": 15,
+     "players": 32,
+     "description": {
+      "en": "Maximum plan, up to 32 players.",
+      "ru": "Максимальный тариф, до 32 игроков.",
+      "de": "Maximaler Tarif, bis zu 32 Spieler.",
+      "ua": "Максимальний тариф, до 32 гравців."
+     }
+    }
+   ],
+   "bounds": {
+    "ram_min": 1,
+    "ram_max": 8,
+    "ram_step": 1,
+    "cpu_min": 2,
+    "cpu_max": 4,
+    "cpu_step": 1,
+    "disk_min": 10,
+    "disk_max": 50,
+    "disk_step": 5
+   },
+   "load_profile": {
+    "base_ram_gb": 0.59,
+    "ram_per_player_mb": 15,
+    "base_cpu": 1.0,
+    "cpu_per_player": 0.04
+   }
+  },
+  {
+   "key": "fivem",
+   "name": "FiveM",
+   "sort": 91,
+   "nest": "GTA V (FiveM / RAGE:MP / alt:V)",
+   "egg": "FiveM2025",
+   "egg_id": 354,
+   "server_name": "FiveM",
+   "description": {
+    "en": "GTA V roleplay servers with your own resources, scripts and txAdmin."
+   },
+   "ports_ranges": {
+    "SERVER_PORT": "11991-12010",
+    "TXHOST_TXA_PORT": "12012-12031"
+   },
+   "variants": [
+    {
+     "name": "Seed",
+     "cpu": 300,
+     "memory": 5,
+     "disk": 15,
+     "players": 32,
+     "description": {
+      "en": "Entry plan: a small group of friends, up to 32 players.",
+      "ru": "Стартовый тариф: компания друзей, до 32 игроков.",
+      "de": "Einstieg: kleine Runde mit Freunden, bis zu 32 Spieler.",
+      "ua": "Стартовий тариф: компанія друзів, до 32 гравців."
+     }
+    },
+    {
+     "name": "Starter",
+     "cpu": 300,
+     "memory": 6,
+     "disk": 20,
+     "players": 64,
+     "description": {
+      "en": "Balanced choice for an active server, up to 64 players.",
+      "ru": "Сбалансированный выбор для активного сервера, до 64 игроков.",
+      "de": "Ausgewogene Wahl für einen aktiven Server, bis zu 64 Spieler.",
+      "ua": "Збалансований вибір для активного сервера, до 64 гравців."
+     }
+    },
+    {
+     "name": "Plus",
+     "cpu": 500,
+     "memory": 10,
+     "disk": 25,
+     "players": 128,
+     "description": {
+      "en": "Extra headroom for mods and busy hours, up to 128 players.",
+      "ru": "Запас под моды и пиковые часы, до 128 игроков.",
+      "de": "Reserve für Mods und Stoßzeiten, bis zu 128 Spieler.",
+      "ua": "Запас під моди та пікові години, до 128 гравців."
+     }
+    },
+    {
+     "name": "Advanced",
+     "cpu": 700,
+     "memory": 16,
+     "disk": 25,
+     "players": 256,
+     "description": {
+      "en": "Maximum plan, up to 256 players.",
+      "ru": "Максимальный тариф, до 256 игроков.",
+      "de": "Maximaler Tarif, bis zu 256 Spieler.",
+      "ua": "Максимальний тариф, до 256 гравців."
+     }
+    }
+   ],
+   "bounds": {
+    "ram_min": 5,
+    "ram_max": 32,
+    "ram_step": 1,
+    "cpu_min": 3,
+    "cpu_max": 16,
+    "cpu_step": 1,
+    "disk_min": 15,
+    "disk_max": 80,
+    "disk_step": 5
+   },
+   "load_profile": {
+    "base_ram_gb": 2.44,
+    "ram_per_player_mb": 40,
+    "base_cpu": 1.5,
+    "cpu_per_player": 0.06
+   }
+  },
+  {
+   "key": "altv",
+   "name": "Alt:V",
+   "sort": 92,
+   "nest": "GTA V (FiveM / RAGE:MP / alt:V)",
+   "egg": "alt:V NEW",
+   "egg_id": 331,
+   "server_name": "Alt:V",
+   "description": {
+    "en": "GTA V multiplayer with JavaScript and C# resources."
+   },
+   "ports_ranges": {
+    "SERVER_PORT": "12033-12052"
+   },
+   "variants": [
+    {
+     "name": "Seed",
+     "cpu": 200,
+     "memory": 3,
+     "disk": 10,
+     "players": 32,
+     "description": {
+      "en": "Entry plan: a small group of friends, up to 32 players.",
+      "ru": "Стартовый тариф: компания друзей, до 32 игроков.",
+      "de": "Einstieg: kleine Runde mit Freunden, bis zu 32 Spieler.",
+      "ua": "Стартовий тариф: компанія друзів, до 32 гравців."
+     }
+    },
+    {
+     "name": "Basic",
+     "cpu": 200,
+     "memory": 3,
+     "disk": 10,
+     "players": 64,
+     "description": {
+      "en": "Balanced choice for an active server, up to 64 players.",
+      "ru": "Сбалансированный выбор для активного сервера, до 64 игроков.",
+      "de": "Ausgewogene Wahl für einen aktiven Server, bis zu 64 Spieler.",
+      "ua": "Збалансований вибір для активного сервера, до 64 гравців."
+     }
+    },
+    {
+     "name": "Advanced",
+     "cpu": 300,
+     "memory": 5,
+     "disk": 15,
+     "players": 128,
+     "description": {
+      "en": "Maximum plan, up to 128 players.",
+      "ru": "Максимальный тариф, до 128 игроков.",
+      "de": "Maximaler Tarif, bis zu 128 Spieler.",
+      "ua": "Максимальний тариф, до 128 гравців."
+     }
+    }
+   ],
+   "bounds": {
+    "ram_min": 3,
+    "ram_max": 12,
+    "ram_step": 1,
+    "cpu_min": 2,
+    "cpu_max": 6,
+    "cpu_step": 1,
+    "disk_min": 10,
+    "disk_max": 50,
+    "disk_step": 5
+   },
+   "load_profile": {
+    "base_ram_gb": 1.46,
+    "ram_per_player_mb": 20,
+    "base_cpu": 1.0,
+    "cpu_per_player": 0.04
+   }
+  },
+  {
+   "key": "arkse",
+   "name": "ARK: Survival Evolved",
+   "sort": 93,
+   "nest": "ARK",
+   "egg": "Ark: Survival Evolved",
+   "egg_id": 394,
+   "server_name": "ARK: Survival Evolved",
+   "description": {
+    "en": "Dinosaur survival with DLC maps and Steam Workshop mods."
+   },
+   "ports_ranges": {
+    "SERVER_PORT": "12054-12093",
+    "QUERY_PORT": "12095-12114",
+    "RCON_PORT": "12116-12135"
+   },
+   "variants": [
+    {
+     "name": "Seed",
+     "cpu": 400,
+     "memory": 8,
+     "disk": 40,
+     "players": 10,
+     "description": {
+      "en": "Entry plan: a small group of friends, up to 10 players.",
+      "ru": "Стартовый тариф: компания друзей, до 10 игроков.",
+      "de": "Einstieg: kleine Runde mit Freunden, bis zu 10 Spieler.",
+      "ua": "Стартовий тариф: компанія друзів, до 10 гравців."
+     }
+    },
+    {
+     "name": "Starter",
+     "cpu": 500,
+     "memory": 10,
+     "disk": 50,
+     "players": 20,
+     "description": {
+      "en": "Balanced choice for an active server, up to 20 players.",
+      "ru": "Сбалансированный выбор для активного сервера, до 20 игроков.",
+      "de": "Ausgewogene Wahl für einen aktiven Server, bis zu 20 Spieler.",
+      "ua": "Збалансований вибір для активного сервера, до 20 гравців."
+     }
+    },
+    {
+     "name": "Plus",
+     "cpu": 500,
+     "memory": 12,
+     "disk": 60,
+     "players": 40,
+     "description": {
+      "en": "Extra headroom for mods and busy hours, up to 40 players.",
+      "ru": "Запас под моды и пиковые часы, до 40 игроков.",
+      "de": "Reserve für Mods und Stoßzeiten, bis zu 40 Spieler.",
+      "ua": "Запас під моди та пікові години, до 40 гравців."
+     }
+    },
+    {
+     "name": "Advanced",
+     "cpu": 600,
+     "memory": 16,
+     "disk": 70,
+     "players": 70,
+     "description": {
+      "en": "Maximum plan, up to 70 players.",
+      "ru": "Максимальный тариф, до 70 игроков.",
+      "de": "Maximaler Tarif, bis zu 70 Spieler.",
+      "ua": "Максимальний тариф, до 70 гравців."
+     }
+    }
+   ],
+   "bounds": {
+    "ram_min": 8,
+    "ram_max": 32,
+    "ram_step": 1,
+    "cpu_min": 4,
+    "cpu_max": 12,
+    "cpu_step": 1,
+    "disk_min": 40,
+    "disk_max": 250,
+    "disk_step": 5
+   },
+   "load_profile": {
+    "base_ram_gb": 6.35,
+    "ram_per_player_mb": 60,
+    "base_cpu": 2.0,
+    "cpu_per_player": 0.15
+   }
+  },
+  {
+   "key": "garrysmod",
+   "name": "Garrys Mod",
+   "sort": 94,
+   "nest": "Source Engine (other)",
+   "egg": "Garrys Mod",
+   "egg_id": 388,
+   "server_name": "Garrys Mod",
+   "description": {
+    "en": "Sandbox with game modes and addons from the Workshop."
+   },
+   "ports_ranges": {
+    "SERVER_PORT": "12137-12156"
+   },
+   "variants": [
+    {
+     "name": "Seed",
+     "cpu": 200,
+     "memory": 2,
+     "disk": 15,
+     "players": 16,
+     "description": {
+      "en": "Entry plan: a small group of friends, up to 16 players.",
+      "ru": "Стартовый тариф: компания друзей, до 16 игроков.",
+      "de": "Einstieg: kleine Runde mit Freunden, bis zu 16 Spieler.",
+      "ua": "Стартовий тариф: компанія друзів, до 16 гравців."
+     }
+    },
+    {
+     "name": "Basic",
+     "cpu": 200,
+     "memory": 2,
+     "disk": 20,
+     "players": 32,
+     "description": {
+      "en": "Balanced choice for an active server, up to 32 players.",
+      "ru": "Сбалансированный выбор для активного сервера, до 32 игроков.",
+      "de": "Ausgewogene Wahl für einen aktiven Server, bis zu 32 Spieler.",
+      "ua": "Збалансований вибір для активного сервера, до 32 гравців."
+     }
+    },
+    {
+     "name": "Advanced",
+     "cpu": 200,
+     "memory": 3,
+     "disk": 25,
+     "players": 64,
+     "description": {
+      "en": "Maximum plan, up to 64 players.",
+      "ru": "Максимальный тариф, до 64 игроков.",
+      "de": "Maximaler Tarif, bis zu 64 Spieler.",
+      "ua": "Максимальний тариф, до 64 гравців."
+     }
+    }
+   ],
+   "bounds": {
+    "ram_min": 2,
+    "ram_max": 8,
+    "ram_step": 1,
+    "cpu_min": 2,
+    "cpu_max": 4,
+    "cpu_step": 1,
+    "disk_min": 15,
+    "disk_max": 80,
+    "disk_step": 5
+   },
+   "load_profile": {
+    "base_ram_gb": 0.78,
+    "ram_per_player_mb": 20,
+    "base_cpu": 1.0,
+    "cpu_per_player": 0.06
+   }
+  },
+  {
+   "key": "7dtd",
+   "name": "7 Days to Die",
+   "sort": 95,
+   "nest": "7 Days To Die",
+   "egg": "7 Days To Die",
+   "egg_id": 431,
+   "server_name": "7 Days to Die",
+   "description": {
+    "en": "Zombie survival with crafting, base building and mods."
+   },
+   "ports_ranges": {
+    "SERVER_PORT": "12158-12237",
+    "TELNET_PORT": "12239-12258"
+   },
+   "variants": [
+    {
+     "name": "Seed",
+     "cpu": 300,
+     "memory": 6,
+     "disk": 20,
+     "players": 2,
+     "description": {
+      "en": "Entry plan: a small group of friends, up to 2 players.",
+      "ru": "Стартовый тариф: компания друзей, до 2 игроков.",
+      "de": "Einstieg: kleine Runde mit Freunden, bis zu 2 Spieler.",
+      "ua": "Стартовий тариф: компанія друзів, до 2 гравців."
+     }
+    },
+    {
+     "name": "Basic",
+     "cpu": 300,
+     "memory": 8,
+     "disk": 25,
+     "players": 4,
+     "description": {
+      "en": "Balanced choice for an active server, up to 4 players.",
+      "ru": "Сбалансированный выбор для активного сервера, до 4 игроков.",
+      "de": "Ausgewogene Wahl für einen aktiven Server, bis zu 4 Spieler.",
+      "ua": "Збалансований вибір для активного сервера, до 4 гравців."
+     }
+    },
+    {
+     "name": "Advanced",
+     "cpu": 400,
+     "memory": 10,
+     "disk": 30,
+     "players": 8,
+     "description": {
+      "en": "Maximum plan, up to 8 players.",
+      "ru": "Максимальный тариф, до 8 игроков.",
+      "de": "Maximaler Tarif, bis zu 8 Spieler.",
+      "ua": "Максимальний тариф, до 8 гравців."
+     }
+    }
+   ],
+   "bounds": {
+    "ram_min": 6,
+    "ram_max": 24,
+    "ram_step": 1,
+    "cpu_min": 3,
+    "cpu_max": 8,
+    "cpu_step": 1,
+    "disk_min": 20,
+    "disk_max": 100,
+    "disk_step": 5
+   },
+   "load_profile": {
+    "base_ram_gb": 4.39,
+    "ram_per_player_mb": 400,
+    "base_cpu": 2.0,
+    "cpu_per_player": 0.2
+   }
+  },
+  {
+   "key": "space-engineers",
+   "name": "Space Engineers",
+   "sort": 96,
+   "nest": "Space Engineers",
+   "egg": "Space Engineers NEW",
+   "egg_id": 428,
+   "server_name": "Space Engineers",
+   "description": {
+    "en": "Space sandbox: build ships and stations, community mods."
+   },
+   "ports_ranges": {
+    "SERVER_PORT": "12260-12279",
+    "STEAM_PORT": "12281-12300",
+    "REMOTEAPI_PORT": "12302-12321"
+   },
+   "variants": [
+    {
+     "name": "Seed",
+     "cpu": 300,
+     "memory": 6,
+     "disk": 15,
+     "players": 4,
+     "description": {
+      "en": "Entry plan: a small group of friends, up to 4 players.",
+      "ru": "Стартовый тариф: компания друзей, до 4 игроков.",
+      "de": "Einstieg: kleine Runde mit Freunden, bis zu 4 Spieler.",
+      "ua": "Стартовий тариф: компанія друзів, до 4 гравців."
+     }
+    },
+    {
+     "name": "Basic",
+     "cpu": 400,
+     "memory": 8,
+     "disk": 20,
+     "players": 8,
+     "description": {
+      "en": "Balanced choice for an active server, up to 8 players.",
+      "ru": "Сбалансированный выбор для активного сервера, до 8 игроков.",
+      "de": "Ausgewogene Wahl für einen aktiven Server, bis zu 8 Spieler.",
+      "ua": "Збалансований вибір для активного сервера, до 8 гравців."
+     }
+    },
+    {
+     "name": "Advanced",
+     "cpu": 400,
+     "memory": 10,
+     "disk": 25,
+     "players": 16,
+     "description": {
+      "en": "Maximum plan, up to 16 players.",
+      "ru": "Максимальный тариф, до 16 игроков.",
+      "de": "Maximaler Tarif, bis zu 16 Spieler.",
+      "ua": "Максимальний тариф, до 16 гравців."
+     }
+    }
+   ],
+   "bounds": {
+    "ram_min": 6,
+    "ram_max": 24,
+    "ram_step": 1,
+    "cpu_min": 3,
+    "cpu_max": 8,
+    "cpu_step": 1,
+    "disk_min": 15,
+    "disk_max": 80,
+    "disk_step": 5
+   },
+   "load_profile": {
+    "base_ram_gb": 3.91,
+    "ram_per_player_mb": 200,
+    "base_cpu": 2.0,
+    "cpu_per_player": 0.15
+   }
+  },
+  {
+   "key": "arma3",
+   "name": "Arma 3",
+   "sort": 97,
+   "nest": "Arma 3",
+   "egg": "Arma 3",
+   "egg_id": 408,
+   "server_name": "Arma 3",
+   "description": {
+    "en": "Military simulation with tactical maps and mods."
+   },
+   "ports_ranges": {
+    "SERVER_PORT": "12323-12422"
+   },
+   "variants": [
+    {
+     "name": "Seed",
+     "cpu": 200,
+     "memory": 4,
+     "disk": 20,
+     "players": 16,
+     "description": {
+      "en": "Entry plan: a small group of friends, up to 16 players.",
+      "ru": "Стартовый тариф: компания друзей, до 16 игроков.",
+      "de": "Einstieg: kleine Runde mit Freunden, bis zu 16 Spieler.",
+      "ua": "Стартовий тариф: компанія друзів, до 16 гравців."
+     }
+    },
+    {
+     "name": "Basic",
+     "cpu": 200,
+     "memory": 4,
+     "disk": 25,
+     "players": 32,
+     "description": {
+      "en": "Balanced choice for an active server, up to 32 players.",
+      "ru": "Сбалансированный выбор для активного сервера, до 32 игроков.",
+      "de": "Ausgewogene Wahl für einen aktiven Server, bis zu 32 Spieler.",
+      "ua": "Збалансований вибір для активного сервера, до 32 гравців."
+     }
+    },
+    {
+     "name": "Advanced",
+     "cpu": 300,
+     "memory": 5,
+     "disk": 30,
+     "players": 40,
+     "description": {
+      "en": "Maximum plan, up to 40 players.",
+      "ru": "Максимальный тариф, до 40 игроков.",
+      "de": "Maximaler Tarif, bis zu 40 Spieler.",
+      "ua": "Максимальний тариф, до 40 гравців."
+     }
+    }
+   ],
+   "bounds": {
+    "ram_min": 4,
+    "ram_max": 12,
+    "ram_step": 1,
+    "cpu_min": 2,
+    "cpu_max": 6,
+    "cpu_step": 1,
+    "disk_min": 20,
+    "disk_max": 100,
+    "disk_step": 5
+   },
+   "load_profile": {
+    "base_ram_gb": 1.95,
+    "ram_per_player_mb": 50,
+    "base_cpu": 1.5,
+    "cpu_per_player": 0.08
+   }
+  },
+  {
+   "key": "unturned",
+   "name": "Unturned",
+   "sort": 98,
+   "nest": "Unturned",
+   "egg": "Unturned",
+   "egg_id": 251,
+   "server_name": "Unturned",
+   "description": {
+    "en": "Blocky zombie survival with Workshop mods."
+   },
+   "ports_ranges": {
+    "SERVER_PORT": "12424-12483"
+   },
+   "variants": [
+    {
+     "name": "Seed",
+     "cpu": 200,
+     "memory": 2,
+     "disk": 5,
+     "players": 8,
+     "description": {
+      "en": "Entry plan: a small group of friends, up to 8 players.",
+      "ru": "Стартовый тариф: компания друзей, до 8 игроков.",
+      "de": "Einstieg: kleine Runde mit Freunden, bis zu 8 Spieler.",
+      "ua": "Стартовий тариф: компанія друзів, до 8 гравців."
+     }
+    },
+    {
+     "name": "Basic",
+     "cpu": 200,
+     "memory": 3,
+     "disk": 10,
+     "players": 16,
+     "description": {
+      "en": "Balanced choice for an active server, up to 16 players.",
+      "ru": "Сбалансированный выбор для активного сервера, до 16 игроков.",
+      "de": "Ausgewogene Wahl für einen aktiven Server, bis zu 16 Spieler.",
+      "ua": "Збалансований вибір для активного сервера, до 16 гравців."
+     }
+    },
+    {
+     "name": "Advanced",
+     "cpu": 200,
+     "memory": 3,
+     "disk": 10,
+     "players": 24,
+     "description": {
+      "en": "Maximum plan, up to 24 players.",
+      "ru": "Максимальный тариф, до 24 игроков.",
+      "de": "Maximaler Tarif, bis zu 24 Spieler.",
+      "ua": "Максимальний тариф, до 24 гравців."
+     }
+    }
+   ],
+   "bounds": {
+    "ram_min": 2,
+    "ram_max": 8,
+    "ram_step": 1,
+    "cpu_min": 2,
+    "cpu_max": 4,
+    "cpu_step": 1,
+    "disk_min": 5,
+    "disk_max": 30,
+    "disk_step": 5
+   },
+   "load_profile": {
+    "base_ram_gb": 0.98,
+    "ram_per_player_mb": 60,
+    "base_cpu": 1.0,
+    "cpu_per_player": 0.06
+   }
+  },
+  {
+   "key": "mta",
+   "name": "Multi Theft Auto",
+   "sort": 99,
+   "nest": "GTA San Andreas (SA-MP / open.mp / MTA)",
+   "egg": "Multi Theft Auto",
+   "egg_id": 437,
+   "server_name": "Multi Theft Auto",
+   "description": {
+    "en": "GTA San Andreas multiplayer with Lua scripts."
+   },
+   "ports_ranges": {
+    "SERVER_PORT": "12485-12504",
+    "SERVER_WEBPORT": "12506-12525"
+   },
+   "variants": [
+    {
+     "name": "Seed",
+     "cpu": 200,
+     "memory": 1,
+     "disk": 5,
+     "players": 32,
+     "description": {
+      "en": "Entry plan: a small group of friends, up to 32 players.",
+      "ru": "Стартовый тариф: компания друзей, до 32 игроков.",
+      "de": "Einstieg: kleine Runde mit Freunden, bis zu 32 Spieler.",
+      "ua": "Стартовий тариф: компанія друзів, до 32 гравців."
+     }
+    },
+    {
+     "name": "Basic",
+     "cpu": 200,
+     "memory": 1,
+     "disk": 10,
+     "players": 64,
+     "description": {
+      "en": "Balanced choice for an active server, up to 64 players.",
+      "ru": "Сбалансированный выбор для активного сервера, до 64 игроков.",
+      "de": "Ausgewogene Wahl für einen aktiven Server, bis zu 64 Spieler.",
+      "ua": "Збалансований вибір для активного сервера, до 64 гравців."
+     }
+    },
+    {
+     "name": "Advanced",
+     "cpu": 200,
+     "memory": 2,
+     "disk": 10,
+     "players": 128,
+     "description": {
+      "en": "Maximum plan, up to 128 players.",
+      "ru": "Максимальный тариф, до 128 игроков.",
+      "de": "Maximaler Tarif, bis zu 128 Spieler.",
+      "ua": "Максимальний тариф, до 128 гравців."
+     }
+    }
+   ],
+   "bounds": {
+    "ram_min": 1,
+    "ram_max": 8,
+    "ram_step": 1,
+    "cpu_min": 2,
+    "cpu_max": 4,
+    "cpu_step": 1,
+    "disk_min": 5,
+    "disk_max": 30,
+    "disk_step": 5
+   },
+   "load_profile": {
+    "base_ram_gb": 0.39,
+    "ram_per_player_mb": 8,
+    "base_cpu": 1.0,
+    "cpu_per_player": 0.02
+   }
+  },
+  {
+   "key": "rdr2",
+   "name": "Red Dead Redemption 2",
+   "sort": 100,
+   "nest": "RedM",
+   "egg": "RedM",
+   "egg_id": 402,
+   "server_name": "Red Dead Redemption 2",
+   "description": {
+    "en": "Red Dead roleplay servers on RedM."
+   },
+   "ports_ranges": {
+    "SERVER_PORT": "12527-12546",
+    "TXADMIN_PORT": "12548-12567"
+   },
+   "variants": [
+    {
+     "name": "Seed",
+     "cpu": 200,
+     "memory": 4,
+     "disk": 15,
+     "players": 8,
+     "description": {
+      "en": "Entry plan: a small group of friends, up to 8 players.",
+      "ru": "Стартовый тариф: компания друзей, до 8 игроков.",
+      "de": "Einstieg: kleine Runde mit Freunden, bis zu 8 Spieler.",
+      "ua": "Стартовий тариф: компанія друзів, до 8 гравців."
+     }
+    },
+    {
+     "name": "Basic",
+     "cpu": 300,
+     "memory": 5,
+     "disk": 20,
+     "players": 16,
+     "description": {
+      "en": "Balanced choice for an active server, up to 16 players.",
+      "ru": "Сбалансированный выбор для активного сервера, до 16 игроков.",
+      "de": "Ausgewogene Wahl für einen aktiven Server, bis zu 16 Spieler.",
+      "ua": "Збалансований вибір для активного сервера, до 16 гравців."
+     }
+    },
+    {
+     "name": "Advanced",
+     "cpu": 300,
+     "memory": 6,
+     "disk": 25,
+     "players": 32,
+     "description": {
+      "en": "Maximum plan, up to 32 players.",
+      "ru": "Максимальный тариф, до 32 игроков.",
+      "de": "Maximaler Tarif, bis zu 32 Spieler.",
+      "ua": "Максимальний тариф, до 32 гравців."
+     }
+    }
+   ],
+   "bounds": {
+    "ram_min": 4,
+    "ram_max": 12,
+    "ram_step": 1,
+    "cpu_min": 2,
+    "cpu_max": 6,
+    "cpu_step": 1,
+    "disk_min": 15,
+    "disk_max": 80,
+    "disk_step": 5
+   },
+   "load_profile": {
+    "base_ram_gb": 2.93,
+    "ram_per_player_mb": 80,
+    "base_cpu": 1.5,
+    "cpu_per_player": 0.08
+   }
+  },
+  {
+   "key": "killingfloor2",
+   "name": "Killing Floor 2",
+   "sort": 101,
+   "nest": "Survival / Other games",
+   "egg": "Killing Floor 2",
+   "egg_id": 247,
+   "server_name": "Killing Floor 2",
+   "description": {
+    "en": "Co-op zombie shooter with Workshop content."
+   },
+   "ports_ranges": {
+    "SERVER_PORT": "12569-12588",
+    "QUERY_PORT": "12590-12609",
+    "WEB_ADMIN_PORT": "12611-12630"
+   },
+   "variants": [
+    {
+     "name": "Seed",
+     "cpu": 200,
+     "memory": 4,
+     "disk": 20,
+     "players": 6,
+     "description": {
+      "en": "Entry plan: a small group of friends, up to 6 players.",
+      "ru": "Стартовый тариф: компания друзей, до 6 игроков.",
+      "de": "Einstieg: kleine Runde mit Freunden, bis zu 6 Spieler.",
+      "ua": "Стартовий тариф: компанія друзів, до 6 гравців."
+     }
+    },
+    {
+     "name": "Basic",
+     "cpu": 300,
+     "memory": 5,
+     "disk": 25,
+     "players": 10,
+     "description": {
+      "en": "Balanced choice for an active server, up to 10 players.",
+      "ru": "Сбалансированный выбор для активного сервера, до 10 игроков.",
+      "de": "Ausgewogene Wahl für einen aktiven Server, bis zu 10 Spieler.",
+      "ua": "Збалансований вибір для активного сервера, до 10 гравців."
+     }
+    },
+    {
+     "name": "Advanced",
+     "cpu": 300,
+     "memory": 5,
+     "disk": 30,
+     "players": 12,
+     "description": {
+      "en": "Maximum plan, up to 12 players.",
+      "ru": "Максимальный тариф, до 12 игроков.",
+      "de": "Maximaler Tarif, bis zu 12 Spieler.",
+      "ua": "Максимальний тариф, до 12 гравців."
+     }
+    }
+   ],
+   "bounds": {
+    "ram_min": 4,
+    "ram_max": 12,
+    "ram_step": 1,
+    "cpu_min": 2,
+    "cpu_max": 6,
+    "cpu_step": 1,
+    "disk_min": 20,
+    "disk_max": 100,
+    "disk_step": 5
+   },
+   "load_profile": {
+    "base_ram_gb": 2.44,
+    "ram_per_player_mb": 150,
+    "base_cpu": 1.5,
+    "cpu_per_player": 0.12
+   }
+  },
+  {
+   "key": "squad",
+   "name": "Squad",
+   "sort": 102,
+   "nest": "Squad",
+   "egg": "Squad NEW",
+   "egg_id": 443,
+   "server_name": "Squad",
+   "description": {
+    "en": "Large-scale tactical team shooter."
+   },
+   "ports_ranges": {
+    "SERVER_PORT": "12632-12651",
+    "QUERY_PORT": "12653-12672",
+    "BEACON_PORT": "12674-12693"
+   },
+   "variants": [
+    {
+     "name": "Seed",
+     "cpu": 400,
+     "memory": 8,
+     "disk": 60,
+     "players": 20,
+     "description": {
+      "en": "Entry plan: a small group of friends, up to 20 players.",
+      "ru": "Стартовый тариф: компания друзей, до 20 игроков.",
+      "de": "Einstieg: kleine Runde mit Freunden, bis zu 20 Spieler.",
+      "ua": "Стартовий тариф: компанія друзів, до 20 гравців."
+     }
+    },
+    {
+     "name": "Basic",
+     "cpu": 400,
+     "memory": 10,
+     "disk": 80,
+     "players": 40,
+     "description": {
+      "en": "Balanced choice for an active server, up to 40 players.",
+      "ru": "Сбалансированный выбор для активного сервера, до 40 игроков.",
+      "de": "Ausgewogene Wahl für einen aktiven Server, bis zu 40 Spieler.",
+      "ua": "Збалансований вибір для активного сервера, до 40 гравців."
+     }
+    },
+    {
+     "name": "Advanced",
+     "cpu": 500,
+     "memory": 12,
+     "disk": 90,
+     "players": 50,
+     "description": {
+      "en": "Maximum plan, up to 50 players.",
+      "ru": "Максимальный тариф, до 50 игроков.",
+      "de": "Maximaler Tarif, bis zu 50 Spieler.",
+      "ua": "Максимальний тариф, до 50 гравців."
+     }
+    }
+   ],
+   "bounds": {
+    "ram_min": 8,
+    "ram_max": 24,
+    "ram_step": 1,
+    "cpu_min": 4,
+    "cpu_max": 12,
+    "cpu_step": 1,
+    "disk_min": 60,
+    "disk_max": 300,
+    "disk_step": 5
+   },
+   "load_profile": {
+    "base_ram_gb": 4.88,
+    "ram_per_player_mb": 60,
+    "base_cpu": 2.0,
+    "cpu_per_player": 0.15
+   }
+  },
+  {
+   "key": "l4d2",
+   "name": "Left 4 Dead 2",
+   "sort": 103,
+   "nest": "Source Engine (other)",
+   "egg": "Left 4 Dead 2",
+   "egg_id": 313,
+   "server_name": "Left 4 Dead 2",
+   "description": {
+    "en": "Co-op zombie shooter with custom campaigns."
+   },
+   "ports_ranges": {
+    "SERVER_PORT": "12695-12714"
+   },
+   "variants": [
+    {
+     "name": "Seed",
+     "cpu": 200,
+     "memory": 1,
+     "disk": 15,
+     "players": 2,
+     "description": {
+      "en": "Entry plan: a small group of friends, up to 2 players.",
+      "ru": "Стартовый тариф: компания друзей, до 2 игроков.",
+      "de": "Einstieg: kleine Runde mit Freunden, bis zu 2 Spieler.",
+      "ua": "Стартовий тариф: компанія друзів, до 2 гравців."
+     }
+    },
+    {
+     "name": "Basic",
+     "cpu": 200,
+     "memory": 2,
+     "disk": 20,
+     "players": 3,
+     "description": {
+      "en": "Balanced choice for an active server, up to 3 players.",
+      "ru": "Сбалансированный выбор для активного сервера, до 3 игроков.",
+      "de": "Ausgewogene Wahl für einen aktiven Server, bis zu 3 Spieler.",
+      "ua": "Збалансований вибір для активного сервера, до 3 гравців."
+     }
+    },
+    {
+     "name": "Advanced",
+     "cpu": 200,
+     "memory": 2,
+     "disk": 25,
+     "players": 4,
+     "description": {
+      "en": "Maximum plan, up to 4 players.",
+      "ru": "Максимальный тариф, до 4 игроков.",
+      "de": "Maximaler Tarif, bis zu 4 Spieler.",
+      "ua": "Максимальний тариф, до 4 гравців."
+     }
+    }
+   ],
+   "bounds": {
+    "ram_min": 1,
+    "ram_max": 8,
+    "ram_step": 1,
+    "cpu_min": 2,
+    "cpu_max": 4,
+    "cpu_step": 1,
+    "disk_min": 15,
+    "disk_max": 80,
+    "disk_step": 5
+   },
+   "load_profile": {
+    "base_ram_gb": 0.78,
+    "ram_per_player_mb": 60,
+    "base_cpu": 1.0,
+    "cpu_per_player": 0.15
+   }
+  },
+  {
+   "key": "dayz",
+   "name": "DayZ",
+   "sort": 104,
+   "nest": "DayZ",
+   "egg": "DayZ",
+   "egg_id": 326,
+   "server_name": "DayZ",
+   "description": {
+    "en": "Hardcore zombie survival with Workshop mods."
+   },
+   "ports_ranges": {
+    "SERVER_PORT": "12716-12735",
+    "QUERY_PORT": "12737-12756",
+    "RCON_PORT": "12758-12777"
+   },
+   "variants": [
+    {
+     "name": "Seed",
+     "cpu": 300,
+     "memory": 6,
+     "disk": 20,
+     "players": 20,
+     "description": {
+      "en": "Entry plan: a small group of friends, up to 20 players.",
+      "ru": "Стартовый тариф: компания друзей, до 20 игроков.",
+      "de": "Einstieg: kleine Runde mit Freunden, bis zu 20 Spieler.",
+      "ua": "Стартовий тариф: компанія друзів, до 20 гравців."
+     }
+    },
+    {
+     "name": "Basic",
+     "cpu": 400,
+     "memory": 8,
+     "disk": 25,
+     "players": 40,
+     "description": {
+      "en": "Balanced choice for an active server, up to 40 players.",
+      "ru": "Сбалансированный выбор для активного сервера, до 40 игроков.",
+      "de": "Ausgewogene Wahl für einen aktiven Server, bis zu 40 Spieler.",
+      "ua": "Збалансований вибір для активного сервера, до 40 гравців."
+     }
+    },
+    {
+     "name": "Advanced",
+     "cpu": 500,
+     "memory": 10,
+     "disk": 30,
+     "players": 60,
+     "description": {
+      "en": "Maximum plan, up to 60 players.",
+      "ru": "Максимальный тариф, до 60 игроков.",
+      "de": "Maximaler Tarif, bis zu 60 Spieler.",
+      "ua": "Максимальний тариф, до 60 гравців."
+     }
+    }
+   ],
+   "bounds": {
+    "ram_min": 6,
+    "ram_max": 24,
+    "ram_step": 1,
+    "cpu_min": 3,
+    "cpu_max": 12,
+    "cpu_step": 1,
+    "disk_min": 20,
+    "disk_max": 100,
+    "disk_step": 5
+   },
+   "load_profile": {
+    "base_ram_gb": 3.91,
+    "ram_per_player_mb": 60,
+    "base_cpu": 1.5,
+    "cpu_per_player": 0.1
+   },
+   "existing_category": true
+  },
+  {
+   "key": "samp",
+   "name": "SA:MP",
+   "sort": 105,
+   "nest": "GTA San Andreas (SA-MP / open.mp / MTA)",
+   "egg": "SA-MP",
+   "egg_id": 309,
+   "server_name": "SA:MP",
+   "description": {
+    "en": "GTA San Andreas multiplayer: roleplay and freeroam."
+   },
+   "ports_ranges": {
+    "SERVER_PORT": "12779-12798"
+   },
+   "variants": [
+    {
+     "name": "Seed",
+     "cpu": 200,
+     "memory": 1,
+     "disk": 5,
+     "players": 50,
+     "description": {
+      "en": "Entry plan: a small group of friends, up to 50 players.",
+      "ru": "Стартовый тариф: компания друзей, до 50 игроков.",
+      "de": "Einstieg: kleine Runde mit Freunden, bis zu 50 Spieler.",
+      "ua": "Стартовий тариф: компанія друзів, до 50 гравців."
+     }
+    },
+    {
+     "name": "Basic",
+     "cpu": 200,
+     "memory": 1,
+     "disk": 10,
+     "players": 200,
+     "description": {
+      "en": "Balanced choice for an active server, up to 200 players.",
+      "ru": "Сбалансированный выбор для активного сервера, до 200 игроков.",
+      "de": "Ausgewogene Wahl für einen aktiven Server, bis zu 200 Spieler.",
+      "ua": "Збалансований вибір для активного сервера, до 200 гравців."
+     }
+    },
+    {
+     "name": "Advanced",
+     "cpu": 200,
+     "memory": 1,
+     "disk": 10,
+     "players": 500,
+     "description": {
+      "en": "Maximum plan, up to 500 players.",
+      "ru": "Максимальный тариф, до 500 игроков.",
+      "de": "Maximaler Tarif, bis zu 500 Spieler.",
+      "ua": "Максимальний тариф, до 500 гравців."
+     }
+    }
+   ],
+   "bounds": {
+    "ram_min": 1,
+    "ram_max": 8,
+    "ram_step": 1,
+    "cpu_min": 2,
+    "cpu_max": 4,
+    "cpu_step": 1,
+    "disk_min": 5,
+    "disk_max": 30,
+    "disk_step": 5
+   },
+   "load_profile": {
+    "base_ram_gb": 0.15,
+    "ram_per_player_mb": 1,
+    "base_cpu": 1.0,
+    "cpu_per_player": 0.001
+   },
+   "existing_category": true
+  }
+ ]
+}
