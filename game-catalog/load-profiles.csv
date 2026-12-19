@@ -1,0 +1,86 @@
+game,egg_dirs,base_ram_mb,ram_per_player_mb,base_cpu_pct,cpu_per_player_pct,max_players_hint,disk_gb,confidence,single_thread_critical,runtime,ports,mods
+Valheim,valheim/valheim_bepinex + valheim/valheim_plus + valheim/valheim_vanilla,3000,300,100,20,10,10,M,True,native,2456-2458/udp,"BepInEx, Valheim Plus"
+V Rising,v_rising/v_rising_bepinex + v_rising/v_rising_vanilla,4000,200,150,15,40,15,M,True,wine,9876-9877/udp,BepInEx
+Enshrouded,enshrouded,4500,150,200,25,16,20,H,True,proton,15636-15637/udp,—
+ARK: Survival Ascended,ark_survival_ascended,11000,250,200,25,70,40,M,True,proton,"7777/udp, 27020/tcp (RCON)",CurseForge mods
+Abiotic Factor,abiotic_factor,3000,700,150,30,24,20,M,True,proton,"7777/udp, 27015/udp",—
+Soulmask,soulmask,12000,300,200,30,50,30,M,True,native,"8777/udp, 27015/udp","Workshop, PvE/PvP"
+Icarus,icarus,6000,1000,200,60,8,25,M,True,wine,"17777/udp, 27015/udp",—
+The Forest,the_forest,2500,400,150,20,8,10,M,True,wine,"8766/udp, 27015/udp, 27016/udp",—
+Don't Starve Together,dont_starve,2000,100,100,10,64,5,M,True,native,10999/udp (+10998 caves),"Workshop mods, Caves shard"
+Core Keeper,core_keeper,1200,100,100,10,100,6,M,True,native,UDP via Steam Datagram / direct,—
+Eco,eco,3000,100,150,10,100,10,M,True,dotnet,"3000/udp, 3001/tcp, 3001/udp","Mods, web UI"
+Empyrion: Galactic Survival,empyrion,4000,300,150,25,20,20,M,True,wine,30000/udp+,"Scenarios, mods"
+Vintage Story,vintage_story,1500,150,100,10,20,5,M,True,dotnet,42420/tcp,Mods
+Stationeers,stationeers/stationeers_bepinex + stationeers/stationeers_vanilla,4000,200,100,20,10,10,M,True,native,"27016/udp, 27500/udp",BepInEx
+VEIN,vein,3500,300,150,20,16,15,L,True,native,"7777/udp, 27015/udp",—
+HumanitZ,humanitz,3500,250,150,15,24,15,M,True,native,"7777/udp, 27015/udp",—
+Nightingale,nightingale,6000,800,200,40,6,30,L,True,native,7777/udp,—
+Hytale,hytale,3000,200,150,20,50,10,M,True,java,5520/udp (QUIC),"Mods, plugins"
+Windrose,windrose,6000,1000,200,50,10,35,M,True,proton,7777/udp,—
+StarRupture,star_rupture,6000,1000,200,40,4,30,L,True,proton,7777/udp,—
+RuneScape: Dragonwilds,runescape_dragonwilds,2000,1000,150,30,10,15,H,True,native,7777/udp,—
+Terraria (vanilla / tShock / tModLoader),terraria/tmodloader + terraria/tshock + terraria/vanilla,1500,150,100,10,16,5,M,True,native,7777/tcp,"tShock plugins, tModLoader mods"
+Factorio,factorio/factorio,800,100,100,10,50,5,M,True,native,34197/udp,"Mods (Krastorio, SE...)"
+Necesse,necesse,600,15,100,3,100,3,M,False,native,14159/udp,Mods
+Longvinter,longvinter,1500,50,100,10,32,5,L,True,native,"7777/udp, 27016/udp",—
+Hurtworld,hurtworld,2000,40,100,10,100,10,L,True,native,12871/udp,—
+Smalland: Survive the Wilds,smalland_survive_the_wilds,5000,300,200,30,10,25,L,True,native,7777/udp,—
+Myth of Empires,myth_of_empires,8000,100,200,20,100,40,L,True,proton,12888/udp+,—
+Wurm Unlimited,wurm_unlimited,1500,60,100,10,20,5,L,True,java,"3724/tcp, 27016/udp",Mods
+Rising World,rising_world/legacy + rising_world/unity,1000,50,100,10,25,5,L,True,native,4255/tcp+udp,Plugins
+StarMade,starmade,2000,100,150,15,32,5,L,True,java,4242/tcp,Mods
+Subnautica (Nitrox),subnautica_nitrox_mod,1000,100,100,10,8,5,L,True,dotnet,11000/udp,Nitrox
+Brickadia,brickadia,2500,100,150,15,32,10,L,True,mono,7777/udp,—
+Space Station 14,spacestation_14,2000,25,200,5,100,5,M,True,dotnet,1212/tcp+udp,Content packs
+Veloren,veloren,1500,15,150,10,100,5,L,True,native,14004/tcp+udp,—
+Starbound,starbound,600,20,100,5,16,5,M,False,native,21025/tcp,Workshop mods
+Mindustry,mindustry,400,8,100,3,50,1,M,False,java,6567/tcp+udp,Plugins
+CryoFall,cryofall,800,15,100,3,100,3,L,False,dotnet,6000/udp,—
+Midnight Ghost Hunt,midnight_ghost_hunt,2000,100,150,15,10,10,L,True,proton,7777/udp,—
+Mordhau,mordhau,2500,50,150,10,40,20,M,True,native,"7777/udp, 15000/udp","Maps, mods"
+Insurgency (2014),insurgency,800,25,100,5,32,8,M,True,native,27015/udp,"SourceMod, maps"
+Insurgency: Sandstorm,insurgency_sandstorm,3500,100,200,15,32,25,M,True,native,"27102/udp, 27131/udp","Mods (mod.io), Checkpoint/Push/..."
+Post Scriptum,post_scriptum,4500,40,200,10,80,45,M,True,native,"10037/udp, 7787/udp",Maps
+Black Mesa,black_mesa,800,25,100,5,32,40,M,True,native,27015/udp,SourceMod
+Sven Co-op,svencoop,300,10,60,3,32,3,H,False,native,27015/udp,"AngelScript, maps"
+No More Room in Hell,nmrih,600,20,100,5,16,8,M,True,native,27015/udp,SourceMod
+Left 4 Dead,left4dead,600,50,100,10,8,6,M,True,native,27015/udp,SourceMod
+Fistful of Frags,fof,500,15,100,5,32,5,M,True,native,27015/udp,SourceMod
+Team Fortress 2 Classic,team_fortress_2_classic,800,30,100,8,32,15,M,True,native,27015/udp,"SourceMod, MvM, custom maps"
+Quake Live,quake_live,400,20,80,10,16,3,M,True,native,27960/udp,Maps
+Xonotic,xonotic,300,15,60,8,32,2,M,True,native,26000/udp,Maps
+Urban Terror,urbanterror,200,8,60,5,32,2,M,True,native,27960/udp,Maps
+OpenArena,openarena,200,6,60,5,32,1,M,True,native,27960/udp,Maps
+AssaultCube,cubeengine/assaultcube + cubeengine/cube2,128,4,50,3,20,1,M,False,native,28763/udp,Maps
+ET: Legacy,wolfenstein_enemy_territory/etlegacy,300,6,60,5,64,2,M,True,native,27960/udp,"Maps, lua"
+Zandronum (Doom),doom/zandronum,250,8,60,5,32,2,M,False,native,10666/udp,WADs
+Medal of Honor: Allied Assault,mohaa,200,4,60,5,64,2,M,False,native,12203/udp,Maps
+SCP: Secret Laboratory,scpsl/dedicated + scpsl/exiled,1500,60,150,10,35,6,M,True,mono,7777/udp,EXILED plugins
+Pavlov VR,pavlov_vr,2500,100,150,10,24,20,L,True,native,"7777/udp, 8177/udp",Workshop maps
+Ground Branch,ground_branch,3000,120,150,15,16,20,L,True,wine,7777/udp,—
+Operation: Harsh Doorstop,operation_harsh_doorstop,3500,100,150,10,32,15,L,True,native,7777/udp,—
+BATTALION: Legacy,battalion_legacy,3000,100,150,10,32,20,L,True,native,7777/udp,—
+The Front,thefront,6000,100,200,10,50,30,L,True,native,7777/udp,—
+Banana Shooter,banana_shooter,800,40,100,5,16,3,L,True,native,7777/udp,—
+Tower Unite,tower_unite,2000,80,100,10,24,10,L,True,native,7777/udp,Workshop
+CS2D,cs2d,150,2,50,3,32,1,M,False,native,36963/udp,Lua
+IOSoccer,iosoccer,600,20,100,5,24,5,L,True,native,27015/udp,—
+Neverwinter Nights: EE,neverwinter_nights_ee,400,10,60,5,96,5,M,False,native,5121/udp,Modules
+BeamNG: BeamMP,beamng/beammp,500,40,100,10,40,15,M,True,native,30814/tcp+udp,"Resources, mods"
+Wreckfest,wreckfest,1200,80,150,15,24,10,L,True,wine,33540/udp,Workshop
+Wreckfest 2,wreckfest_2,2000,100,150,15,24,15,L,True,wine,7777/udp,—
+ETS2 / ATS Convoy,truck-simulator/american-truck-simulator + truck-simulator/euro-truck-simulator2,600,60,100,10,8,6,M,True,native,"27015/udp, 27016/udp",Mods
+Trackmania (2020),trackmania2020,800,10,100,3,100,3,M,True,native,2350/udp+tcp,Plugins
+Stormworks,stormworks,800,40,100,10,16,3,L,True,wine,25564/udp,—
+OpenTTD,openttd,250,10,60,5,255,1,M,False,native,3979/tcp+udp,NewGRF
+OpenRA,openra/openra_dune2000 + openra/openra_red_alert + openra/openra_tiberian_dawn,300,15,80,5,32,2,M,False,mono,1234/tcp,Maps
+Teeworlds / DDNet / DDRace,ddnet + ddracenetwork + teeworlds,100,2,40,3,64,1,H,False,native,8303/udp,Maps
+Soldat,soldat,150,3,40,3,32,1,M,False,native,23073/udp,Maps
+Luanti (Minetest),minetest,300,20,80,5,50,3,M,False,native,30000/udp,Mods
+The Battle for Wesnoth,thebattleforwesnoth,150,10,40,3,8,1,M,False,native,15000/tcp,Add-ons
+RimWorld Together,rimworld/open_world + rimworld/together,500,15,80,5,50,3,L,False,dotnet,25555/tcp,Mods
+Mount & Blade II: Bannerlord,mount_blade_II_bannerlord,2500,20,200,5,120,15,L,True,wine,7210/udp,Modules
+The Isle: Evrima,the_isle/evrima,6000,100,200,10,100,25,M,True,native,7777/udp,—
+Path of Titans,path_of_titans,3000,50,150,10,100,15,L,True,native,7777/udp,Mods
+Among Us (Impostor),among_us/impostor_server,150,2,40,3,15,1,M,False,dotnet,"22023/udp, 22024/udp",Plugins

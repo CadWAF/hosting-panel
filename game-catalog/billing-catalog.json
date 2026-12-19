@@ -1,0 +1,4770 @@
+{
+ "version": 1,
+ "games": [
+  {
+   "key": "valheim",
+   "name": "Valheim",
+   "sort": 10,
+   "category": {
+    "name": "Survival & Sandbox",
+    "names": {
+     "en": "Survival & Sandbox",
+     "ru": "Выживание и песочницы",
+     "de": "Survival & Sandbox",
+     "ua": "Виживання та пісочниці"
+    }
+   },
+   "description": {
+    "en": "Viking survival co-op: build, sail and fight bosses with up to 10 friends.",
+    "ru": "Выживание викингов в коопе: стройте, плавайте и убивайте боссов вместе с друзьями.",
+    "de": "Wikinger-Überleben im Koop: bauen, segeln und Bosse besiegen, mit bis zu 10 Freunden.",
+    "ua": "Виживання вікінгів у коопі: будуйте, плавайте та вбивайте босів разом з друзями."
+   },
+   "nest": "Survival & Sandbox",
+   "egg": "Valheim",
+   "other_eggs": [
+    "Valheim BepINex",
+    "Valheim Plus Mod"
+   ],
+   "ports_ranges": {
+    "SERVER_PORT": "2456-2555"
+   },
+   "server_name": "Valheim",
+   "variants": [
+    {
+     "name": "Seed",
+     "cpu": 200,
+     "memory": 5,
+     "disk": 10,
+     "players": 4
+    },
+    {
+     "name": "Basic",
+     "cpu": 300,
+     "memory": 6,
+     "disk": 15,
+     "players": 6
+    },
+    {
+     "name": "Advanced",
+     "cpu": 300,
+     "memory": 7,
+     "disk": 15,
+     "players": 10
+    }
+   ],
+   "bounds": {
+    "ram_min": 5,
+    "ram_max": 14,
+    "ram_step": 1,
+    "cpu_min": 2,
+    "cpu_max": 6,
+    "cpu_step": 1,
+    "disk_min": 10,
+    "disk_max": 45,
+    "disk_step": 5
+   },
+   "load_profile": {
+    "base_ram_gb": 2.93,
+    "ram_per_player_mb": 300,
+    "base_cpu": 1.0,
+    "cpu_per_player": 0.2
+   },
+   "note": "Eggs: vanilla / BepInEx / Valheim Plus = cores. Real load grows with mods and world age."
+  },
+  {
+   "key": "vrising",
+   "name": "V Rising",
+   "sort": 20,
+   "category": {
+    "name": "Survival & Sandbox",
+    "names": {
+     "en": "Survival & Sandbox",
+     "ru": "Выживание и песочницы",
+     "de": "Survival & Sandbox",
+     "ua": "Виживання та пісочниці"
+    }
+   },
+   "description": {
+    "en": "Vampire survival with castle building and PvP.",
+    "ru": "Выживание за вампира со строительством замков и PvP.",
+    "de": "Vampir-Überleben mit Burgenbau und PvP.",
+    "ua": "Виживання за вампіра з будівництвом замків і PvP."
+   },
+   "nest": "Survival & Sandbox",
+   "egg": "V Rising",
+   "other_eggs": [
+    "V Rising BepInEx"
+   ],
+   "ports_ranges": {
+    "SERVER_PORT": "9876-9975",
+    "VR_QUERY_PORT": "9977-10076",
+    "VR_RCON_PORT": "25575-25674"
+   },
+   "server_name": "V Rising",
+   "variants": [
+    {
+     "name": "Seed",
+     "cpu": 300,
+     "memory": 7,
+     "disk": 15,
+     "players": 10
+    },
+    {
+     "name": "Basic",
+     "cpu": 500,
+     "memory": 9,
+     "disk": 20,
+     "players": 20
+    },
+    {
+     "name": "Advanced",
+     "cpu": 700,
+     "memory": 13,
+     "disk": 25,
+     "players": 40
+    }
+   ],
+   "bounds": {
+    "ram_min": 7,
+    "ram_max": 26,
+    "ram_step": 1,
+    "cpu_min": 3,
+    "cpu_max": 14,
+    "cpu_step": 1,
+    "disk_min": 15,
+    "disk_max": 75,
+    "disk_step": 5
+   },
+   "load_profile": {
+    "base_ram_gb": 3.91,
+    "ram_per_player_mb": 200,
+    "base_cpu": 1.5,
+    "cpu_per_player": 0.15
+   },
+   "note": "Windows server under Wine: CPU is heavier than a native Linux server. RAM driven by castle count."
+  },
+  {
+   "key": "asa",
+   "name": "ARK: Survival Ascended",
+   "sort": 30,
+   "category": {
+    "name": "Survival & Sandbox",
+    "names": {
+     "en": "Survival & Sandbox",
+     "ru": "Выживание и песочницы",
+     "de": "Survival & Sandbox",
+     "ua": "Виживання та пісочниці"
+    }
+   },
+   "description": {
+    "en": "Dinosaur survival on Unreal Engine 5: tame, build and rule the island.",
+    "ru": "Выживание с динозаврами на Unreal Engine 5: приручайте, стройте и покоряйте остров.",
+    "de": "Dinosaurier-Überleben auf der Unreal Engine 5: zähmen, bauen und die Insel erobern.",
+    "ua": "Виживання з динозаврами на Unreal Engine 5: приборкуйте, будуйте та підкоріть острів."
+   },
+   "nest": "Survival & Sandbox",
+   "egg": "ARK: Survival Ascended",
+   "other_eggs": [],
+   "ports_ranges": {
+    "SERVER_PORT": "7777-7876",
+    "RCON_PORT": "37015-37114"
+   },
+   "server_name": "ARK: Survival Ascended",
+   "variants": [
+    {
+     "name": "Seed",
+     "cpu": 500,
+     "memory": 15,
+     "disk": 40,
+     "players": 10
+    },
+    {
+     "name": "Starter",
+     "cpu": 700,
+     "memory": 18,
+     "disk": 50,
+     "players": 20
+    },
+    {
+     "name": "Plus",
+     "cpu": 1200,
+     "memory": 23,
+     "disk": 60,
+     "players": 40
+    },
+    {
+     "name": "Advanced",
+     "cpu": 1600,
+     "memory": 31,
+     "disk": 65,
+     "players": 70
+    }
+   ],
+   "bounds": {
+    "ram_min": 15,
+    "ram_max": 62,
+    "ram_step": 1,
+    "cpu_min": 5,
+    "cpu_max": 16,
+    "cpu_step": 1,
+    "disk_min": 40,
+    "disk_max": 195,
+    "disk_step": 5
+   },
+   "load_profile": {
+    "base_ram_gb": 10.74,
+    "ram_per_player_mb": 250,
+    "base_cpu": 2.0,
+    "cpu_per_player": 0.25
+   },
+   "note": "Cluster = one server per map (RAM x number of maps). Big mods (Primal Fear etc.) can double RAM."
+  },
+  {
+   "key": "abiotic",
+   "name": "Abiotic Factor",
+   "sort": 40,
+   "category": {
+    "name": "Survival & Sandbox",
+    "names": {
+     "en": "Survival & Sandbox",
+     "ru": "Выживание и песочницы",
+     "de": "Survival & Sandbox",
+     "ua": "Виживання та пісочниці"
+    }
+   },
+   "description": {
+    "en": "Co-op sci-fi survival in an underground research facility.",
+    "ru": "Кооперативное sci-fi выживание в подземной лаборатории.",
+    "de": "Koop-Sci-Fi-Überleben in einer unterirdischen Forschungsanlage.",
+    "ua": "Кооперативне sci-fi виживання в підземній лабораторії."
+   },
+   "nest": "Survival & Sandbox",
+   "egg": "Abiotic Factor",
+   "other_eggs": [],
+   "ports_ranges": {
+    "SERVER_PORT": "7777-7876",
+    "QUERY_PORT": "27015-27114"
+   },
+   "server_name": "Abiotic Factor",
+   "variants": [
+    {
+     "name": "Seed",
+     "cpu": 300,
+     "memory": 7,
+     "disk": 20,
+     "players": 4
+    },
+    {
+     "name": "Basic",
+     "cpu": 400,
+     "memory": 8,
+     "disk": 25,
+     "players": 6
+    },
+    {
+     "name": "Advanced",
+     "cpu": 600,
+     "memory": 13,
+     "disk": 30,
+     "players": 12
+    }
+   ],
+   "bounds": {
+    "ram_min": 7,
+    "ram_max": 26,
+    "ram_step": 1,
+    "cpu_min": 3,
+    "cpu_max": 12,
+    "cpu_step": 1,
+    "disk_min": 20,
+    "disk_max": 90,
+    "disk_step": 5
+   },
+   "load_profile": {
+    "base_ram_gb": 2.93,
+    "ram_per_player_mb": 700,
+    "base_cpu": 1.5,
+    "cpu_per_player": 0.3
+   },
+   "note": "Hosting guides: 8 GB for 6 players, 16 GB for 12. We use the lower, measured-style estimate."
+  },
+  {
+   "key": "soulmask",
+   "name": "Soulmask",
+   "sort": 50,
+   "category": {
+    "name": "Survival & Sandbox",
+    "names": {
+     "en": "Survival & Sandbox",
+     "ru": "Выживание и песочницы",
+     "de": "Survival & Sandbox",
+     "ua": "Виживання та пісочниці"
+    }
+   },
+   "description": {
+    "en": "Tribal survival with controllable NPCs on a huge map.",
+    "ru": "Племенное выживание с управляемыми NPC на огромной карте.",
+    "de": "Stammes-Überleben mit steuerbaren NPCs auf einer riesigen Karte.",
+    "ua": "Племінне виживання з керованими NPC на величезній мапі."
+   },
+   "nest": "Survival & Sandbox",
+   "egg": "Soulmask",
+   "other_eggs": [],
+   "ports_ranges": {
+    "SERVER_PORT": "8777-8876",
+    "QUERY_PORT": "27015-27114",
+    "ECHO_PORT": "18888-18987"
+   },
+   "server_name": "Soulmask",
+   "variants": [
+    {
+     "name": "Seed",
+     "cpu": 500,
+     "memory": 17,
+     "disk": 30,
+     "players": 10
+    },
+    {
+     "name": "Basic",
+     "cpu": 800,
+     "memory": 20,
+     "disk": 40,
+     "players": 20
+    },
+    {
+     "name": "Advanced",
+     "cpu": 1500,
+     "memory": 30,
+     "disk": 45,
+     "players": 50
+    }
+   ],
+   "bounds": {
+    "ram_min": 17,
+    "ram_max": 60,
+    "ram_step": 1,
+    "cpu_min": 5,
+    "cpu_max": 16,
+    "cpu_step": 1,
+    "disk_min": 30,
+    "disk_max": 135,
+    "disk_step": 5
+   },
+   "load_profile": {
+    "base_ram_gb": 11.72,
+    "ram_per_player_mb": 300,
+    "base_cpu": 2.0,
+    "cpu_per_player": 0.3
+   },
+   "note": "Developer guidance: 16 GB and 2-4 cores for one server process."
+  },
+  {
+   "key": "icarus",
+   "name": "Icarus",
+   "sort": 60,
+   "category": {
+    "name": "Survival & Sandbox",
+    "names": {
+     "en": "Survival & Sandbox",
+     "ru": "Выживание и песочницы",
+     "de": "Survival & Sandbox",
+     "ua": "Виживання та пісочниці"
+    }
+   },
+   "description": {
+    "en": "Session-based survival on a hostile alien planet.",
+    "ru": "Сессионное выживание на враждебной чужой планете.",
+    "de": "Sitzungsbasiertes Überleben auf einem feindlichen fremden Planeten.",
+    "ua": "Сесійне виживання на ворожій чужій планеті."
+   },
+   "nest": "Survival & Sandbox",
+   "egg": "Icarus",
+   "other_eggs": [],
+   "ports_ranges": {
+    "SERVER_PORT": "17777-17876",
+    "QUERY_PORT": "27015-27114"
+   },
+   "server_name": "Icarus",
+   "variants": [
+    {
+     "name": "Seed",
+     "cpu": 400,
+     "memory": 9,
+     "disk": 25,
+     "players": 2
+    },
+    {
+     "name": "Basic",
+     "cpu": 500,
+     "memory": 11,
+     "disk": 30,
+     "players": 4
+    },
+    {
+     "name": "Advanced",
+     "cpu": 700,
+     "memory": 16,
+     "disk": 35,
+     "players": 8
+    }
+   ],
+   "bounds": {
+    "ram_min": 9,
+    "ram_max": 32,
+    "ram_step": 1,
+    "cpu_min": 4,
+    "cpu_max": 14,
+    "cpu_step": 1,
+    "disk_min": 25,
+    "disk_max": 105,
+    "disk_step": 5
+   },
+   "load_profile": {
+    "base_ram_gb": 5.86,
+    "ram_per_player_mb": 1000,
+    "base_cpu": 2.0,
+    "cpu_per_player": 0.6
+   },
+   "note": "CPU-hungry (single thread). Several sources recommend 16 GB for 8 players."
+  },
+  {
+   "key": "theforest",
+   "name": "The Forest",
+   "sort": 70,
+   "category": {
+    "name": "Survival & Sandbox",
+    "names": {
+     "en": "Survival & Sandbox",
+     "ru": "Выживание и песочницы",
+     "de": "Survival & Sandbox",
+     "ua": "Виживання та пісочниці"
+    }
+   },
+   "description": {
+    "en": "Survive a plane crash on an island full of cannibals, solo or in co-op.",
+    "ru": "Переживите крушение самолёта на острове каннибалов, в одиночку или в коопе.",
+    "de": "Überlebe einen Flugzeugabsturz auf einer Insel voller Kannibalen, allein oder im Koop.",
+    "ua": "Переживіть аварію літака на острові канібалів, наодинці або в коопі."
+   },
+   "nest": "Survival & Sandbox",
+   "egg": "The Forest",
+   "other_eggs": [],
+   "ports_ranges": {
+    "SERVER_PORT": "8766-8865",
+    "STEAM_PORT": "8866-8965",
+    "QUERY_PORT": "27016-27115"
+   },
+   "server_name": "The Forest",
+   "variants": [
+    {
+     "name": "Seed",
+     "cpu": 200,
+     "memory": 4,
+     "disk": 10,
+     "players": 2
+    },
+    {
+     "name": "Basic",
+     "cpu": 300,
+     "memory": 5,
+     "disk": 15,
+     "players": 4
+    },
+    {
+     "name": "Advanced",
+     "cpu": 400,
+     "memory": 7,
+     "disk": 15,
+     "players": 8
+    }
+   ],
+   "bounds": {
+    "ram_min": 4,
+    "ram_max": 14,
+    "ram_step": 1,
+    "cpu_min": 2,
+    "cpu_max": 8,
+    "cpu_step": 1,
+    "disk_min": 10,
+    "disk_max": 45,
+    "disk_step": 5
+   },
+   "load_profile": {
+    "base_ram_gb": 2.44,
+    "ram_per_player_mb": 400,
+    "base_cpu": 1.5,
+    "cpu_per_player": 0.2
+   },
+   "note": "Old Unity server, runs under Wine."
+  },
+  {
+   "key": "dst",
+   "name": "Don't Starve Together",
+   "sort": 80,
+   "category": {
+    "name": "Survival & Sandbox",
+    "names": {
+     "en": "Survival & Sandbox",
+     "ru": "Выживание и песочницы",
+     "de": "Survival & Sandbox",
+     "ua": "Виживання та пісочниці"
+    }
+   },
+   "description": {
+    "en": "Hand-drawn co-op survival with caves and Workshop mods.",
+    "ru": "Кооперативное выживание в рисованном стиле с пещерами и модами из Workshop.",
+    "de": "Handgezeichnetes Koop-Überleben mit Höhlen und Workshop-Mods.",
+    "ua": "Кооперативне виживання в малюваному стилі з печерами та модами з Workshop."
+   },
+   "nest": "Survival & Sandbox",
+   "egg": "Don't Starve Together",
+   "other_eggs": [],
+   "ports_ranges": {
+    "SERVER_PORT": "10999-11098"
+   },
+   "server_name": "Don't Starve Together",
+   "variants": [
+    {
+     "name": "Seed",
+     "cpu": 200,
+     "memory": 3,
+     "disk": 5,
+     "players": 6
+    },
+    {
+     "name": "Basic",
+     "cpu": 200,
+     "memory": 4,
+     "disk": 10,
+     "players": 12
+    },
+    {
+     "name": "Advanced",
+     "cpu": 300,
+     "memory": 5,
+     "disk": 10,
+     "players": 24
+    }
+   ],
+   "bounds": {
+    "ram_min": 3,
+    "ram_max": 10,
+    "ram_step": 1,
+    "cpu_min": 2,
+    "cpu_max": 6,
+    "cpu_step": 1,
+    "disk_min": 5,
+    "disk_max": 30,
+    "disk_step": 5
+   },
+   "load_profile": {
+    "base_ram_gb": 1.95,
+    "ram_per_player_mb": 100,
+    "base_cpu": 1.0,
+    "cpu_per_player": 0.1
+   },
+   "note": "Caves shard doubles the RAM."
+  },
+  {
+   "key": "corekeeper",
+   "name": "Core Keeper",
+   "sort": 90,
+   "category": {
+    "name": "Survival & Sandbox",
+    "names": {
+     "en": "Survival & Sandbox",
+     "ru": "Выживание и песочницы",
+     "de": "Survival & Sandbox",
+     "ua": "Виживання та пісочниці"
+    }
+   },
+   "description": {
+    "en": "Top-down mining sandbox in a vast underground world.",
+    "ru": "Подземная 2D-песочница с добычей ресурсов.",
+    "de": "Top-down-Mining-Sandbox in einer riesigen unterirdischen Welt.",
+    "ua": "Підземна 2D-пісочниця з видобутком ресурсів."
+   },
+   "nest": "Survival & Sandbox",
+   "egg": "Core Keeper",
+   "other_eggs": [],
+   "ports_ranges": {
+    "SERVER_PORT": "27015-27114"
+   },
+   "server_name": "Core Keeper",
+   "variants": [
+    {
+     "name": "Seed",
+     "cpu": 200,
+     "memory": 2,
+     "disk": 10,
+     "players": 4
+    },
+    {
+     "name": "Basic",
+     "cpu": 200,
+     "memory": 3,
+     "disk": 10,
+     "players": 8
+    },
+    {
+     "name": "Advanced",
+     "cpu": 200,
+     "memory": 4,
+     "disk": 10,
+     "players": 16
+    }
+   ],
+   "bounds": {
+    "ram_min": 2,
+    "ram_max": 8,
+    "ram_step": 1,
+    "cpu_min": 2,
+    "cpu_max": 4,
+    "cpu_step": 1,
+    "disk_min": 10,
+    "disk_max": 30,
+    "disk_step": 5
+   },
+   "load_profile": {
+    "base_ram_gb": 1.17,
+    "ram_per_player_mb": 100,
+    "base_cpu": 1.0,
+    "cpu_per_player": 0.1
+   },
+   "note": ""
+  },
+  {
+   "key": "eco",
+   "name": "Eco",
+   "sort": 100,
+   "category": {
+    "name": "Survival & Sandbox",
+    "names": {
+     "en": "Survival & Sandbox",
+     "ru": "Выживание и песочницы",
+     "de": "Survival & Sandbox",
+     "ua": "Виживання та пісочниці"
+    }
+   },
+   "description": {
+    "en": "Society simulation: build a civilisation without destroying the planet.",
+    "ru": "Симулятор общества: стройте цивилизацию, не разрушая планету.",
+    "de": "Gesellschaftssimulation: baue eine Zivilisation, ohne den Planeten zu zerstören.",
+    "ua": "Симулятор суспільства: будуйте цивілізацію, не руйнуючи планету."
+   },
+   "nest": "Survival & Sandbox",
+   "egg": "Eco",
+   "other_eggs": [],
+   "ports_ranges": {
+    "SERVER_PORT": "3000-3099",
+    "WEB_PORT": "3101-3200",
+    "RCON_PORT": "3201-3300"
+   },
+   "server_name": "Eco",
+   "variants": [
+    {
+     "name": "Seed",
+     "cpu": 300,
+     "memory": 5,
+     "disk": 10,
+     "players": 10
+    },
+    {
+     "name": "Basic",
+     "cpu": 300,
+     "memory": 6,
+     "disk": 15,
+     "players": 25
+    },
+    {
+     "name": "Advanced",
+     "cpu": 500,
+     "memory": 9,
+     "disk": 15,
+     "players": 50
+    }
+   ],
+   "bounds": {
+    "ram_min": 5,
+    "ram_max": 18,
+    "ram_step": 1,
+    "cpu_min": 3,
+    "cpu_max": 10,
+    "cpu_step": 1,
+    "disk_min": 10,
+    "disk_max": 45,
+    "disk_step": 5
+   },
+   "load_profile": {
+    "base_ram_gb": 2.93,
+    "ram_per_player_mb": 100,
+    "base_cpu": 1.5,
+    "cpu_per_player": 0.1
+   },
+   "note": ""
+  },
+  {
+   "key": "empyrion",
+   "name": "Empyrion: Galactic Survival",
+   "sort": 110,
+   "category": {
+    "name": "Survival & Sandbox",
+    "names": {
+     "en": "Survival & Sandbox",
+     "ru": "Выживание и песочницы",
+     "de": "Survival & Sandbox",
+     "ua": "Виживання та пісочниці"
+    }
+   },
+   "description": {
+    "en": "Space survival with ships, planets, bases and factions.",
+    "ru": "Космическое выживание: корабли, планеты, базы и фракции.",
+    "de": "Weltraum-Überleben mit Schiffen, Planeten, Basen und Fraktionen.",
+    "ua": "Космічне виживання: кораблі, планети, бази та фракції."
+   },
+   "nest": "Survival & Sandbox",
+   "egg": "Empyrion: Galactic Survival",
+   "other_eggs": [],
+   "ports_ranges": {
+    "SERVER_PORT": "30000-30099",
+    "TELNET_PORT": "30104-30203"
+   },
+   "server_name": "Empyrion: Galactic Survival",
+   "variants": [
+    {
+     "name": "Seed",
+     "cpu": 300,
+     "memory": 7,
+     "disk": 20,
+     "players": 6
+    },
+    {
+     "name": "Basic",
+     "cpu": 500,
+     "memory": 9,
+     "disk": 25,
+     "players": 12
+    },
+    {
+     "name": "Advanced",
+     "cpu": 600,
+     "memory": 11,
+     "disk": 30,
+     "players": 20
+    }
+   ],
+   "bounds": {
+    "ram_min": 7,
+    "ram_max": 22,
+    "ram_step": 1,
+    "cpu_min": 3,
+    "cpu_max": 12,
+    "cpu_step": 1,
+    "disk_min": 20,
+    "disk_max": 90,
+    "disk_step": 5
+   },
+   "load_profile": {
+    "base_ram_gb": 3.91,
+    "ram_per_player_mb": 300,
+    "base_cpu": 1.5,
+    "cpu_per_player": 0.25
+   },
+   "note": "Windows server under Wine."
+  },
+  {
+   "key": "vintagestory",
+   "name": "Vintage Story",
+   "sort": 120,
+   "category": {
+    "name": "Survival & Sandbox",
+    "names": {
+     "en": "Survival & Sandbox",
+     "ru": "Выживание и песочницы",
+     "de": "Survival & Sandbox",
+     "ua": "Виживання та пісочниці"
+    }
+   },
+   "description": {
+    "en": "Voxel survival with realistic crafting, temperature and seasons.",
+    "ru": "Воксельное выживание с реалистичным крафтом, температурой и сезонами.",
+    "de": "Voxel-Überleben mit realistischem Handwerk, Temperatur und Jahreszeiten.",
+    "ua": "Вокселеве виживання з реалістичним крафтом, температурою та порами року."
+   },
+   "nest": "Survival & Sandbox",
+   "egg": "Vintage Story",
+   "other_eggs": [],
+   "ports_ranges": {
+    "SERVER_PORT": "42420-42519"
+   },
+   "server_name": "Vintage Story",
+   "variants": [
+    {
+     "name": "Seed",
+     "cpu": 200,
+     "memory": 3,
+     "disk": 5,
+     "players": 6
+    },
+    {
+     "name": "Basic",
+     "cpu": 200,
+     "memory": 4,
+     "disk": 10,
+     "players": 12
+    },
+    {
+     "name": "Advanced",
+     "cpu": 300,
+     "memory": 6,
+     "disk": 10,
+     "players": 24
+    }
+   ],
+   "bounds": {
+    "ram_min": 3,
+    "ram_max": 12,
+    "ram_step": 1,
+    "cpu_min": 2,
+    "cpu_max": 6,
+    "cpu_step": 1,
+    "disk_min": 5,
+    "disk_max": 30,
+    "disk_step": 5
+   },
+   "load_profile": {
+    "base_ram_gb": 1.46,
+    "ram_per_player_mb": 150,
+    "base_cpu": 1.0,
+    "cpu_per_player": 0.1
+   },
+   "note": ""
+  },
+  {
+   "key": "stationeers",
+   "name": "Stationeers",
+   "sort": 130,
+   "category": {
+    "name": "Survival & Sandbox",
+    "names": {
+     "en": "Survival & Sandbox",
+     "ru": "Выживание и песочницы",
+     "de": "Survival & Sandbox",
+     "ua": "Виживання та пісочниці"
+    }
+   },
+   "description": {
+    "en": "Space-station engineering and survival with detailed atmosphere simulation.",
+    "ru": "Инженерное выживание на космической станции с детальной симуляцией атмосферы.",
+    "de": "Ingenieurswesen und Überleben auf einer Raumstation mit detaillierter Atmosphärensimulation.",
+    "ua": "Інженерне виживання на космічній станції з детальною симуляцією атмосфери."
+   },
+   "nest": "Survival & Sandbox",
+   "egg": "Stationeers",
+   "other_eggs": [
+    "Stationeers (BepInEx)"
+   ],
+   "ports_ranges": {
+    "SERVER_PORT": "27016-27115",
+    "UPDATE_PORT": "27214-27313"
+   },
+   "server_name": "Stationeers",
+   "variants": [
+    {
+     "name": "Seed",
+     "cpu": 200,
+     "memory": 6,
+     "disk": 10,
+     "players": 4
+    },
+    {
+     "name": "Basic",
+     "cpu": 300,
+     "memory": 7,
+     "disk": 15,
+     "players": 8
+    },
+    {
+     "name": "Advanced",
+     "cpu": 300,
+     "memory": 7,
+     "disk": 15,
+     "players": 10
+    }
+   ],
+   "bounds": {
+    "ram_min": 6,
+    "ram_max": 14,
+    "ram_step": 1,
+    "cpu_min": 2,
+    "cpu_max": 6,
+    "cpu_step": 1,
+    "disk_min": 10,
+    "disk_max": 45,
+    "disk_step": 5
+   },
+   "load_profile": {
+    "base_ram_gb": 3.91,
+    "ram_per_player_mb": 200,
+    "base_cpu": 1.0,
+    "cpu_per_player": 0.2
+   },
+   "note": ""
+  },
+  {
+   "key": "vein",
+   "name": "VEIN",
+   "sort": 140,
+   "category": {
+    "name": "Survival & Sandbox",
+    "names": {
+     "en": "Survival & Sandbox",
+     "ru": "Выживание и песочницы",
+     "de": "Survival & Sandbox",
+     "ua": "Виживання та пісочниці"
+    }
+   },
+   "description": {
+    "en": "Post-apocalyptic co-op survival in a world overrun by parasites.",
+    "ru": "Постапокалиптическое кооперативное выживание в мире, заражённом паразитами.",
+    "de": "Postapokalyptisches Koop-Überleben in einer von Parasiten überrannten Welt.",
+    "ua": "Постапокаліптичне кооперативне виживання у світі, зараженому паразитами."
+   },
+   "nest": "Survival & Sandbox",
+   "egg": "VEIN",
+   "other_eggs": [],
+   "ports_ranges": {
+    "SERVER_PORT": "7777-7876",
+    "QUERY_PORT": "27015-27114"
+   },
+   "server_name": "VEIN",
+   "variants": [
+    {
+     "name": "Seed",
+     "cpu": 300,
+     "memory": 6,
+     "disk": 15,
+     "players": 4
+    },
+    {
+     "name": "Basic",
+     "cpu": 400,
+     "memory": 7,
+     "disk": 20,
+     "players": 8
+    },
+    {
+     "name": "Advanced",
+     "cpu": 500,
+     "memory": 9,
+     "disk": 25,
+     "players": 16
+    }
+   ],
+   "bounds": {
+    "ram_min": 6,
+    "ram_max": 18,
+    "ram_step": 1,
+    "cpu_min": 3,
+    "cpu_max": 10,
+    "cpu_step": 1,
+    "disk_min": 15,
+    "disk_max": 75,
+    "disk_step": 5
+   },
+   "load_profile": {
+    "base_ram_gb": 3.42,
+    "ram_per_player_mb": 300,
+    "base_cpu": 1.5,
+    "cpu_per_player": 0.2
+   },
+   "note": "Early Access: numbers change between patches (sources say 4-16 GB)."
+  },
+  {
+   "key": "nightingale",
+   "name": "Nightingale",
+   "sort": 150,
+   "category": {
+    "name": "Survival & Sandbox",
+    "names": {
+     "en": "Survival & Sandbox",
+     "ru": "Выживание и песочницы",
+     "de": "Survival & Sandbox",
+     "ua": "Виживання та пісочниці"
+    }
+   },
+   "description": {
+    "en": "Gaslamp-fantasy survival crafting through fae realms.",
+    "ru": "Выживание и крафт в мире викторианского фэнтези и фейских реалмов.",
+    "de": "Gaslamp-Fantasy-Überleben und Crafting durch Feenreiche.",
+    "ua": "Виживання та крафт у світі вікторіанського фентезі й фейських реалмів."
+   },
+   "nest": "Survival & Sandbox",
+   "egg": "Nightingale",
+   "other_eggs": [],
+   "ports_ranges": {
+    "SERVER_PORT": "7777-7876"
+   },
+   "server_name": "Nightingale",
+   "variants": [
+    {
+     "name": "Seed",
+     "cpu": 300,
+     "memory": 9,
+     "disk": 30,
+     "players": 2
+    },
+    {
+     "name": "Basic",
+     "cpu": 400,
+     "memory": 10,
+     "disk": 40,
+     "players": 4
+    },
+    {
+     "name": "Advanced",
+     "cpu": 500,
+     "memory": 12,
+     "disk": 45,
+     "players": 6
+    }
+   ],
+   "bounds": {
+    "ram_min": 9,
+    "ram_max": 24,
+    "ram_step": 1,
+    "cpu_min": 3,
+    "cpu_max": 10,
+    "cpu_step": 1,
+    "disk_min": 30,
+    "disk_max": 135,
+    "disk_step": 5
+   },
+   "load_profile": {
+    "base_ram_gb": 5.86,
+    "ram_per_player_mb": 800,
+    "base_cpu": 2.0,
+    "cpu_per_player": 0.4
+   },
+   "note": "Guides: 8-16 GB. Sources not official."
+  },
+  {
+   "key": "windrose",
+   "name": "Windrose",
+   "sort": 160,
+   "category": {
+    "name": "Survival & Sandbox",
+    "names": {
+     "en": "Survival & Sandbox",
+     "ru": "Выживание и песочницы",
+     "de": "Survival & Sandbox",
+     "ua": "Виживання та пісочниці"
+    }
+   },
+   "description": {
+    "en": "Pirate-themed co-op survival.",
+    "ru": "Пиратское кооперативное выживание.",
+    "de": "Piratenthemiertes Koop-Überleben.",
+    "ua": "Піратське кооперативне виживання."
+   },
+   "nest": "Survival & Sandbox",
+   "egg": "Windrose",
+   "other_eggs": [],
+   "ports_ranges": {
+    "SERVER_PORT": "7777-7876",
+    "DIRECT_CONNECTION_PORT": "7877-7976"
+   },
+   "server_name": "Windrose",
+   "variants": [
+    {
+     "name": "Seed",
+     "cpu": 300,
+     "memory": 9,
+     "disk": 35,
+     "players": 2
+    },
+    {
+     "name": "Basic",
+     "cpu": 400,
+     "memory": 11,
+     "disk": 45,
+     "players": 4
+    },
+    {
+     "name": "Advanced",
+     "cpu": 700,
+     "memory": 18,
+     "disk": 50,
+     "players": 10
+    }
+   ],
+   "bounds": {
+    "ram_min": 9,
+    "ram_max": 36,
+    "ram_step": 1,
+    "cpu_min": 3,
+    "cpu_max": 14,
+    "cpu_step": 1,
+    "disk_min": 35,
+    "disk_max": 150,
+    "disk_step": 5
+   },
+   "load_profile": {
+    "base_ram_gb": 5.86,
+    "ram_per_player_mb": 1000,
+    "base_cpu": 2.0,
+    "cpu_per_player": 0.5
+   },
+   "note": "Sources: 8 GB for 2, 12 GB for 4, 16 GB for 8-10."
+  },
+  {
+   "key": "starrupture",
+   "name": "StarRupture",
+   "sort": 170,
+   "category": {
+    "name": "Survival & Sandbox",
+    "names": {
+     "en": "Survival & Sandbox",
+     "ru": "Выживание и песочницы",
+     "de": "Survival & Sandbox",
+     "ua": "Виживання та пісочниці"
+    }
+   },
+   "description": {
+    "en": "Co-op factory building and survival on a hostile planet.",
+    "ru": "Кооперативное строительство заводов и выживание на враждебной планете.",
+    "de": "Koop-Fabrikbau und Überleben auf einem feindlichen Planeten.",
+    "ua": "Кооперативне будівництво заводів і виживання на ворожій планеті."
+   },
+   "nest": "Survival & Sandbox",
+   "egg": "StarRupture",
+   "other_eggs": [],
+   "ports_ranges": {
+    "SERVER_PORT": "7777-7876",
+    "QUERY_PORT": "27015-27114"
+   },
+   "server_name": "StarRupture",
+   "variants": [
+    {
+     "name": "Seed",
+     "cpu": 300,
+     "memory": 8,
+     "disk": 30,
+     "players": 1
+    },
+    {
+     "name": "Basic",
+     "cpu": 300,
+     "memory": 9,
+     "disk": 40,
+     "players": 2
+    },
+    {
+     "name": "Advanced",
+     "cpu": 400,
+     "memory": 11,
+     "disk": 45,
+     "players": 4
+    }
+   ],
+   "bounds": {
+    "ram_min": 8,
+    "ram_max": 22,
+    "ram_step": 1,
+    "cpu_min": 3,
+    "cpu_max": 8,
+    "cpu_step": 1,
+    "disk_min": 30,
+    "disk_max": 135,
+    "disk_step": 5
+   },
+   "load_profile": {
+    "base_ram_gb": 5.86,
+    "ram_per_player_mb": 1000,
+    "base_cpu": 2.0,
+    "cpu_per_player": 0.4
+   },
+   "note": "Early Access; sources range from 4 to 20 GB. Verify before launch."
+  },
+  {
+   "key": "dragonwilds",
+   "name": "RuneScape: Dragonwilds",
+   "sort": 180,
+   "category": {
+    "name": "Survival & Sandbox",
+    "names": {
+     "en": "Survival & Sandbox",
+     "ru": "Выживание и песочницы",
+     "de": "Survival & Sandbox",
+     "ua": "Виживання та пісочниці"
+    }
+   },
+   "description": {
+    "en": "Co-op survival crafting set in the world of RuneScape.",
+    "ru": "Кооперативная выживалка с крафтом в мире RuneScape.",
+    "de": "Koop-Survival-Crafting in der Welt von RuneScape.",
+    "ua": "Кооперативна виживалка з крафтом у світі RuneScape."
+   },
+   "nest": "Survival & Sandbox",
+   "egg": "RuneScape: Dragonwilds",
+   "other_eggs": [],
+   "ports_ranges": {
+    "SERVER_PORT": "7777-7876"
+   },
+   "server_name": "RuneScape: Dragonwilds",
+   "variants": [
+    {
+     "name": "Seed",
+     "cpu": 300,
+     "memory": 7,
+     "disk": 15,
+     "players": 4
+    },
+    {
+     "name": "Basic",
+     "cpu": 400,
+     "memory": 9,
+     "disk": 20,
+     "players": 6
+    },
+    {
+     "name": "Advanced",
+     "cpu": 500,
+     "memory": 13,
+     "disk": 25,
+     "players": 10
+    }
+   ],
+   "bounds": {
+    "ram_min": 7,
+    "ram_max": 26,
+    "ram_step": 1,
+    "cpu_min": 3,
+    "cpu_max": 10,
+    "cpu_step": 1,
+    "disk_min": 15,
+    "disk_max": 75,
+    "disk_step": 5
+   },
+   "load_profile": {
+    "base_ram_gb": 1.95,
+    "ram_per_player_mb": 1000,
+    "base_cpu": 1.5,
+    "cpu_per_player": 0.3
+   },
+   "note": ""
+  },
+  {
+   "key": "terraria",
+   "name": "Terraria (vanilla / tShock / tModLoader)",
+   "sort": 190,
+   "category": {
+    "name": "Survival & Sandbox",
+    "names": {
+     "en": "Survival & Sandbox",
+     "ru": "Выживание и песочницы",
+     "de": "Survival & Sandbox",
+     "ua": "Виживання та пісочниці"
+    }
+   },
+   "description": {
+    "en": "2D sandbox adventure: vanilla, tShock with plugins or tModLoader with big mods.",
+    "ru": "2D-песочница: vanilla, tShock с плагинами или tModLoader с большими модами.",
+    "de": "2D-Sandbox-Abenteuer: Vanilla, tShock mit Plugins oder tModLoader mit großen Mods.",
+    "ua": "2D-пісочниця: vanilla, tShock з плагінами або tModLoader з великими модами."
+   },
+   "nest": "Survival & Sandbox",
+   "egg": "Terraria Vanilla",
+   "other_eggs": [
+    "tModloader",
+    "tshock legacy"
+   ],
+   "ports_ranges": {
+    "SERVER_PORT": "7777-7876"
+   },
+   "server_name": "Terraria (vanilla / tShock / tModLoader)",
+   "variants": [
+    {
+     "name": "Seed",
+     "cpu": 200,
+     "memory": 3,
+     "disk": 5,
+     "players": 4
+    },
+    {
+     "name": "Basic",
+     "cpu": 200,
+     "memory": 3,
+     "disk": 10,
+     "players": 8
+    },
+    {
+     "name": "Advanced",
+     "cpu": 300,
+     "memory": 5,
+     "disk": 10,
+     "players": 16
+    }
+   ],
+   "bounds": {
+    "ram_min": 3,
+    "ram_max": 10,
+    "ram_step": 1,
+    "cpu_min": 2,
+    "cpu_max": 6,
+    "cpu_step": 1,
+    "disk_min": 5,
+    "disk_max": 30,
+    "disk_step": 5
+   },
+   "load_profile": {
+    "base_ram_gb": 1.46,
+    "ram_per_player_mb": 150,
+    "base_cpu": 1.0,
+    "cpu_per_player": 0.1
+   },
+   "note": "Sized for tModLoader (heavy case). Vanilla needs ~0.5-1 GB. 64-bit tModLoader needed above 4 GB."
+  },
+  {
+   "key": "factorio",
+   "name": "Factorio",
+   "sort": 200,
+   "category": {
+    "name": "Survival & Sandbox",
+    "names": {
+     "en": "Survival & Sandbox",
+     "ru": "Выживание и песочницы",
+     "de": "Survival & Sandbox",
+     "ua": "Виживання та пісочниці"
+    }
+   },
+   "description": {
+    "en": "The factory-building classic: automate everything.",
+    "ru": "Классика про постройку фабрик: автоматизируйте всё.",
+    "de": "Der Klassiker des Fabrikbaus: automatisiere alles.",
+    "ua": "Класика про будівництво фабрик: автоматизуйте все."
+   },
+   "nest": "Survival & Sandbox",
+   "egg": "Factorio",
+   "other_eggs": [],
+   "ports_ranges": {
+    "SERVER_PORT": "34197-34296",
+    "RCON_PORT": "34298-34397"
+   },
+   "server_name": "Factorio",
+   "variants": [
+    {
+     "name": "Seed",
+     "cpu": 200,
+     "memory": 2,
+     "disk": 5,
+     "players": 5
+    },
+    {
+     "name": "Basic",
+     "cpu": 200,
+     "memory": 2,
+     "disk": 10,
+     "players": 10
+    },
+    {
+     "name": "Advanced",
+     "cpu": 200,
+     "memory": 4,
+     "disk": 10,
+     "players": 25
+    }
+   ],
+   "bounds": {
+    "ram_min": 2,
+    "ram_max": 8,
+    "ram_step": 1,
+    "cpu_min": 2,
+    "cpu_max": 4,
+    "cpu_step": 1,
+    "disk_min": 5,
+    "disk_max": 30,
+    "disk_step": 5
+   },
+   "load_profile": {
+    "base_ram_gb": 0.78,
+    "ram_per_player_mb": 100,
+    "base_cpu": 1.0,
+    "cpu_per_player": 0.1
+   },
+   "note": "Use the debian egg (box64 ARM image not needed). Mega-bases: 8-16 GB, 3.8 GHz+."
+  },
+  {
+   "key": "necesse",
+   "name": "Necesse",
+   "sort": 210,
+   "category": {
+    "name": "Survival & Sandbox",
+    "names": {
+     "en": "Survival & Sandbox",
+     "ru": "Выживание и песочницы",
+     "de": "Survival & Sandbox",
+     "ua": "Виживання та пісочниці"
+    }
+   },
+   "description": {
+    "en": "Cosy 2D settlement and adventure co-op.",
+    "ru": "Уютная 2D-игра про поселения и приключения в коопе.",
+    "de": "Gemütliches 2D-Koop mit Siedlungsbau und Abenteuern.",
+    "ua": "Затишна 2D-гра про поселення та пригоди в коопі."
+   },
+   "nest": "Survival & Sandbox",
+   "egg": "Necesse",
+   "other_eggs": [],
+   "ports_ranges": {
+    "SERVER_PORT": "14159-14258"
+   },
+   "server_name": "Necesse",
+   "variants": [
+    {
+     "name": "Seed",
+     "cpu": 200,
+     "memory": 1,
+     "disk": 5,
+     "players": 4
+    },
+    {
+     "name": "Basic",
+     "cpu": 200,
+     "memory": 1,
+     "disk": 5,
+     "players": 10
+    },
+    {
+     "name": "Advanced",
+     "cpu": 200,
+     "memory": 1,
+     "disk": 5,
+     "players": 20
+    }
+   ],
+   "bounds": {
+    "ram_min": 1,
+    "ram_max": 8,
+    "ram_step": 1,
+    "cpu_min": 2,
+    "cpu_max": 4,
+    "cpu_step": 1,
+    "disk_min": 5,
+    "disk_max": 15,
+    "disk_step": 5
+   },
+   "load_profile": {
+    "base_ram_gb": 0.59,
+    "ram_per_player_mb": 15,
+    "base_cpu": 1.0,
+    "cpu_per_player": 0.03
+   },
+   "note": ""
+  },
+  {
+   "key": "hurtworld",
+   "name": "Hurtworld",
+   "sort": 220,
+   "category": {
+    "name": "Survival & Sandbox",
+    "names": {
+     "en": "Survival & Sandbox",
+     "ru": "Выживание и песочницы",
+     "de": "Survival & Sandbox",
+     "ua": "Виживання та пісочниці"
+    }
+   },
+   "description": {
+    "en": "Open-world survival with Rust-like PvP.",
+    "ru": "Выживание в открытом мире с PvP, похожим на Rust.",
+    "de": "Open-World-Überleben mit PvP wie in Rust.",
+    "ua": "Виживання у відкритому світі з PvP, схожим на Rust."
+   },
+   "nest": "Survival & Sandbox",
+   "egg": "Hurtworld",
+   "other_eggs": [],
+   "ports_ranges": {
+    "SERVER_PORT": "12871-12970",
+    "QUERY_PORT": "13871-13970"
+   },
+   "server_name": "Hurtworld",
+   "variants": [
+    {
+     "name": "Seed",
+     "cpu": 200,
+     "memory": 4,
+     "disk": 10,
+     "players": 20
+    },
+    {
+     "name": "Basic",
+     "cpu": 300,
+     "memory": 5,
+     "disk": 15,
+     "players": 50
+    },
+    {
+     "name": "Advanced",
+     "cpu": 400,
+     "memory": 7,
+     "disk": 15,
+     "players": 100
+    }
+   ],
+   "bounds": {
+    "ram_min": 4,
+    "ram_max": 14,
+    "ram_step": 1,
+    "cpu_min": 2,
+    "cpu_max": 8,
+    "cpu_step": 1,
+    "disk_min": 10,
+    "disk_max": 45,
+    "disk_step": 5
+   },
+   "load_profile": {
+    "base_ram_gb": 1.95,
+    "ram_per_player_mb": 40,
+    "base_cpu": 1.0,
+    "cpu_per_player": 0.1
+   },
+   "note": "Old game: low demand."
+  },
+  {
+   "key": "smalland",
+   "name": "Smalland: Survive the Wilds",
+   "sort": 230,
+   "category": {
+    "name": "Survival & Sandbox",
+    "names": {
+     "en": "Survival & Sandbox",
+     "ru": "Выживание и песочницы",
+     "de": "Survival & Sandbox",
+     "ua": "Виживання та пісочниці"
+    }
+   },
+   "description": {
+    "en": "Survive as a tiny hero in a giant world.",
+    "ru": "Выживание в роли крошечного героя в гигантском мире.",
+    "de": "Überlebe als winziger Held in einer riesigen Welt.",
+    "ua": "Виживання в ролі крихітного героя в гігантському світі."
+   },
+   "nest": "Survival & Sandbox",
+   "egg": "Smalland: Survive the Wilds",
+   "other_eggs": [],
+   "ports_ranges": {
+    "SERVER_PORT": "7777-7876"
+   },
+   "server_name": "Smalland: Survive the Wilds",
+   "variants": [
+    {
+     "name": "Seed",
+     "cpu": 400,
+     "memory": 7,
+     "disk": 25,
+     "players": 4
+    },
+    {
+     "name": "Basic",
+     "cpu": 400,
+     "memory": 8,
+     "disk": 30,
+     "players": 6
+    },
+    {
+     "name": "Advanced",
+     "cpu": 500,
+     "memory": 9,
+     "disk": 35,
+     "players": 10
+    }
+   ],
+   "bounds": {
+    "ram_min": 7,
+    "ram_max": 18,
+    "ram_step": 1,
+    "cpu_min": 4,
+    "cpu_max": 10,
+    "cpu_step": 1,
+    "disk_min": 25,
+    "disk_max": 105,
+    "disk_step": 5
+   },
+   "load_profile": {
+    "base_ram_gb": 4.88,
+    "ram_per_player_mb": 300,
+    "base_cpu": 2.0,
+    "cpu_per_player": 0.3
+   },
+   "note": ""
+  },
+  {
+   "key": "myth",
+   "name": "Myth of Empires",
+   "sort": 240,
+   "category": {
+    "name": "Survival & Sandbox",
+    "names": {
+     "en": "Survival & Sandbox",
+     "ru": "Выживание и песочницы",
+     "de": "Survival & Sandbox",
+     "ua": "Виживання та пісочниці"
+    }
+   },
+   "description": {
+    "en": "Chinese-style PvP/PvE survival with sieges and clans.",
+    "ru": "Китайское PvP/PvE-выживание с осадами и кланами.",
+    "de": "PvP/PvE-Überleben im chinesischen Stil mit Belagerungen und Clans.",
+    "ua": "Китайське PvP/PvE-виживання з облогами та кланами."
+   },
+   "nest": "Survival & Sandbox",
+   "egg": "Myth of Empires",
+   "other_eggs": [],
+   "ports_ranges": {
+    "SERVER_PORT": "12888-12987",
+    "QUERY_PORT": "12988-13087",
+    "RCON_PORT": "13888-13987"
+   },
+   "server_name": "Myth of Empires",
+   "variants": [
+    {
+     "name": "Seed",
+     "cpu": 400,
+     "memory": 10,
+     "disk": 40,
+     "players": 10
+    },
+    {
+     "name": "Basic",
+     "cpu": 600,
+     "memory": 11,
+     "disk": 50,
+     "players": 20
+    },
+    {
+     "name": "Advanced",
+     "cpu": 700,
+     "memory": 14,
+     "disk": 60,
+     "players": 50
+    }
+   ],
+   "bounds": {
+    "ram_min": 10,
+    "ram_max": 28,
+    "ram_step": 1,
+    "cpu_min": 4,
+    "cpu_max": 14,
+    "cpu_step": 1,
+    "disk_min": 40,
+    "disk_max": 180,
+    "disk_step": 5
+   },
+   "load_profile": {
+    "base_ram_gb": 7.81,
+    "ram_per_player_mb": 100,
+    "base_cpu": 2.0,
+    "cpu_per_player": 0.2
+   },
+   "note": "Heavy server; small audience."
+  },
+  {
+   "key": "wurm",
+   "name": "Wurm Unlimited",
+   "sort": 250,
+   "category": {
+    "name": "Survival & Sandbox",
+    "names": {
+     "en": "Survival & Sandbox",
+     "ru": "Выживание и песочницы",
+     "de": "Survival & Sandbox",
+     "ua": "Виживання та пісочниці"
+    }
+   },
+   "description": {
+    "en": "Sandbox MMO where you can shape the whole world.",
+    "ru": "Песочница-MMO, в которой можно изменить весь мир.",
+    "de": "Sandbox-MMO, in der du die ganze Welt gestalten kannst.",
+    "ua": "Пісочниця-MMO, у якій можна змінювати весь світ."
+   },
+   "nest": "Survival & Sandbox",
+   "egg": "Wurm Unlimited",
+   "other_eggs": [],
+   "ports_ranges": {
+    "SERVER_PORT": "3724-3823",
+    "QUERY_PORT": "3825-3924"
+   },
+   "server_name": "Wurm Unlimited",
+   "variants": [
+    {
+     "name": "Seed",
+     "cpu": 200,
+     "memory": 2,
+     "disk": 5,
+     "players": 6
+    },
+    {
+     "name": "Basic",
+     "cpu": 200,
+     "memory": 3,
+     "disk": 10,
+     "players": 12
+    },
+    {
+     "name": "Advanced",
+     "cpu": 200,
+     "memory": 3,
+     "disk": 10,
+     "players": 20
+    }
+   ],
+   "bounds": {
+    "ram_min": 2,
+    "ram_max": 8,
+    "ram_step": 1,
+    "cpu_min": 2,
+    "cpu_max": 4,
+    "cpu_step": 1,
+    "disk_min": 5,
+    "disk_max": 30,
+    "disk_step": 5
+   },
+   "load_profile": {
+    "base_ram_gb": 1.46,
+    "ram_per_player_mb": 60,
+    "base_cpu": 1.0,
+    "cpu_per_player": 0.1
+   },
+   "note": ""
+  },
+  {
+   "key": "risingworld",
+   "name": "Rising World",
+   "sort": 260,
+   "category": {
+    "name": "Survival & Sandbox",
+    "names": {
+     "en": "Survival & Sandbox",
+     "ru": "Выживание и песочницы",
+     "de": "Survival & Sandbox",
+     "ua": "Виживання та пісочниці"
+    }
+   },
+   "description": {
+    "en": "Voxel survival sandbox.",
+    "ru": "Воксельная песочница с выживанием.",
+    "de": "Voxel-Survival-Sandbox.",
+    "ua": "Вокселева пісочниця з виживанням."
+   },
+   "nest": "Survival & Sandbox",
+   "egg": "Rising World Unity",
+   "other_eggs": [
+    "Rising World Java Legacy"
+   ],
+   "ports_ranges": {
+    "SERVER_PORT": "4255-4354",
+    "RCON_PORT": "4453-4552"
+   },
+   "server_name": "Rising World",
+   "variants": [
+    {
+     "name": "Seed",
+     "cpu": 200,
+     "memory": 2,
+     "disk": 5,
+     "players": 6
+    },
+    {
+     "name": "Basic",
+     "cpu": 200,
+     "memory": 2,
+     "disk": 10,
+     "players": 12
+    },
+    {
+     "name": "Advanced",
+     "cpu": 200,
+     "memory": 3,
+     "disk": 10,
+     "players": 25
+    }
+   ],
+   "bounds": {
+    "ram_min": 2,
+    "ram_max": 8,
+    "ram_step": 1,
+    "cpu_min": 2,
+    "cpu_max": 4,
+    "cpu_step": 1,
+    "disk_min": 5,
+    "disk_max": 30,
+    "disk_step": 5
+   },
+   "load_profile": {
+    "base_ram_gb": 0.98,
+    "ram_per_player_mb": 50,
+    "base_cpu": 1.0,
+    "cpu_per_player": 0.1
+   },
+   "note": ""
+  },
+  {
+   "key": "starmade",
+   "name": "StarMade",
+   "sort": 270,
+   "category": {
+    "name": "Survival & Sandbox",
+    "names": {
+     "en": "Survival & Sandbox",
+     "ru": "Выживание и песочницы",
+     "de": "Survival & Sandbox",
+     "ua": "Виживання та пісочниці"
+    }
+   },
+   "description": {
+    "en": "Space-ship building sandbox.",
+    "ru": "Песочница про постройку космических кораблей.",
+    "de": "Sandbox zum Bau von Raumschiffen.",
+    "ua": "Пісочниця про будівництво космічних кораблів."
+   },
+   "nest": "Survival & Sandbox",
+   "egg": "starmade",
+   "other_eggs": [],
+   "ports_ranges": {
+    "SERVER_PORT": "4242-4341"
+   },
+   "server_name": "StarMade",
+   "variants": [
+    {
+     "name": "Seed",
+     "cpu": 200,
+     "memory": 3,
+     "disk": 5,
+     "players": 6
+    },
+    {
+     "name": "Basic",
+     "cpu": 200,
+     "memory": 4,
+     "disk": 10,
+     "players": 12
+    },
+    {
+     "name": "Advanced",
+     "cpu": 300,
+     "memory": 6,
+     "disk": 10,
+     "players": 32
+    }
+   ],
+   "bounds": {
+    "ram_min": 3,
+    "ram_max": 12,
+    "ram_step": 1,
+    "cpu_min": 2,
+    "cpu_max": 6,
+    "cpu_step": 1,
+    "disk_min": 5,
+    "disk_max": 30,
+    "disk_step": 5
+   },
+   "load_profile": {
+    "base_ram_gb": 1.95,
+    "ram_per_player_mb": 100,
+    "base_cpu": 1.5,
+    "cpu_per_player": 0.15
+   },
+   "note": "Egg uses eclipse-temurin image: we use Harbor java_16 instead."
+  },
+  {
+   "key": "subnautica",
+   "name": "Subnautica (Nitrox)",
+   "sort": 280,
+   "category": {
+    "name": "Survival & Sandbox",
+    "names": {
+     "en": "Survival & Sandbox",
+     "ru": "Выживание и песочницы",
+     "de": "Survival & Sandbox",
+     "ua": "Виживання та пісочниці"
+    }
+   },
+   "description": {
+    "en": "Underwater survival co-op through the Nitrox mod.",
+    "ru": "Подводное выживание в коопе через мод Nitrox.",
+    "de": "Unterwasser-Überleben im Koop mit der Nitrox-Mod.",
+    "ua": "Підводне виживання в коопі через мод Nitrox."
+   },
+   "nest": "Survival & Sandbox",
+   "egg": "Subnautica",
+   "other_eggs": [],
+   "ports_ranges": {
+    "SERVER_PORT": "11000-11099"
+   },
+   "server_name": "Subnautica (Nitrox)",
+   "variants": [
+    {
+     "name": "Seed",
+     "cpu": 200,
+     "memory": 2,
+     "disk": 5,
+     "players": 2
+    },
+    {
+     "name": "Basic",
+     "cpu": 200,
+     "memory": 2,
+     "disk": 10,
+     "players": 4
+    },
+    {
+     "name": "Advanced",
+     "cpu": 200,
+     "memory": 2,
+     "disk": 10,
+     "players": 8
+    }
+   ],
+   "bounds": {
+    "ram_min": 2,
+    "ram_max": 8,
+    "ram_step": 1,
+    "cpu_min": 2,
+    "cpu_max": 4,
+    "cpu_step": 1,
+    "disk_min": 5,
+    "disk_max": 30,
+    "disk_step": 5
+   },
+   "load_profile": {
+    "base_ram_gb": 0.98,
+    "ram_per_player_mb": 100,
+    "base_cpu": 1.0,
+    "cpu_per_player": 0.1
+   },
+   "note": ""
+  },
+  {
+   "key": "brickadia",
+   "name": "Brickadia",
+   "sort": 290,
+   "category": {
+    "name": "Survival & Sandbox",
+    "names": {
+     "en": "Survival & Sandbox",
+     "ru": "Выживание и песочницы",
+     "de": "Survival & Sandbox",
+     "ua": "Виживання та пісочниці"
+    }
+   },
+   "description": {
+    "en": "Multiplayer sandbox built from bricks.",
+    "ru": "Мультиплеерная песочница из кирпичиков.",
+    "de": "Multiplayer-Sandbox aus Bausteinen.",
+    "ua": "Мультиплеєрна пісочниця з цеглинок."
+   },
+   "nest": "Survival & Sandbox",
+   "egg": "Brickadia",
+   "other_eggs": [],
+   "ports_ranges": {
+    "SERVER_PORT": "7777-7876"
+   },
+   "server_name": "Brickadia",
+   "variants": [
+    {
+     "name": "Seed",
+     "cpu": 200,
+     "memory": 4,
+     "disk": 10,
+     "players": 8
+    },
+    {
+     "name": "Basic",
+     "cpu": 300,
+     "memory": 5,
+     "disk": 15,
+     "players": 16
+    },
+    {
+     "name": "Advanced",
+     "cpu": 400,
+     "memory": 7,
+     "disk": 15,
+     "players": 32
+    }
+   ],
+   "bounds": {
+    "ram_min": 4,
+    "ram_max": 14,
+    "ram_step": 1,
+    "cpu_min": 2,
+    "cpu_max": 8,
+    "cpu_step": 1,
+    "disk_min": 10,
+    "disk_max": 45,
+    "disk_step": 5
+   },
+   "load_profile": {
+    "base_ram_gb": 2.44,
+    "ram_per_player_mb": 100,
+    "base_cpu": 1.5,
+    "cpu_per_player": 0.15
+   },
+   "note": ""
+  },
+  {
+   "key": "spacestation14",
+   "name": "Space Station 14",
+   "sort": 300,
+   "category": {
+    "name": "Survival & Sandbox",
+    "names": {
+     "en": "Survival & Sandbox",
+     "ru": "Выживание и песочницы",
+     "de": "Survival & Sandbox",
+     "ua": "Виживання та пісочниці"
+    }
+   },
+   "description": {
+    "en": "Open-source roleplay simulation on a chaotic space station.",
+    "ru": "Открытая ролевая симуляция на хаотичной космической станции.",
+    "de": "Quelloffene Rollenspiel-Simulation auf einer chaotischen Raumstation.",
+    "ua": "Відкрита рольова симуляція на хаотичній космічній станції."
+   },
+   "nest": "Survival & Sandbox",
+   "egg": "Space Station 14",
+   "other_eggs": [],
+   "ports_ranges": {
+    "SERVER_PORT": "1212-1311"
+   },
+   "server_name": "Space Station 14",
+   "variants": [
+    {
+     "name": "Seed",
+     "cpu": 200,
+     "memory": 3,
+     "disk": 5,
+     "players": 20
+    },
+    {
+     "name": "Basic",
+     "cpu": 200,
+     "memory": 4,
+     "disk": 10,
+     "players": 50
+    },
+    {
+     "name": "Advanced",
+     "cpu": 300,
+     "memory": 5,
+     "disk": 10,
+     "players": 100
+    }
+   ],
+   "bounds": {
+    "ram_min": 3,
+    "ram_max": 10,
+    "ram_step": 1,
+    "cpu_min": 2,
+    "cpu_max": 6,
+    "cpu_step": 1,
+    "disk_min": 5,
+    "disk_max": 30,
+    "disk_step": 5
+   },
+   "load_profile": {
+    "base_ram_gb": 1.95,
+    "ram_per_player_mb": 25,
+    "base_cpu": 2.0,
+    "cpu_per_player": 0.05
+   },
+   "note": ""
+  },
+  {
+   "key": "veloren",
+   "name": "Veloren",
+   "sort": 310,
+   "category": {
+    "name": "Survival & Sandbox",
+    "names": {
+     "en": "Survival & Sandbox",
+     "ru": "Выживание и песочницы",
+     "de": "Survival & Sandbox",
+     "ua": "Виживання та пісочниці"
+    }
+   },
+   "description": {
+    "en": "Open-source voxel RPG.",
+    "ru": "Открытая воксельная RPG.",
+    "de": "Quelloffenes Voxel-Rollenspiel.",
+    "ua": "Відкрита вокселева RPG."
+   },
+   "nest": "Survival & Sandbox",
+   "egg": "Veloren",
+   "other_eggs": [],
+   "ports_ranges": {
+    "SERVER_PORT": "14004-14103",
+    "METRICS_PORT": "14105-14204"
+   },
+   "server_name": "Veloren",
+   "variants": [
+    {
+     "name": "Seed",
+     "cpu": 200,
+     "memory": 2,
+     "disk": 5,
+     "players": 20
+    },
+    {
+     "name": "Basic",
+     "cpu": 200,
+     "memory": 3,
+     "disk": 10,
+     "players": 50
+    },
+    {
+     "name": "Advanced",
+     "cpu": 200,
+     "memory": 4,
+     "disk": 10,
+     "players": 100
+    }
+   ],
+   "bounds": {
+    "ram_min": 2,
+    "ram_max": 8,
+    "ram_step": 1,
+    "cpu_min": 2,
+    "cpu_max": 4,
+    "cpu_step": 1,
+    "disk_min": 5,
+    "disk_max": 30,
+    "disk_step": 5
+   },
+   "load_profile": {
+    "base_ram_gb": 1.46,
+    "ram_per_player_mb": 15,
+    "base_cpu": 1.5,
+    "cpu_per_player": 0.1
+   },
+   "note": ""
+  },
+  {
+   "key": "starbound",
+   "name": "Starbound",
+   "sort": 320,
+   "category": {
+    "name": "Survival & Sandbox",
+    "names": {
+     "en": "Survival & Sandbox",
+     "ru": "Выживание и песочницы",
+     "de": "Survival & Sandbox",
+     "ua": "Виживання та пісочниці"
+    }
+   },
+   "description": {
+    "en": "2D space exploration sandbox.",
+    "ru": "2D-песочница про исследование космоса.",
+    "de": "2D-Sandbox zur Erkundung des Weltraums.",
+    "ua": "2D-пісочниця про дослідження космосу."
+   },
+   "nest": "Survival & Sandbox",
+   "egg": "Starbound",
+   "other_eggs": [],
+   "ports_ranges": {
+    "SERVER_PORT": "21025-21124"
+   },
+   "server_name": "Starbound",
+   "variants": [
+    {
+     "name": "Seed",
+     "cpu": 200,
+     "memory": 1,
+     "disk": 5,
+     "players": 4
+    },
+    {
+     "name": "Basic",
+     "cpu": 200,
+     "memory": 1,
+     "disk": 10,
+     "players": 8
+    },
+    {
+     "name": "Advanced",
+     "cpu": 200,
+     "memory": 1,
+     "disk": 10,
+     "players": 16
+    }
+   ],
+   "bounds": {
+    "ram_min": 1,
+    "ram_max": 8,
+    "ram_step": 1,
+    "cpu_min": 2,
+    "cpu_max": 4,
+    "cpu_step": 1,
+    "disk_min": 5,
+    "disk_max": 30,
+    "disk_step": 5
+   },
+   "load_profile": {
+    "base_ram_gb": 0.59,
+    "ram_per_player_mb": 20,
+    "base_cpu": 1.0,
+    "cpu_per_player": 0.05
+   },
+   "note": "Egg uses games:source image (available)."
+  },
+  {
+   "key": "mindustry",
+   "name": "Mindustry",
+   "sort": 330,
+   "category": {
+    "name": "Survival & Sandbox",
+    "names": {
+     "en": "Survival & Sandbox",
+     "ru": "Выживание и песочницы",
+     "de": "Survival & Sandbox",
+     "ua": "Виживання та пісочниці"
+    }
+   },
+   "description": {
+    "en": "Tower-defence game with factories and logistics.",
+    "ru": "Тауэр-дефенс с фабриками и логистикой.",
+    "de": "Tower-Defense mit Fabriken und Logistik.",
+    "ua": "Тауер-дефенс із фабриками та логістикою."
+   },
+   "nest": "Survival & Sandbox",
+   "egg": "Mindustry",
+   "other_eggs": [],
+   "ports_ranges": {
+    "SERVER_PORT": "6567-6666"
+   },
+   "server_name": "Mindustry",
+   "variants": [
+    {
+     "name": "Seed",
+     "cpu": 200,
+     "memory": 1,
+     "disk": 5,
+     "players": 8
+    },
+    {
+     "name": "Basic",
+     "cpu": 200,
+     "memory": 1,
+     "disk": 5,
+     "players": 20
+    },
+    {
+     "name": "Advanced",
+     "cpu": 200,
+     "memory": 1,
+     "disk": 5,
+     "players": 50
+    }
+   ],
+   "bounds": {
+    "ram_min": 1,
+    "ram_max": 8,
+    "ram_step": 1,
+    "cpu_min": 2,
+    "cpu_max": 4,
+    "cpu_step": 1,
+    "disk_min": 5,
+    "disk_max": 15,
+    "disk_step": 5
+   },
+   "load_profile": {
+    "base_ram_gb": 0.39,
+    "ram_per_player_mb": 8,
+    "base_cpu": 1.0,
+    "cpu_per_player": 0.03
+   },
+   "note": ""
+  },
+  {
+   "key": "cryofall",
+   "name": "CryoFall",
+   "sort": 340,
+   "category": {
+    "name": "Survival & Sandbox",
+    "names": {
+     "en": "Survival & Sandbox",
+     "ru": "Выживание и песочницы",
+     "de": "Survival & Sandbox",
+     "ua": "Виживання та пісочниці"
+    }
+   },
+   "description": {
+    "en": "2D sci-fi survival on a hostile planet.",
+    "ru": "2D sci-fi выживание на враждебной планете.",
+    "de": "2D-Sci-Fi-Überleben auf einem feindlichen Planeten.",
+    "ua": "2D sci-fi виживання на ворожій планеті."
+   },
+   "nest": "Survival & Sandbox",
+   "egg": "CryoFall",
+   "other_eggs": [],
+   "ports_ranges": {
+    "SERVER_PORT": "6000-6099"
+   },
+   "server_name": "CryoFall",
+   "variants": [
+    {
+     "name": "Seed",
+     "cpu": 200,
+     "memory": 2,
+     "disk": 5,
+     "players": 10
+    },
+    {
+     "name": "Basic",
+     "cpu": 200,
+     "memory": 2,
+     "disk": 5,
+     "players": 25
+    },
+    {
+     "name": "Advanced",
+     "cpu": 200,
+     "memory": 2,
+     "disk": 5,
+     "players": 50
+    }
+   ],
+   "bounds": {
+    "ram_min": 2,
+    "ram_max": 8,
+    "ram_step": 1,
+    "cpu_min": 2,
+    "cpu_max": 4,
+    "cpu_step": 1,
+    "disk_min": 5,
+    "disk_max": 15,
+    "disk_step": 5
+   },
+   "load_profile": {
+    "base_ram_gb": 0.78,
+    "ram_per_player_mb": 15,
+    "base_cpu": 1.0,
+    "cpu_per_player": 0.03
+   },
+   "note": ""
+  },
+  {
+   "key": "mordhau",
+   "name": "Mordhau",
+   "sort": 350,
+   "category": {
+    "name": "Shooters",
+    "names": {
+     "en": "Shooters",
+     "ru": "Шутеры",
+     "de": "Shooter",
+     "ua": "Шутери"
+    }
+   },
+   "description": {
+    "en": "Medieval multiplayer melee with large team battles.",
+    "ru": "Средневековая мультиплеерная рубка с большими командными боями.",
+    "de": "Mittelalterlicher Multiplayer-Nahkampf mit großen Teamschlachten.",
+    "ua": "Середньовічна мультиплеєрна рубка з великими командними боями."
+   },
+   "nest": "Shooters",
+   "egg": "Mordhau Wine",
+   "other_eggs": [],
+   "ports_ranges": {
+    "SERVER_PORT": "7777-7876",
+    "QUERY_PORT": "27015-27114",
+    "BEACON_PORT": "15000-15099"
+   },
+   "server_name": "Mordhau",
+   "variants": [
+    {
+     "name": "Seed",
+     "cpu": 200,
+     "memory": 4,
+     "disk": 20,
+     "players": 16
+    },
+    {
+     "name": "Basic",
+     "cpu": 300,
+     "memory": 5,
+     "disk": 25,
+     "players": 32
+    },
+    {
+     "name": "Advanced",
+     "cpu": 300,
+     "memory": 5,
+     "disk": 30,
+     "players": 40
+    }
+   ],
+   "bounds": {
+    "ram_min": 4,
+    "ram_max": 10,
+    "ram_step": 1,
+    "cpu_min": 2,
+    "cpu_max": 6,
+    "cpu_step": 1,
+    "disk_min": 20,
+    "disk_max": 90,
+    "disk_step": 5
+   },
+   "load_profile": {
+    "base_ram_gb": 2.44,
+    "ram_per_player_mb": 50,
+    "base_cpu": 1.5,
+    "cpu_per_player": 0.1
+   },
+   "note": ""
+  },
+  {
+   "key": "insurgency",
+   "name": "Insurgency (2014)",
+   "sort": 360,
+   "category": {
+    "name": "Shooters",
+    "names": {
+     "en": "Shooters",
+     "ru": "Шутеры",
+     "de": "Shooter",
+     "ua": "Шутери"
+    }
+   },
+   "description": {
+    "en": "Tactical Source-engine shooter.",
+    "ru": "Тактический шутер на движке Source.",
+    "de": "Taktischer Shooter auf der Source-Engine.",
+    "ua": "Тактичний шутер на рушії Source."
+   },
+   "nest": "Shooters",
+   "egg": "Insurgency",
+   "other_eggs": [],
+   "ports_ranges": {
+    "SERVER_PORT": "27015-27114"
+   },
+   "server_name": "Insurgency (2014)",
+   "variants": [
+    {
+     "name": "Seed",
+     "cpu": 200,
+     "memory": 2,
+     "disk": 10,
+     "players": 16
+    },
+    {
+     "name": "Basic",
+     "cpu": 200,
+     "memory": 2,
+     "disk": 10,
+     "players": 24
+    },
+    {
+     "name": "Advanced",
+     "cpu": 200,
+     "memory": 2,
+     "disk": 15,
+     "players": 32
+    }
+   ],
+   "bounds": {
+    "ram_min": 2,
+    "ram_max": 8,
+    "ram_step": 1,
+    "cpu_min": 2,
+    "cpu_max": 4,
+    "cpu_step": 1,
+    "disk_min": 10,
+    "disk_max": 45,
+    "disk_step": 5
+   },
+   "load_profile": {
+    "base_ram_gb": 0.78,
+    "ram_per_player_mb": 25,
+    "base_cpu": 1.0,
+    "cpu_per_player": 0.05
+   },
+   "note": ""
+  },
+  {
+   "key": "sandstorm",
+   "name": "Insurgency: Sandstorm",
+   "sort": 370,
+   "category": {
+    "name": "Shooters",
+    "names": {
+     "en": "Shooters",
+     "ru": "Шутеры",
+     "de": "Shooter",
+     "ua": "Шутери"
+    }
+   },
+   "description": {
+    "en": "Modern tactical FPS with co-op and PvP.",
+    "ru": "Современный тактический шутер с кооперативом и PvP.",
+    "de": "Moderner taktischer Shooter mit Koop und PvP.",
+    "ua": "Сучасний тактичний шутер із кооперативом і PvP."
+   },
+   "nest": "Shooters",
+   "egg": "Insurgency: Sandstorm",
+   "other_eggs": [],
+   "ports_ranges": {
+    "SERVER_PORT": "27102-27201",
+    "QUERY_PORT": "27231-27330"
+   },
+   "server_name": "Insurgency: Sandstorm",
+   "variants": [
+    {
+     "name": "Seed",
+     "cpu": 300,
+     "memory": 6,
+     "disk": 25,
+     "players": 16
+    },
+    {
+     "name": "Basic",
+     "cpu": 400,
+     "memory": 7,
+     "disk": 30,
+     "players": 24
+    },
+    {
+     "name": "Advanced",
+     "cpu": 400,
+     "memory": 8,
+     "disk": 35,
+     "players": 32
+    }
+   ],
+   "bounds": {
+    "ram_min": 6,
+    "ram_max": 16,
+    "ram_step": 1,
+    "cpu_min": 3,
+    "cpu_max": 8,
+    "cpu_step": 1,
+    "disk_min": 25,
+    "disk_max": 105,
+    "disk_step": 5
+   },
+   "load_profile": {
+    "base_ram_gb": 3.42,
+    "ram_per_player_mb": 100,
+    "base_cpu": 2.0,
+    "cpu_per_player": 0.15
+   },
+   "note": ""
+  },
+  {
+   "key": "postscriptum",
+   "name": "Post Scriptum",
+   "sort": 380,
+   "category": {
+    "name": "Shooters",
+    "names": {
+     "en": "Shooters",
+     "ru": "Шутеры",
+     "de": "Shooter",
+     "ua": "Шутери"
+    }
+   },
+   "description": {
+    "en": "Large-scale WWII infantry shooter.",
+    "ru": "Масштабный шутер про пехоту Второй мировой.",
+    "de": "Großangelegter Infanterie-Shooter im Zweiten Weltkrieg.",
+    "ua": "Масштабний шутер про піхоту Другої світової."
+   },
+   "nest": "Shooters",
+   "egg": "Post Scriptum",
+   "other_eggs": [],
+   "ports_ranges": {
+    "SERVER_PORT": "10037-10136",
+    "QUERY_PORT": "10137-10236",
+    "RCON_PORT": "21114-21213"
+   },
+   "server_name": "Post Scriptum",
+   "variants": [
+    {
+     "name": "Seed",
+     "cpu": 400,
+     "memory": 7,
+     "disk": 45,
+     "players": 40
+    },
+    {
+     "name": "Basic",
+     "cpu": 400,
+     "memory": 8,
+     "disk": 55,
+     "players": 64
+    },
+    {
+     "name": "Advanced",
+     "cpu": 500,
+     "memory": 9,
+     "disk": 65,
+     "players": 80
+    }
+   ],
+   "bounds": {
+    "ram_min": 7,
+    "ram_max": 18,
+    "ram_step": 1,
+    "cpu_min": 4,
+    "cpu_max": 10,
+    "cpu_step": 1,
+    "disk_min": 45,
+    "disk_max": 195,
+    "disk_step": 5
+   },
+   "load_profile": {
+    "base_ram_gb": 4.39,
+    "ram_per_player_mb": 40,
+    "base_cpu": 2.0,
+    "cpu_per_player": 0.1
+   },
+   "note": ""
+  },
+  {
+   "key": "blackmesa",
+   "name": "Black Mesa",
+   "sort": 390,
+   "category": {
+    "name": "Shooters",
+    "names": {
+     "en": "Shooters",
+     "ru": "Шутеры",
+     "de": "Shooter",
+     "ua": "Шутери"
+    }
+   },
+   "description": {
+    "en": "Half-Life remake with multiplayer deathmatch.",
+    "ru": "Ремейк Half-Life с мультиплеерным дезматчем.",
+    "de": "Half-Life-Remake mit Multiplayer-Deathmatch.",
+    "ua": "Рімейк Half-Life з мультиплеєрним дезматчем."
+   },
+   "nest": "Shooters",
+   "egg": "Black Mesa",
+   "other_eggs": [],
+   "ports_ranges": {
+    "SERVER_PORT": "27015-27114"
+   },
+   "server_name": "Black Mesa",
+   "variants": [
+    {
+     "name": "Seed",
+     "cpu": 200,
+     "memory": 2,
+     "disk": 40,
+     "players": 16
+    },
+    {
+     "name": "Basic",
+     "cpu": 200,
+     "memory": 2,
+     "disk": 50,
+     "players": 24
+    },
+    {
+     "name": "Advanced",
+     "cpu": 200,
+     "memory": 2,
+     "disk": 60,
+     "players": 32
+    }
+   ],
+   "bounds": {
+    "ram_min": 2,
+    "ram_max": 8,
+    "ram_step": 1,
+    "cpu_min": 2,
+    "cpu_max": 4,
+    "cpu_step": 1,
+    "disk_min": 40,
+    "disk_max": 180,
+    "disk_step": 5
+   },
+   "load_profile": {
+    "base_ram_gb": 0.78,
+    "ram_per_player_mb": 25,
+    "base_cpu": 1.0,
+    "cpu_per_player": 0.05
+   },
+   "note": ""
+  },
+  {
+   "key": "nmrih",
+   "name": "No More Room in Hell",
+   "sort": 400,
+   "category": {
+    "name": "Shooters",
+    "names": {
+     "en": "Shooters",
+     "ru": "Шутеры",
+     "de": "Shooter",
+     "ua": "Шутери"
+    }
+   },
+   "description": {
+    "en": "Realistic zombie survival co-op.",
+    "ru": "Реалистичный зомби-кооператив на выживание.",
+    "de": "Realistisches Zombie-Überlebens-Koop.",
+    "ua": "Реалістичний зомбі-кооператив на виживання."
+   },
+   "nest": "Shooters",
+   "egg": "nmrih",
+   "other_eggs": [],
+   "ports_ranges": {
+    "SERVER_PORT": "27015-27114"
+   },
+   "server_name": "No More Room in Hell",
+   "variants": [
+    {
+     "name": "Seed",
+     "cpu": 200,
+     "memory": 1,
+     "disk": 10,
+     "players": 8
+    },
+    {
+     "name": "Basic",
+     "cpu": 200,
+     "memory": 1,
+     "disk": 10,
+     "players": 12
+    },
+    {
+     "name": "Advanced",
+     "cpu": 200,
+     "memory": 1,
+     "disk": 15,
+     "players": 16
+    }
+   ],
+   "bounds": {
+    "ram_min": 1,
+    "ram_max": 8,
+    "ram_step": 1,
+    "cpu_min": 2,
+    "cpu_max": 4,
+    "cpu_step": 1,
+    "disk_min": 10,
+    "disk_max": 45,
+    "disk_step": 5
+   },
+   "load_profile": {
+    "base_ram_gb": 0.59,
+    "ram_per_player_mb": 20,
+    "base_cpu": 1.0,
+    "cpu_per_player": 0.05
+   },
+   "note": ""
+  },
+  {
+   "key": "l4d1",
+   "name": "Left 4 Dead",
+   "sort": 410,
+   "category": {
+    "name": "Shooters",
+    "names": {
+     "en": "Shooters",
+     "ru": "Шутеры",
+     "de": "Shooter",
+     "ua": "Шутери"
+    }
+   },
+   "description": {
+    "en": "Classic zombie co-op shooter.",
+    "ru": "Классический кооператив про зомби.",
+    "de": "Klassischer Zombie-Koop-Shooter.",
+    "ua": "Класичний кооператив про зомбі."
+   },
+   "nest": "Shooters",
+   "egg": "Left 4 Dead",
+   "other_eggs": [],
+   "ports_ranges": {
+    "SERVER_PORT": "27015-27114"
+   },
+   "server_name": "Left 4 Dead",
+   "variants": [
+    {
+     "name": "Seed",
+     "cpu": 200,
+     "memory": 1,
+     "disk": 10,
+     "players": 2
+    },
+    {
+     "name": "Basic",
+     "cpu": 200,
+     "memory": 1,
+     "disk": 10,
+     "players": 4
+    },
+    {
+     "name": "Advanced",
+     "cpu": 200,
+     "memory": 2,
+     "disk": 10,
+     "players": 8
+    }
+   ],
+   "bounds": {
+    "ram_min": 1,
+    "ram_max": 8,
+    "ram_step": 1,
+    "cpu_min": 2,
+    "cpu_max": 4,
+    "cpu_step": 1,
+    "disk_min": 10,
+    "disk_max": 30,
+    "disk_step": 5
+   },
+   "load_profile": {
+    "base_ram_gb": 0.59,
+    "ram_per_player_mb": 50,
+    "base_cpu": 1.0,
+    "cpu_per_player": 0.1
+   },
+   "note": "L4D2 is already on the site."
+  },
+  {
+   "key": "fof",
+   "name": "Fistful of Frags",
+   "sort": 420,
+   "category": {
+    "name": "Shooters",
+    "names": {
+     "en": "Shooters",
+     "ru": "Шутеры",
+     "de": "Shooter",
+     "ua": "Шутери"
+    }
+   },
+   "description": {
+    "en": "Wild West arena shooter.",
+    "ru": "Аркадный шутер на Диком Западе.",
+    "de": "Arena-Shooter im Wilden Westen.",
+    "ua": "Аркадний шутер на Дикому Заході."
+   },
+   "nest": "Shooters",
+   "egg": "Fof",
+   "other_eggs": [],
+   "ports_ranges": {
+    "SERVER_PORT": "27015-27114"
+   },
+   "server_name": "Fistful of Frags",
+   "variants": [
+    {
+     "name": "Seed",
+     "cpu": 200,
+     "memory": 1,
+     "disk": 5,
+     "players": 12
+    },
+    {
+     "name": "Basic",
+     "cpu": 200,
+     "memory": 1,
+     "disk": 10,
+     "players": 24
+    },
+    {
+     "name": "Advanced",
+     "cpu": 200,
+     "memory": 2,
+     "disk": 10,
+     "players": 32
+    }
+   ],
+   "bounds": {
+    "ram_min": 1,
+    "ram_max": 8,
+    "ram_step": 1,
+    "cpu_min": 2,
+    "cpu_max": 4,
+    "cpu_step": 1,
+    "disk_min": 5,
+    "disk_max": 30,
+    "disk_step": 5
+   },
+   "load_profile": {
+    "base_ram_gb": 0.49,
+    "ram_per_player_mb": 15,
+    "base_cpu": 1.0,
+    "cpu_per_player": 0.05
+   },
+   "note": ""
+  },
+  {
+   "key": "quakelive",
+   "name": "Quake Live",
+   "sort": 430,
+   "category": {
+    "name": "Shooters",
+    "names": {
+     "en": "Shooters",
+     "ru": "Шутеры",
+     "de": "Shooter",
+     "ua": "Шутери"
+    }
+   },
+   "description": {
+    "en": "Fast arena FPS.",
+    "ru": "Быстрый аренный шутер.",
+    "de": "Schneller Arena-Shooter.",
+    "ua": "Швидкий аренний шутер."
+   },
+   "nest": "Shooters",
+   "egg": "Quake Live",
+   "other_eggs": [],
+   "ports_ranges": {
+    "SERVER_PORT": "27960-28059"
+   },
+   "server_name": "Quake Live",
+   "variants": [
+    {
+     "name": "Seed",
+     "cpu": 200,
+     "memory": 1,
+     "disk": 5,
+     "players": 4
+    },
+    {
+     "name": "Basic",
+     "cpu": 200,
+     "memory": 1,
+     "disk": 5,
+     "players": 8
+    },
+    {
+     "name": "Advanced",
+     "cpu": 200,
+     "memory": 1,
+     "disk": 5,
+     "players": 16
+    }
+   ],
+   "bounds": {
+    "ram_min": 1,
+    "ram_max": 8,
+    "ram_step": 1,
+    "cpu_min": 2,
+    "cpu_max": 4,
+    "cpu_step": 1,
+    "disk_min": 5,
+    "disk_max": 15,
+    "disk_step": 5
+   },
+   "load_profile": {
+    "base_ram_gb": 0.39,
+    "ram_per_player_mb": 20,
+    "base_cpu": 0.8,
+    "cpu_per_player": 0.1
+   },
+   "note": ""
+  },
+  {
+   "key": "xonotic",
+   "name": "Xonotic",
+   "sort": 440,
+   "category": {
+    "name": "Shooters",
+    "names": {
+     "en": "Shooters",
+     "ru": "Шутеры",
+     "de": "Shooter",
+     "ua": "Шутери"
+    }
+   },
+   "description": {
+    "en": "Free, fast arena shooter.",
+    "ru": "Бесплатный быстрый аренный шутер.",
+    "de": "Kostenloser, schneller Arena-Shooter.",
+    "ua": "Безкоштовний швидкий аренний шутер."
+   },
+   "nest": "Shooters",
+   "egg": "Xonotic",
+   "other_eggs": [],
+   "ports_ranges": {
+    "SERVER_PORT": "26000-26099"
+   },
+   "server_name": "Xonotic",
+   "variants": [
+    {
+     "name": "Seed",
+     "cpu": 200,
+     "memory": 1,
+     "disk": 5,
+     "players": 12
+    },
+    {
+     "name": "Basic",
+     "cpu": 200,
+     "memory": 1,
+     "disk": 5,
+     "players": 24
+    },
+    {
+     "name": "Advanced",
+     "cpu": 200,
+     "memory": 1,
+     "disk": 5,
+     "players": 32
+    }
+   ],
+   "bounds": {
+    "ram_min": 1,
+    "ram_max": 8,
+    "ram_step": 1,
+    "cpu_min": 2,
+    "cpu_max": 4,
+    "cpu_step": 1,
+    "disk_min": 5,
+    "disk_max": 15,
+    "disk_step": 5
+   },
+   "load_profile": {
+    "base_ram_gb": 0.29,
+    "ram_per_player_mb": 15,
+    "base_cpu": 0.6,
+    "cpu_per_player": 0.08
+   },
+   "note": ""
+  },
+  {
+   "key": "urbanterror",
+   "name": "Urban Terror",
+   "sort": 450,
+   "category": {
+    "name": "Shooters",
+    "names": {
+     "en": "Shooters",
+     "ru": "Шутеры",
+     "de": "Shooter",
+     "ua": "Шутери"
+    }
+   },
+   "description": {
+    "en": "Tactical shooter based on Quake 3.",
+    "ru": "Тактический шутер на основе Quake 3.",
+    "de": "Taktischer Shooter auf Basis von Quake 3.",
+    "ua": "Тактичний шутер на основі Quake 3."
+   },
+   "nest": "Shooters",
+   "egg": "Urban Terror",
+   "other_eggs": [],
+   "ports_ranges": {
+    "SERVER_PORT": "27960-28059"
+   },
+   "server_name": "Urban Terror",
+   "variants": [
+    {
+     "name": "Seed",
+     "cpu": 200,
+     "memory": 1,
+     "disk": 5,
+     "players": 12
+    },
+    {
+     "name": "Basic",
+     "cpu": 200,
+     "memory": 1,
+     "disk": 5,
+     "players": 24
+    },
+    {
+     "name": "Advanced",
+     "cpu": 200,
+     "memory": 1,
+     "disk": 5,
+     "players": 32
+    }
+   ],
+   "bounds": {
+    "ram_min": 1,
+    "ram_max": 8,
+    "ram_step": 1,
+    "cpu_min": 2,
+    "cpu_max": 4,
+    "cpu_step": 1,
+    "disk_min": 5,
+    "disk_max": 15,
+    "disk_step": 5
+   },
+   "load_profile": {
+    "base_ram_gb": 0.2,
+    "ram_per_player_mb": 8,
+    "base_cpu": 0.6,
+    "cpu_per_player": 0.05
+   },
+   "note": ""
+  },
+  {
+   "key": "openarena",
+   "name": "OpenArena",
+   "sort": 460,
+   "category": {
+    "name": "Shooters",
+    "names": {
+     "en": "Shooters",
+     "ru": "Шутеры",
+     "de": "Shooter",
+     "ua": "Шутери"
+    }
+   },
+   "description": {
+    "en": "Free Quake 3-style deathmatch.",
+    "ru": "Бесплатный дезматч в стиле Quake 3.",
+    "de": "Kostenloses Deathmatch im Stil von Quake 3.",
+    "ua": "Безкоштовний дезматч у стилі Quake 3."
+   },
+   "nest": "Shooters",
+   "egg": "OpenArena",
+   "other_eggs": [],
+   "ports_ranges": {
+    "SERVER_PORT": "27960-28059"
+   },
+   "server_name": "OpenArena",
+   "variants": [
+    {
+     "name": "Seed",
+     "cpu": 200,
+     "memory": 1,
+     "disk": 5,
+     "players": 12
+    },
+    {
+     "name": "Basic",
+     "cpu": 200,
+     "memory": 1,
+     "disk": 5,
+     "players": 24
+    },
+    {
+     "name": "Advanced",
+     "cpu": 200,
+     "memory": 1,
+     "disk": 5,
+     "players": 32
+    }
+   ],
+   "bounds": {
+    "ram_min": 1,
+    "ram_max": 8,
+    "ram_step": 1,
+    "cpu_min": 2,
+    "cpu_max": 4,
+    "cpu_step": 1,
+    "disk_min": 5,
+    "disk_max": 15,
+    "disk_step": 5
+   },
+   "load_profile": {
+    "base_ram_gb": 0.2,
+    "ram_per_player_mb": 6,
+    "base_cpu": 0.6,
+    "cpu_per_player": 0.05
+   },
+   "note": ""
+  },
+  {
+   "key": "assaultcube",
+   "name": "AssaultCube",
+   "sort": 470,
+   "category": {
+    "name": "Shooters",
+    "names": {
+     "en": "Shooters",
+     "ru": "Шутеры",
+     "de": "Shooter",
+     "ua": "Шутери"
+    }
+   },
+   "description": {
+    "en": "Lightweight FPS, also runs Cube 2: Sauerbraten.",
+    "ru": "Лёгкий FPS, подходит и для Cube 2: Sauerbraten.",
+    "de": "Schlanker Ego-Shooter, auch für Cube 2: Sauerbraten geeignet.",
+    "ua": "Легкий FPS, підходить і для Cube 2: Sauerbraten."
+   },
+   "nest": "Shooters",
+   "egg": "AssaultCube",
+   "other_eggs": [
+    "Cube 2: Sauerbraten"
+   ],
+   "ports_ranges": {
+    "SERVER_PORT": "28763-28862"
+   },
+   "server_name": "AssaultCube",
+   "variants": [
+    {
+     "name": "Seed",
+     "cpu": 100,
+     "memory": 1,
+     "disk": 5,
+     "players": 5
+    },
+    {
+     "name": "Basic",
+     "cpu": 100,
+     "memory": 1,
+     "disk": 5,
+     "players": 10
+    },
+    {
+     "name": "Advanced",
+     "cpu": 200,
+     "memory": 1,
+     "disk": 5,
+     "players": 20
+    }
+   ],
+   "bounds": {
+    "ram_min": 1,
+    "ram_max": 8,
+    "ram_step": 1,
+    "cpu_min": 1,
+    "cpu_max": 4,
+    "cpu_step": 1,
+    "disk_min": 5,
+    "disk_max": 15,
+    "disk_step": 5
+   },
+   "load_profile": {
+    "base_ram_gb": 0.12,
+    "ram_per_player_mb": 4,
+    "base_cpu": 0.5,
+    "cpu_per_player": 0.03
+   },
+   "note": ""
+  },
+  {
+   "key": "mohaa",
+   "name": "Medal of Honor: Allied Assault",
+   "sort": 480,
+   "category": {
+    "name": "Shooters",
+    "names": {
+     "en": "Shooters",
+     "ru": "Шутеры",
+     "de": "Shooter",
+     "ua": "Шутери"
+    }
+   },
+   "description": {
+    "en": "Classic WWII first-person shooter.",
+    "ru": "Классический шутер про Вторую мировую.",
+    "de": "Klassischer Ego-Shooter im Zweiten Weltkrieg.",
+    "ua": "Класичний шутер про Другу світову."
+   },
+   "nest": "Shooters",
+   "egg": "mohaa",
+   "other_eggs": [],
+   "ports_ranges": {
+    "SERVER_PORT": "12203-12302"
+   },
+   "server_name": "Medal of Honor: Allied Assault",
+   "variants": [
+    {
+     "name": "Seed",
+     "cpu": 200,
+     "memory": 1,
+     "disk": 5,
+     "players": 16
+    },
+    {
+     "name": "Basic",
+     "cpu": 200,
+     "memory": 1,
+     "disk": 5,
+     "players": 32
+    },
+    {
+     "name": "Advanced",
+     "cpu": 200,
+     "memory": 1,
+     "disk": 5,
+     "players": 64
+    }
+   ],
+   "bounds": {
+    "ram_min": 1,
+    "ram_max": 8,
+    "ram_step": 1,
+    "cpu_min": 2,
+    "cpu_max": 4,
+    "cpu_step": 1,
+    "disk_min": 5,
+    "disk_max": 15,
+    "disk_step": 5
+   },
+   "load_profile": {
+    "base_ram_gb": 0.2,
+    "ram_per_player_mb": 4,
+    "base_cpu": 0.6,
+    "cpu_per_player": 0.05
+   },
+   "note": ""
+  },
+  {
+   "key": "scpsl",
+   "name": "SCP: Secret Laboratory",
+   "sort": 490,
+   "category": {
+    "name": "Shooters",
+    "names": {
+     "en": "Shooters",
+     "ru": "Шутеры",
+     "de": "Shooter",
+     "ua": "Шутери"
+    }
+   },
+   "description": {
+    "en": "Asymmetric horror: SCP creatures against humans.",
+    "ru": "Асимметричный хоррор: существа SCP против людей.",
+    "de": "Asymmetrischer Horror: SCP-Kreaturen gegen Menschen.",
+    "ua": "Асиметричний хорор: істоти SCP проти людей."
+   },
+   "nest": "Shooters",
+   "egg": "SCP:SL",
+   "other_eggs": [
+    "SCP:SL - Exiled"
+   ],
+   "ports_ranges": {
+    "SERVER_PORT": "7777-7876"
+   },
+   "server_name": "SCP: Secret Laboratory",
+   "variants": [
+    {
+     "name": "Seed",
+     "cpu": 200,
+     "memory": 3,
+     "disk": 10,
+     "players": 10
+    },
+    {
+     "name": "Basic",
+     "cpu": 200,
+     "memory": 3,
+     "disk": 10,
+     "players": 20
+    },
+    {
+     "name": "Advanced",
+     "cpu": 200,
+     "memory": 4,
+     "disk": 10,
+     "players": 35
+    }
+   ],
+   "bounds": {
+    "ram_min": 3,
+    "ram_max": 8,
+    "ram_step": 1,
+    "cpu_min": 2,
+    "cpu_max": 4,
+    "cpu_step": 1,
+    "disk_min": 10,
+    "disk_max": 30,
+    "disk_step": 5
+   },
+   "load_profile": {
+    "base_ram_gb": 1.46,
+    "ram_per_player_mb": 60,
+    "base_cpu": 1.5,
+    "cpu_per_player": 0.1
+   },
+   "note": ""
+  },
+  {
+   "key": "pavlov",
+   "name": "Pavlov VR",
+   "sort": 500,
+   "category": {
+    "name": "Shooters",
+    "names": {
+     "en": "Shooters",
+     "ru": "Шутеры",
+     "de": "Shooter",
+     "ua": "Шутери"
+    }
+   },
+   "description": {
+    "en": "Tactical VR shooter.",
+    "ru": "Тактический VR-шутер.",
+    "de": "Taktischer VR-Shooter.",
+    "ua": "Тактичний VR-шутер."
+   },
+   "nest": "Shooters",
+   "egg": "Pavlov VR",
+   "other_eggs": [],
+   "ports_ranges": {
+    "SERVER_PORT": "7777-7876",
+    "RCON_PORT": "8188-8287"
+   },
+   "server_name": "Pavlov VR",
+   "variants": [
+    {
+     "name": "Seed",
+     "cpu": 200,
+     "memory": 4,
+     "disk": 20,
+     "players": 10
+    },
+    {
+     "name": "Basic",
+     "cpu": 300,
+     "memory": 5,
+     "disk": 25,
+     "players": 16
+    },
+    {
+     "name": "Advanced",
+     "cpu": 300,
+     "memory": 6,
+     "disk": 30,
+     "players": 24
+    }
+   ],
+   "bounds": {
+    "ram_min": 4,
+    "ram_max": 12,
+    "ram_step": 1,
+    "cpu_min": 2,
+    "cpu_max": 6,
+    "cpu_step": 1,
+    "disk_min": 20,
+    "disk_max": 90,
+    "disk_step": 5
+   },
+   "load_profile": {
+    "base_ram_gb": 2.44,
+    "ram_per_player_mb": 100,
+    "base_cpu": 1.5,
+    "cpu_per_player": 0.1
+   },
+   "note": ""
+  },
+  {
+   "key": "groundbranch",
+   "name": "Ground Branch",
+   "sort": 510,
+   "category": {
+    "name": "Shooters",
+    "names": {
+     "en": "Shooters",
+     "ru": "Шутеры",
+     "de": "Shooter",
+     "ua": "Шутери"
+    }
+   },
+   "description": {
+    "en": "Tactical SWAT-style shooter.",
+    "ru": "Тактический шутер в стиле SWAT.",
+    "de": "Taktischer Shooter im SWAT-Stil.",
+    "ua": "Тактичний шутер у стилі SWAT."
+   },
+   "nest": "Shooters",
+   "egg": "Ground Branch",
+   "other_eggs": [],
+   "ports_ranges": {
+    "SERVER_PORT": "7777-7876",
+    "QUERY_PORT": "7878-7977"
+   },
+   "server_name": "Ground Branch",
+   "variants": [
+    {
+     "name": "Seed",
+     "cpu": 300,
+     "memory": 5,
+     "disk": 20,
+     "players": 8
+    },
+    {
+     "name": "Basic",
+     "cpu": 300,
+     "memory": 5,
+     "disk": 25,
+     "players": 12
+    },
+    {
+     "name": "Advanced",
+     "cpu": 300,
+     "memory": 6,
+     "disk": 30,
+     "players": 16
+    }
+   ],
+   "bounds": {
+    "ram_min": 5,
+    "ram_max": 12,
+    "ram_step": 1,
+    "cpu_min": 3,
+    "cpu_max": 6,
+    "cpu_step": 1,
+    "disk_min": 20,
+    "disk_max": 90,
+    "disk_step": 5
+   },
+   "load_profile": {
+    "base_ram_gb": 2.93,
+    "ram_per_player_mb": 120,
+    "base_cpu": 1.5,
+    "cpu_per_player": 0.15
+   },
+   "note": ""
+  },
+  {
+   "key": "harshdoorstop",
+   "name": "Operation: Harsh Doorstop",
+   "sort": 520,
+   "category": {
+    "name": "Shooters",
+    "names": {
+     "en": "Shooters",
+     "ru": "Шутеры",
+     "de": "Shooter",
+     "ua": "Шутери"
+    }
+   },
+   "description": {
+    "en": "Free tactical shooter.",
+    "ru": "Бесплатный тактический шутер.",
+    "de": "Kostenloser taktischer Shooter.",
+    "ua": "Безкоштовний тактичний шутер."
+   },
+   "nest": "Shooters",
+   "egg": "Operation Harsh Doorstop",
+   "other_eggs": [],
+   "ports_ranges": {
+    "SERVER_PORT": "7777-7876",
+    "QUERY_PORT": "27005-27104",
+    "RCON_PORT": "7879-7978"
+   },
+   "server_name": "Operation: Harsh Doorstop",
+   "variants": [
+    {
+     "name": "Seed",
+     "cpu": 300,
+     "memory": 6,
+     "disk": 15,
+     "players": 16
+    },
+    {
+     "name": "Basic",
+     "cpu": 400,
+     "memory": 7,
+     "disk": 20,
+     "players": 24
+    },
+    {
+     "name": "Advanced",
+     "cpu": 400,
+     "memory": 8,
+     "disk": 25,
+     "players": 32
+    }
+   ],
+   "bounds": {
+    "ram_min": 6,
+    "ram_max": 16,
+    "ram_step": 1,
+    "cpu_min": 3,
+    "cpu_max": 8,
+    "cpu_step": 1,
+    "disk_min": 15,
+    "disk_max": 75,
+    "disk_step": 5
+   },
+   "load_profile": {
+    "base_ram_gb": 3.42,
+    "ram_per_player_mb": 100,
+    "base_cpu": 1.5,
+    "cpu_per_player": 0.1
+   },
+   "note": ""
+  },
+  {
+   "key": "battalion",
+   "name": "BATTALION: Legacy",
+   "sort": 530,
+   "category": {
+    "name": "Shooters",
+    "names": {
+     "en": "Shooters",
+     "ru": "Шутеры",
+     "de": "Shooter",
+     "ua": "Шутери"
+    }
+   },
+   "description": {
+    "en": "Tactical FPS.",
+    "ru": "Тактический FPS.",
+    "de": "Taktischer Ego-Shooter.",
+    "ua": "Тактичний FPS."
+   },
+   "nest": "Shooters",
+   "egg": "BATTALION: Legacy",
+   "other_eggs": [],
+   "ports_ranges": {
+    "SERVER_PORT": "7777-7876",
+    "QUERY_PORT": "27016-27115"
+   },
+   "server_name": "BATTALION: Legacy",
+   "variants": [
+    {
+     "name": "Seed",
+     "cpu": 300,
+     "memory": 5,
+     "disk": 20,
+     "players": 16
+    },
+    {
+     "name": "Basic",
+     "cpu": 300,
+     "memory": 6,
+     "disk": 25,
+     "players": 24
+    },
+    {
+     "name": "Advanced",
+     "cpu": 400,
+     "memory": 7,
+     "disk": 30,
+     "players": 32
+    }
+   ],
+   "bounds": {
+    "ram_min": 5,
+    "ram_max": 14,
+    "ram_step": 1,
+    "cpu_min": 3,
+    "cpu_max": 8,
+    "cpu_step": 1,
+    "disk_min": 20,
+    "disk_max": 90,
+    "disk_step": 5
+   },
+   "load_profile": {
+    "base_ram_gb": 2.93,
+    "ram_per_player_mb": 100,
+    "base_cpu": 1.5,
+    "cpu_per_player": 0.1
+   },
+   "note": ""
+  },
+  {
+   "key": "thefront",
+   "name": "The Front",
+   "sort": 540,
+   "category": {
+    "name": "Shooters",
+    "names": {
+     "en": "Shooters",
+     "ru": "Шутеры",
+     "de": "Shooter",
+     "ua": "Шутери"
+    }
+   },
+   "description": {
+    "en": "Survival shooter.",
+    "ru": "Шутер-выживание.",
+    "de": "Survival-Shooter.",
+    "ua": "Шутер-виживання."
+   },
+   "nest": "Shooters",
+   "egg": "The Front",
+   "other_eggs": [],
+   "ports_ranges": {
+    "SERVER_PORT": "7777-7876",
+    "BEACON_PORT": "27016-27115",
+    "QUERY_PORT": "27117-27216",
+    "SHUTDOWN_PORT": "27217-27316"
+   },
+   "server_name": "The Front",
+   "variants": [
+    {
+     "name": "Seed",
+     "cpu": 400,
+     "memory": 9,
+     "disk": 30,
+     "players": 16
+    },
+    {
+     "name": "Basic",
+     "cpu": 500,
+     "memory": 10,
+     "disk": 40,
+     "players": 32
+    },
+    {
+     "name": "Advanced",
+     "cpu": 600,
+     "memory": 12,
+     "disk": 45,
+     "players": 50
+    }
+   ],
+   "bounds": {
+    "ram_min": 9,
+    "ram_max": 24,
+    "ram_step": 1,
+    "cpu_min": 4,
+    "cpu_max": 12,
+    "cpu_step": 1,
+    "disk_min": 30,
+    "disk_max": 135,
+    "disk_step": 5
+   },
+   "load_profile": {
+    "base_ram_gb": 5.86,
+    "ram_per_player_mb": 100,
+    "base_cpu": 2.0,
+    "cpu_per_player": 0.1
+   },
+   "note": ""
+  },
+  {
+   "key": "banana",
+   "name": "Banana Shooter",
+   "sort": 550,
+   "category": {
+    "name": "Shooters",
+    "names": {
+     "en": "Shooters",
+     "ru": "Шутеры",
+     "de": "Shooter",
+     "ua": "Шутери"
+    }
+   },
+   "description": {
+    "en": "Fast arcade FPS.",
+    "ru": "Быстрый аркадный FPS.",
+    "de": "Schneller Arcade-Shooter.",
+    "ua": "Швидкий аркадний FPS."
+   },
+   "nest": "Shooters",
+   "egg": "Banana Shooter",
+   "other_eggs": [],
+   "ports_ranges": {
+    "SERVER_PORT": "7777-7876"
+   },
+   "server_name": "Banana Shooter",
+   "variants": [
+    {
+     "name": "Seed",
+     "cpu": 200,
+     "memory": 2,
+     "disk": 5,
+     "players": 8
+    },
+    {
+     "name": "Basic",
+     "cpu": 200,
+     "memory": 2,
+     "disk": 5,
+     "players": 12
+    },
+    {
+     "name": "Advanced",
+     "cpu": 200,
+     "memory": 2,
+     "disk": 5,
+     "players": 16
+    }
+   ],
+   "bounds": {
+    "ram_min": 2,
+    "ram_max": 8,
+    "ram_step": 1,
+    "cpu_min": 2,
+    "cpu_max": 4,
+    "cpu_step": 1,
+    "disk_min": 5,
+    "disk_max": 15,
+    "disk_step": 5
+   },
+   "load_profile": {
+    "base_ram_gb": 0.78,
+    "ram_per_player_mb": 40,
+    "base_cpu": 1.0,
+    "cpu_per_player": 0.05
+   },
+   "note": ""
+  },
+  {
+   "key": "tower",
+   "name": "Tower Unite",
+   "sort": 560,
+   "category": {
+    "name": "Co-op & Indie",
+    "names": {
+     "en": "Co-op & Indie",
+     "ru": "Кооператив и инди",
+     "de": "Koop & Indie",
+     "ua": "Кооператив та інді"
+    }
+   },
+   "description": {
+    "en": "Social multiplayer game with a casino and minigames.",
+    "ru": "Социальная мультиплеерная игра с казино и мини-играми.",
+    "de": "Soziales Multiplayer-Spiel mit Casino und Minispielen.",
+    "ua": "Соціальна мультиплеєрна гра з казино та мініграми."
+   },
+   "nest": "Co-op & Indie",
+   "egg": "Tower Unite",
+   "other_eggs": [],
+   "ports_ranges": {
+    "SERVER_PORT": "7777-7876",
+    "QUERY_PORT": "27016-27115"
+   },
+   "server_name": "Tower Unite",
+   "variants": [
+    {
+     "name": "Seed",
+     "cpu": 200,
+     "memory": 3,
+     "disk": 10,
+     "players": 8
+    },
+    {
+     "name": "Basic",
+     "cpu": 200,
+     "memory": 4,
+     "disk": 15,
+     "players": 16
+    },
+    {
+     "name": "Advanced",
+     "cpu": 300,
+     "memory": 5,
+     "disk": 15,
+     "players": 24
+    }
+   ],
+   "bounds": {
+    "ram_min": 3,
+    "ram_max": 10,
+    "ram_step": 1,
+    "cpu_min": 2,
+    "cpu_max": 6,
+    "cpu_step": 1,
+    "disk_min": 10,
+    "disk_max": 45,
+    "disk_step": 5
+   },
+   "load_profile": {
+    "base_ram_gb": 1.95,
+    "ram_per_player_mb": 80,
+    "base_cpu": 1.0,
+    "cpu_per_player": 0.1
+   },
+   "note": ""
+  },
+  {
+   "key": "beammp",
+   "name": "BeamNG: BeamMP",
+   "sort": 570,
+   "category": {
+    "name": "Racing & Sim",
+    "names": {
+     "en": "Racing & Simulation",
+     "ru": "Гонки и симуляторы",
+     "de": "Rennen & Simulation",
+     "ua": "Перегони та симулятори"
+    }
+   },
+   "description": {
+    "en": "Multiplayer for BeamNG.drive.",
+    "ru": "Мультиплеер для BeamNG.drive.",
+    "de": "Multiplayer für BeamNG.drive.",
+    "ua": "Мультиплеєр для BeamNG.drive."
+   },
+   "nest": "Racing & Sim",
+   "egg": "BeamMP Servers",
+   "other_eggs": [],
+   "ports_ranges": {
+    "SERVER_PORT": "30814-30913"
+   },
+   "server_name": "BeamNG: BeamMP",
+   "variants": [
+    {
+     "name": "Seed",
+     "cpu": 200,
+     "memory": 1,
+     "disk": 15,
+     "players": 10
+    },
+    {
+     "name": "Basic",
+     "cpu": 200,
+     "memory": 2,
+     "disk": 20,
+     "players": 20
+    },
+    {
+     "name": "Advanced",
+     "cpu": 200,
+     "memory": 3,
+     "disk": 25,
+     "players": 40
+    }
+   ],
+   "bounds": {
+    "ram_min": 1,
+    "ram_max": 8,
+    "ram_step": 1,
+    "cpu_min": 2,
+    "cpu_max": 4,
+    "cpu_step": 1,
+    "disk_min": 15,
+    "disk_max": 75,
+    "disk_step": 5
+   },
+   "load_profile": {
+    "base_ram_gb": 0.49,
+    "ram_per_player_mb": 40,
+    "base_cpu": 1.0,
+    "cpu_per_player": 0.1
+   },
+   "note": ""
+  },
+  {
+   "key": "wreckfest",
+   "name": "Wreckfest",
+   "sort": 580,
+   "category": {
+    "name": "Racing & Sim",
+    "names": {
+     "en": "Racing & Simulation",
+     "ru": "Гонки и симуляторы",
+     "de": "Rennen & Simulation",
+     "ua": "Перегони та симулятори"
+    }
+   },
+   "description": {
+    "en": "Destruction derby racing.",
+    "ru": "Гонки с разрушениями.",
+    "de": "Zerstörerische Derby-Rennen.",
+    "ua": "Перегони зі руйнуваннями."
+   },
+   "nest": "Racing & Sim",
+   "egg": "Wreckfest",
+   "other_eggs": [],
+   "ports_ranges": {
+    "SERVER_PORT": "33540-33639",
+    "QUERY_PORT": "27016-27115",
+    "STEAM_PORT": "27215-27314"
+   },
+   "server_name": "Wreckfest",
+   "variants": [
+    {
+     "name": "Seed",
+     "cpu": 200,
+     "memory": 2,
+     "disk": 10,
+     "players": 8
+    },
+    {
+     "name": "Basic",
+     "cpu": 200,
+     "memory": 3,
+     "disk": 15,
+     "players": 16
+    },
+    {
+     "name": "Advanced",
+     "cpu": 200,
+     "memory": 4,
+     "disk": 15,
+     "players": 24
+    }
+   ],
+   "bounds": {
+    "ram_min": 2,
+    "ram_max": 8,
+    "ram_step": 1,
+    "cpu_min": 2,
+    "cpu_max": 4,
+    "cpu_step": 1,
+    "disk_min": 10,
+    "disk_max": 45,
+    "disk_step": 5
+   },
+   "load_profile": {
+    "base_ram_gb": 1.17,
+    "ram_per_player_mb": 80,
+    "base_cpu": 1.5,
+    "cpu_per_player": 0.15
+   },
+   "note": ""
+  },
+  {
+   "key": "wreckfest2",
+   "name": "Wreckfest 2",
+   "sort": 590,
+   "category": {
+    "name": "Racing & Sim",
+    "names": {
+     "en": "Racing & Simulation",
+     "ru": "Гонки и симуляторы",
+     "de": "Rennen & Simulation",
+     "ua": "Перегони та симулятори"
+    }
+   },
+   "description": {
+    "en": "Destruction derby racing, new generation.",
+    "ru": "Гонки с разрушениями, новое поколение.",
+    "de": "Zerstörerische Derby-Rennen der neuen Generation.",
+    "ua": "Перегони зі руйнуваннями, нове покоління."
+   },
+   "nest": "Racing & Sim",
+   "egg": "Wreckfest 2",
+   "other_eggs": [],
+   "ports_ranges": {
+    "SERVER_PORT": "7777-7876"
+   },
+   "server_name": "Wreckfest 2",
+   "variants": [
+    {
+     "name": "Seed",
+     "cpu": 200,
+     "memory": 4,
+     "disk": 15,
+     "players": 8
+    },
+    {
+     "name": "Basic",
+     "cpu": 200,
+     "memory": 4,
+     "disk": 20,
+     "players": 16
+    },
+    {
+     "name": "Advanced",
+     "cpu": 300,
+     "memory": 5,
+     "disk": 25,
+     "players": 24
+    }
+   ],
+   "bounds": {
+    "ram_min": 4,
+    "ram_max": 10,
+    "ram_step": 1,
+    "cpu_min": 2,
+    "cpu_max": 6,
+    "cpu_step": 1,
+    "disk_min": 15,
+    "disk_max": 75,
+    "disk_step": 5
+   },
+   "load_profile": {
+    "base_ram_gb": 1.95,
+    "ram_per_player_mb": 100,
+    "base_cpu": 1.5,
+    "cpu_per_player": 0.15
+   },
+   "note": ""
+  },
+  {
+   "key": "trucks",
+   "name": "ETS2 / ATS Convoy",
+   "sort": 600,
+   "category": {
+    "name": "Racing & Sim",
+    "names": {
+     "en": "Racing & Simulation",
+     "ru": "Гонки и симуляторы",
+     "de": "Rennen & Simulation",
+     "ua": "Перегони та симулятори"
+    }
+   },
+   "description": {
+    "en": "Convoy servers for Euro Truck Simulator 2 and American Truck Simulator.",
+    "ru": "Конвой-серверы для Euro Truck Simulator 2 и American Truck Simulator.",
+    "de": "Konvoi-Server für Euro Truck Simulator 2 und American Truck Simulator.",
+    "ua": "Конвой-сервери для Euro Truck Simulator 2 та American Truck Simulator."
+   },
+   "nest": "Racing & Sim",
+   "egg": "Euro Truck Simulator 2 Dedicated server",
+   "other_eggs": [
+    "American Truck Simulator Dedicated Server"
+   ],
+   "ports_ranges": {
+    "SERVER_PORT": "27015-27114",
+    "QUERY_PORT": "27116-27215"
+   },
+   "server_name": "ETS2 / ATS Convoy",
+   "variants": [
+    {
+     "name": "Seed",
+     "cpu": 200,
+     "memory": 1,
+     "disk": 10,
+     "players": 2
+    },
+    {
+     "name": "Basic",
+     "cpu": 200,
+     "memory": 1,
+     "disk": 10,
+     "players": 4
+    },
+    {
+     "name": "Advanced",
+     "cpu": 200,
+     "memory": 2,
+     "disk": 10,
+     "players": 8
+    }
+   ],
+   "bounds": {
+    "ram_min": 1,
+    "ram_max": 8,
+    "ram_step": 1,
+    "cpu_min": 2,
+    "cpu_max": 4,
+    "cpu_step": 1,
+    "disk_min": 10,
+    "disk_max": 30,
+    "disk_step": 5
+   },
+   "load_profile": {
+    "base_ram_gb": 0.59,
+    "ram_per_player_mb": 60,
+    "base_cpu": 1.0,
+    "cpu_per_player": 0.1
+   },
+   "note": ""
+  },
+  {
+   "key": "trackmania",
+   "name": "Trackmania (2020)",
+   "sort": 610,
+   "category": {
+    "name": "Racing & Sim",
+    "names": {
+     "en": "Racing & Simulation",
+     "ru": "Гонки и симуляторы",
+     "de": "Rennen & Simulation",
+     "ua": "Перегони та симулятори"
+    }
+   },
+   "description": {
+    "en": "Racing with custom tracks and plugins.",
+    "ru": "Гонки с кастомными трассами и плагинами.",
+    "de": "Rennen mit eigenen Strecken und Plugins.",
+    "ua": "Перегони з кастомними трасами та плагінами."
+   },
+   "nest": "Racing & Sim",
+   "egg": "Trackmania (2020)",
+   "other_eggs": [],
+   "ports_ranges": {
+    "SERVER_PORT": "2350-2449",
+    "XMLRPC_PORT": "2451-2550"
+   },
+   "server_name": "Trackmania (2020)",
+   "variants": [
+    {
+     "name": "Seed",
+     "cpu": 200,
+     "memory": 2,
+     "disk": 5,
+     "players": 20
+    },
+    {
+     "name": "Basic",
+     "cpu": 200,
+     "memory": 2,
+     "disk": 5,
+     "players": 50
+    },
+    {
+     "name": "Advanced",
+     "cpu": 200,
+     "memory": 2,
+     "disk": 5,
+     "players": 100
+    }
+   ],
+   "bounds": {
+    "ram_min": 2,
+    "ram_max": 8,
+    "ram_step": 1,
+    "cpu_min": 2,
+    "cpu_max": 4,
+    "cpu_step": 1,
+    "disk_min": 5,
+    "disk_max": 15,
+    "disk_step": 5
+   },
+   "load_profile": {
+    "base_ram_gb": 0.78,
+    "ram_per_player_mb": 10,
+    "base_cpu": 1.0,
+    "cpu_per_player": 0.03
+   },
+   "note": ""
+  },
+  {
+   "key": "stormworks",
+   "name": "Stormworks",
+   "sort": 620,
+   "category": {
+    "name": "Racing & Sim",
+    "names": {
+     "en": "Racing & Simulation",
+     "ru": "Гонки и симуляторы",
+     "de": "Rennen & Simulation",
+     "ua": "Перегони та симулятори"
+    }
+   },
+   "description": {
+    "en": "Vehicle building and rescue simulator.",
+    "ru": "Симулятор строительства техники и спасательных операций.",
+    "de": "Simulator für Fahrzeugbau und Rettungseinsätze.",
+    "ua": "Симулятор будівництва техніки та рятувальних операцій."
+   },
+   "nest": "Racing & Sim",
+   "egg": "Stormworks: Build and Rescue",
+   "other_eggs": [],
+   "ports_ranges": {
+    "SERVER_PORT": "25564-25663"
+   },
+   "server_name": "Stormworks",
+   "variants": [
+    {
+     "name": "Seed",
+     "cpu": 200,
+     "memory": 2,
+     "disk": 5,
+     "players": 4
+    },
+    {
+     "name": "Basic",
+     "cpu": 200,
+     "memory": 2,
+     "disk": 5,
+     "players": 8
+    },
+    {
+     "name": "Advanced",
+     "cpu": 200,
+     "memory": 2,
+     "disk": 5,
+     "players": 16
+    }
+   ],
+   "bounds": {
+    "ram_min": 2,
+    "ram_max": 8,
+    "ram_step": 1,
+    "cpu_min": 2,
+    "cpu_max": 4,
+    "cpu_step": 1,
+    "disk_min": 5,
+    "disk_max": 15,
+    "disk_step": 5
+   },
+   "load_profile": {
+    "base_ram_gb": 0.78,
+    "ram_per_player_mb": 40,
+    "base_cpu": 1.0,
+    "cpu_per_player": 0.1
+   },
+   "note": ""
+  },
+  {
+   "key": "openttd",
+   "name": "OpenTTD",
+   "sort": 630,
+   "category": {
+    "name": "Strategy & Arcade",
+    "names": {
+     "en": "Strategy & Arcade",
+     "ru": "Стратегии и аркады",
+     "de": "Strategie & Arcade",
+     "ua": "Стратегії та аркади"
+    }
+   },
+   "description": {
+    "en": "Open-source transport tycoon.",
+    "ru": "Открытый транспортный тайкун.",
+    "de": "Quelloffener Transport-Tycoon.",
+    "ua": "Відкритий транспортний тайкун."
+   },
+   "nest": "Strategy & Arcade",
+   "egg": "OpenTTD",
+   "other_eggs": [],
+   "ports_ranges": {
+    "SERVER_PORT": "3979-4078"
+   },
+   "server_name": "OpenTTD",
+   "variants": [
+    {
+     "name": "Seed",
+     "cpu": 200,
+     "memory": 1,
+     "disk": 5,
+     "players": 10
+    },
+    {
+     "name": "Basic",
+     "cpu": 200,
+     "memory": 1,
+     "disk": 5,
+     "players": 25
+    },
+    {
+     "name": "Advanced",
+     "cpu": 200,
+     "memory": 1,
+     "disk": 5,
+     "players": 50
+    }
+   ],
+   "bounds": {
+    "ram_min": 1,
+    "ram_max": 8,
+    "ram_step": 1,
+    "cpu_min": 2,
+    "cpu_max": 4,
+    "cpu_step": 1,
+    "disk_min": 5,
+    "disk_max": 15,
+    "disk_step": 5
+   },
+   "load_profile": {
+    "base_ram_gb": 0.24,
+    "ram_per_player_mb": 10,
+    "base_cpu": 0.6,
+    "cpu_per_player": 0.05
+   },
+   "note": "Egg uses alpine:latest for the installer (public Docker image)."
+  },
+  {
+   "key": "teeworlds",
+   "name": "Teeworlds / DDNet / DDRace",
+   "sort": 640,
+   "category": {
+    "name": "Strategy & Arcade",
+    "names": {
+     "en": "Strategy & Arcade",
+     "ru": "Стратегии и аркады",
+     "de": "Strategie & Arcade",
+     "ua": "Стратегії та аркади"
+    }
+   },
+   "description": {
+    "en": "Cute multiplayer platformer shooter with a huge DDRace community.",
+    "ru": "Милый мультиплеерный платформер-шутер с огромным DDRace-сообществом.",
+    "de": "Niedlicher Multiplayer-Plattform-Shooter mit großer DDRace-Community.",
+    "ua": "Милий мультиплеєрний платформер-шутер із величезною спільнотою DDRace."
+   },
+   "nest": "Strategy & Arcade",
+   "egg": "Teeworlds",
+   "other_eggs": [
+    "DDNet",
+    "DDRaceNetwork"
+   ],
+   "ports_ranges": {
+    "SERVER_PORT": "8303-8402"
+   },
+   "server_name": "Teeworlds / DDNet / DDRace",
+   "variants": [
+    {
+     "name": "Seed",
+     "cpu": 100,
+     "memory": 1,
+     "disk": 5,
+     "players": 16
+    },
+    {
+     "name": "Basic",
+     "cpu": 200,
+     "memory": 1,
+     "disk": 5,
+     "players": 32
+    },
+    {
+     "name": "Advanced",
+     "cpu": 200,
+     "memory": 1,
+     "disk": 5,
+     "players": 64
+    }
+   ],
+   "bounds": {
+    "ram_min": 1,
+    "ram_max": 8,
+    "ram_step": 1,
+    "cpu_min": 1,
+    "cpu_max": 4,
+    "cpu_step": 1,
+    "disk_min": 5,
+    "disk_max": 15,
+    "disk_step": 5
+   },
+   "load_profile": {
+    "base_ram_gb": 0.1,
+    "ram_per_player_mb": 2,
+    "base_cpu": 0.4,
+    "cpu_per_player": 0.03
+   },
+   "note": ""
+  },
+  {
+   "key": "soldat",
+   "name": "Soldat",
+   "sort": 650,
+   "category": {
+    "name": "Strategy & Arcade",
+    "names": {
+     "en": "Strategy & Arcade",
+     "ru": "Стратегии и аркады",
+     "de": "Strategie & Arcade",
+     "ua": "Стратегії та аркади"
+    }
+   },
+   "description": {
+    "en": "2D deathmatch shooter.",
+    "ru": "2D-шутер в формате дезматча.",
+    "de": "2D-Deathmatch-Shooter.",
+    "ua": "2D-шутер у форматі дезматчу."
+   },
+   "nest": "Strategy & Arcade",
+   "egg": "Soldat",
+   "other_eggs": [],
+   "ports_ranges": {
+    "SERVER_PORT": "23073-23172"
+   },
+   "server_name": "Soldat",
+   "variants": [
+    {
+     "name": "Seed",
+     "cpu": 100,
+     "memory": 1,
+     "disk": 5,
+     "players": 8
+    },
+    {
+     "name": "Basic",
+     "cpu": 100,
+     "memory": 1,
+     "disk": 5,
+     "players": 16
+    },
+    {
+     "name": "Advanced",
+     "cpu": 200,
+     "memory": 1,
+     "disk": 5,
+     "players": 32
+    }
+   ],
+   "bounds": {
+    "ram_min": 1,
+    "ram_max": 8,
+    "ram_step": 1,
+    "cpu_min": 1,
+    "cpu_max": 4,
+    "cpu_step": 1,
+    "disk_min": 5,
+    "disk_max": 15,
+    "disk_step": 5
+   },
+   "load_profile": {
+    "base_ram_gb": 0.15,
+    "ram_per_player_mb": 3,
+    "base_cpu": 0.4,
+    "cpu_per_player": 0.03
+   },
+   "note": ""
+  },
+  {
+   "key": "bannerlord",
+   "name": "Mount & Blade II: Bannerlord",
+   "sort": 660,
+   "category": {
+    "name": "Shooters",
+    "names": {
+     "en": "Shooters",
+     "ru": "Шутеры",
+     "de": "Shooter",
+     "ua": "Шутери"
+    }
+   },
+   "description": {
+    "en": "Medieval battles with up to 120 players.",
+    "ru": "Средневековые битвы до 120 игроков.",
+    "de": "Mittelalterliche Schlachten mit bis zu 120 Spielern.",
+    "ua": "Середньовічні битви до 120 гравців."
+   },
+   "nest": "Shooters",
+   "egg": "Mount & Blade II: Bannerlord",
+   "other_eggs": [],
+   "ports_ranges": {
+    "SERVER_PORT": "7210-7309"
+   },
+   "server_name": "Mount & Blade II: Bannerlord",
+   "variants": [
+    {
+     "name": "Seed",
+     "cpu": 200,
+     "memory": 4,
+     "disk": 15,
+     "players": 32
+    },
+    {
+     "name": "Basic",
+     "cpu": 300,
+     "memory": 5,
+     "disk": 20,
+     "players": 64
+    },
+    {
+     "name": "Advanced",
+     "cpu": 300,
+     "memory": 6,
+     "disk": 25,
+     "players": 120
+    }
+   ],
+   "bounds": {
+    "ram_min": 4,
+    "ram_max": 12,
+    "ram_step": 1,
+    "cpu_min": 2,
+    "cpu_max": 6,
+    "cpu_step": 1,
+    "disk_min": 15,
+    "disk_max": 75,
+    "disk_step": 5
+   },
+   "load_profile": {
+    "base_ram_gb": 2.44,
+    "ram_per_player_mb": 20,
+    "base_cpu": 2.0,
+    "cpu_per_player": 0.05
+   },
+   "note": ""
+  },
+  {
+   "key": "isle",
+   "name": "The Isle: Evrima",
+   "sort": 670,
+   "category": {
+    "name": "Survival & Sandbox",
+    "names": {
+     "en": "Survival & Sandbox",
+     "ru": "Выживание и песочницы",
+     "de": "Survival & Sandbox",
+     "ua": "Виживання та пісочниці"
+    }
+   },
+   "description": {
+    "en": "Dinosaur survival: live as a dinosaur.",
+    "ru": "Выживание за динозавров: живите жизнью динозавра.",
+    "de": "Dinosaurier-Überleben: lebe als Dinosaurier.",
+    "ua": "Виживання за динозаврів: проживіть життя динозавра."
+   },
+   "nest": "Survival & Sandbox",
+   "egg": "The Isle",
+   "other_eggs": [],
+   "ports_ranges": {
+    "SERVER_PORT": "7777-7876",
+    "QUEUE_PORT": "44000-44099",
+    "RCON_PORT": "44100-44199"
+   },
+   "server_name": "The Isle: Evrima",
+   "variants": [
+    {
+     "name": "Seed",
+     "cpu": 500,
+     "memory": 10,
+     "disk": 25,
+     "players": 25
+    },
+    {
+     "name": "Basic",
+     "cpu": 600,
+     "memory": 12,
+     "disk": 30,
+     "players": 50
+    },
+    {
+     "name": "Advanced",
+     "cpu": 900,
+     "memory": 18,
+     "disk": 35,
+     "players": 100
+    }
+   ],
+   "bounds": {
+    "ram_min": 10,
+    "ram_max": 36,
+    "ram_step": 1,
+    "cpu_min": 5,
+    "cpu_max": 16,
+    "cpu_step": 1,
+    "disk_min": 25,
+    "disk_max": 105,
+    "disk_step": 5
+   },
+   "load_profile": {
+    "base_ram_gb": 5.86,
+    "ram_per_player_mb": 100,
+    "base_cpu": 2.0,
+    "cpu_per_player": 0.1
+   },
+   "note": ""
+  },
+  {
+   "key": "pot",
+   "name": "Path of Titans",
+   "sort": 680,
+   "category": {
+    "name": "Survival & Sandbox",
+    "names": {
+     "en": "Survival & Sandbox",
+     "ru": "Выживание и песочницы",
+     "de": "Survival & Sandbox",
+     "ua": "Виживання та пісочниці"
+    }
+   },
+   "description": {
+    "en": "Dinosaur MMO.",
+    "ru": "MMO про динозавров.",
+    "de": "Dinosaurier-MMO.",
+    "ua": "MMO про динозаврів."
+   },
+   "nest": "Survival & Sandbox",
+   "egg": "Path Of Titans",
+   "other_eggs": [],
+   "ports_ranges": {
+    "SERVER_PORT": "7777-7876",
+    "QUERY_PORT": "7878-7977",
+    "RCON_PORT": "7979-8078"
+   },
+   "server_name": "Path of Titans",
+   "variants": [
+    {
+     "name": "Seed",
+     "cpu": 300,
+     "memory": 5,
+     "disk": 15,
+     "players": 25
+    },
+    {
+     "name": "Basic",
+     "cpu": 300,
+     "memory": 6,
+     "disk": 20,
+     "players": 50
+    },
+    {
+     "name": "Advanced",
+     "cpu": 500,
+     "memory": 9,
+     "disk": 25,
+     "players": 100
+    }
+   ],
+   "bounds": {
+    "ram_min": 5,
+    "ram_max": 18,
+    "ram_step": 1,
+    "cpu_min": 3,
+    "cpu_max": 10,
+    "cpu_step": 1,
+    "disk_min": 15,
+    "disk_max": 75,
+    "disk_step": 5
+   },
+   "load_profile": {
+    "base_ram_gb": 2.93,
+    "ram_per_player_mb": 50,
+    "base_cpu": 1.5,
+    "cpu_per_player": 0.1
+   },
+   "note": ""
+  },
+  {
+   "key": "impostor",
+   "name": "Among Us (Impostor)",
+   "sort": 690,
+   "category": {
+    "name": "Co-op & Indie",
+    "names": {
+     "en": "Co-op & Indie",
+     "ru": "Кооператив и инди",
+     "de": "Koop & Indie",
+     "ua": "Кооператив та інді"
+    }
+   },
+   "description": {
+    "en": "Custom Among Us server for many lobbies.",
+    "ru": "Кастомный сервер Among Us для множества лобби.",
+    "de": "Eigener Among-Us-Server für viele Lobbys.",
+    "ua": "Кастомний сервер Among Us для багатьох лобі."
+   },
+   "nest": "Co-op & Indie",
+   "egg": "Among Us - Impostor Server",
+   "other_eggs": [],
+   "ports_ranges": {
+    "SERVER_PORT": "22023-22122"
+   },
+   "server_name": "Among Us (Impostor)",
+   "variants": [
+    {
+     "name": "Seed",
+     "cpu": 100,
+     "memory": 1,
+     "disk": 5,
+     "players": 10
+    },
+    {
+     "name": "Basic",
+     "cpu": 200,
+     "memory": 1,
+     "disk": 5,
+     "players": 50
+    },
+    {
+     "name": "Advanced",
+     "cpu": 200,
+     "memory": 1,
+     "disk": 5,
+     "players": 100
+    }
+   ],
+   "bounds": {
+    "ram_min": 1,
+    "ram_max": 8,
+    "ram_step": 1,
+    "cpu_min": 1,
+    "cpu_max": 4,
+    "cpu_step": 1,
+    "disk_min": 5,
+    "disk_max": 15,
+    "disk_step": 5
+   },
+   "load_profile": {
+    "base_ram_gb": 0.15,
+    "ram_per_player_mb": 2,
+    "base_cpu": 0.4,
+    "cpu_per_player": 0.03
+   },
+   "note": "Player counts = lobbies x 15."
+  }
+ ]
+}

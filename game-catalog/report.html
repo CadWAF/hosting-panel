@@ -1,0 +1,986 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>MyGameHost: new games catalog</title>
+<style>
+:root{--bg:#fafafa;--fg:#1d1d1f;--mut:#6e6e73;--bd:#e5e5ea;--card:#fff;--ac:#0071e3;--ok:#1a7f37;--mid:#9a6700;--low:#cf222e}
+@media(prefers-color-scheme:dark){:root{--bg:#0d0d0f;--fg:#f5f5f7;--mut:#a1a1a6;--bd:#2c2c2e;--card:#1c1c1e;--ac:#2997ff;--ok:#3fb950;--mid:#d29922;--low:#f85149}}
+*{box-sizing:border-box}body{margin:0;font:15px/1.5 -apple-system,Inter,system-ui,sans-serif;background:var(--bg);color:var(--fg)}
+main{max-width:1180px;margin:0 auto;padding:32px 20px 80px}h1{font-size:28px;margin:0 0 4px}h2{margin:40px 0 12px;font-size:20px}
+.sub{color:var(--mut)}nav{position:sticky;top:0;background:var(--bg);padding:10px 0;display:flex;gap:6px;flex-wrap:wrap;z-index:5;border-bottom:1px solid var(--bd)}
+nav a{padding:5px 12px;border:1px solid var(--bd);border-radius:999px;color:var(--fg);text-decoration:none;font-size:13px}
+.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:10px;margin:20px 0}.stat{background:var(--card);border:1px solid var(--bd);border-radius:10px;padding:12px}
+.stat b{font-size:24px;display:block}.tools{display:flex;gap:8px;flex-wrap:wrap;margin:12px 0}
+input,select{padding:8px 10px;border:1px solid var(--bd);border-radius:8px;background:var(--card);color:var(--fg);font:inherit}
+details.g{background:var(--card);border:1px solid var(--bd);border-radius:10px;margin:6px 0}summary{padding:10px 14px;cursor:pointer;display:flex;gap:10px;align-items:center;flex-wrap:wrap}
+.n{font-weight:600;min-width:200px}.m{color:var(--mut);font-size:13px}.pill{font-size:11px;padding:1px 8px;border-radius:999px;border:1px solid var(--bd)}.pA{color:var(--ac);border-color:var(--ac)}
+.cf{margin-left:auto;font-size:12px}.ok{color:var(--ok)}.mid{color:var(--mid)}.low{color:var(--low)}
+.body{padding:0 14px 14px}table{border-collapse:collapse;width:100%;font-size:14px}th,td{text-align:left;padding:7px 8px;border-bottom:1px solid var(--bd);vertical-align:top}th{color:var(--mut);font-weight:500}
+.ru{color:var(--mut);font-size:13px}.kv div{margin-top:6px;font-size:13px}code{font:12px ui-monospace,Menlo,monospace}code.img{display:inline-block;margin:0 6px 4px 0;padding:1px 7px;border-radius:6px;border:1px solid var(--bd)}
+code.img.ok{color:var(--ok)}code.img.miss{color:var(--low);border-color:var(--low);font-weight:600}.cat{margin:26px 0 6px}.cat span{color:var(--mut);font-weight:400;font-size:13px}
+.card{background:var(--card);border:1px solid var(--bd);border-radius:10px;padding:14px;overflow:auto}.note{color:var(--mid)}
+</style><main>
+<h1>New games for MyGameHost</h1><div class="sub">Source: pelican-eggs (games-steamcmd, games-standalone, minecraft) · Harbor checked 2026-12-17 · nothing is published yet</div>
+<div class="stats"><div class="stat"><b>85</b>new games</div><div class="stat"><b>17</b>priority A</div><div class="stat"><b>256</b>tariffs</div>
+<div class="stat"><b>4</b>images to add</div><div class="stat"><b>21</b>Minecraft cores</div></div>
+<nav><a href="#games">Games &amp; tariffs</a><a href="#images">Images to add</a><a href="#mc">Minecraft cores</a><a href="#how">How tariffs are calculated</a><a href="#wiki">Wiki plan</a></nav>
+
+<h2 id="games">Games &amp; tariffs</h2>
+<div class="tools"><input id="q" placeholder="Search game…" size="26"><select id="cat"><option value="">All categories</option><option>Survival &amp; Sandbox</option><option>Co-op &amp; Indie</option><option>Shooters</option><option>Racing &amp; Sim</option><option>Strategy &amp; Arcade</option></select>
+<select id="prio"><option value="">All priorities</option><option>A</option><option>B</option><option>C</option></select><span class="sub" id="cnt"></span></div>
+<div class="sub">Priority: A = strong demand (launch first), B = moderate, C = niche (publish later or on request). Confidence = how reliable the resource numbers are.</div>
+<h3 class="cat">Survival &amp; Sandbox <span>40</span></h3><details class="g" data-cat="Survival &amp; Sandbox" data-prio="A" data-text="valheim valheim viking survival co-op: build, sail, fight bosses. up to 10 friends on a dedicated world with bepinex mod support.">
+<summary><span class="n">Valheim</span><span class="pill pA">A</span>
+<span class="m">10 pl. max tier</span><span class="m">from 5 GB · 2 vCPU</span>
+<span class="cf mid">Medium</span></summary>
+<div class="body">
+<p>Viking survival co-op: build, sail, fight bosses. Up to 10 friends on a dedicated world with BepInEx mod support.<br><span class="ru">Выживание викингов в коопе: стройте, плавайте, убивайте боссов. До 10 игроков, поддержка модов BepInEx.</span></p>
+<table class="t"><tr><th>Tariff</th><th>Players</th><th>vCPU</th><th>RAM</th><th>Disk</th><th>Description (EN / RU)</th></tr><tr><td><b>Seed</b></td><td>4</td><td>2</td><td>5 GB</td><td>10 GB</td><td>Entry plan: a small group of friends, up to 4 players.<br><span class='ru'>Стартовый тариф: компания друзей, до 4 игроков.</span></td></tr><tr><td><b>Basic</b></td><td>6</td><td>3</td><td>6 GB</td><td>15 GB</td><td>Balanced choice for an active server, up to 6 players.<br><span class='ru'>Сбалансированный выбор для активного сервера, до 6 игроков.</span></td></tr><tr><td><b>Advanced</b></td><td>10</td><td>3</td><td>7 GB</td><td>15 GB</td><td>Maximum plan, up to 10 players.<br><span class='ru'>Максимальный тариф, до 10 игроков.</span></td></tr></table>
+<div class="kv"><div><b>Load profile</b> (panel egg): base RAM 3000 MB, +300 MB/player; base CPU 100%, +20%/player; max players 10; disk base 10 GB</div>
+<div><b>Runtime:</b> native · single-thread critical: yes · <b>Ports:</b> 2456-2458/udp · <b>Mods:</b> BepInEx, Valheim Plus</div>
+<div><b>Eggs (pelican-eggs):</b> valheim/valheim_bepinex, valheim/valheim_plus, valheim/valheim_vanilla</div>
+<div><b>Harbor images:</b> <code class="img ok">games:valheim</code><code class="img ok">installers:debian</code></div>
+<div class="note"><b>Note:</b> Eggs: vanilla / BepInEx / Valheim Plus = cores. Real load grows with mods and world age.</div></div></div></details><details class="g" data-cat="Survival &amp; Sandbox" data-prio="A" data-text="v rising vrising vampire survival with castle building. server simulates every castle, including offline players.">
+<summary><span class="n">V Rising</span><span class="pill pA">A</span>
+<span class="m">40 pl. max tier</span><span class="m">from 7 GB · 3 vCPU</span>
+<span class="cf mid">Medium</span></summary>
+<div class="body">
+<p>Vampire survival with castle building. Server simulates every castle, including offline players.<br><span class="ru">Выживание за вампира со строительством замков. Сервер считает все замки, в том числе офлайн-игроков.</span></p>
+<table class="t"><tr><th>Tariff</th><th>Players</th><th>vCPU</th><th>RAM</th><th>Disk</th><th>Description (EN / RU)</th></tr><tr><td><b>Seed</b></td><td>10</td><td>3</td><td>7 GB</td><td>15 GB</td><td>Entry plan: a small group of friends, up to 10 players.<br><span class='ru'>Стартовый тариф: компания друзей, до 10 игроков.</span></td></tr><tr><td><b>Basic</b></td><td>20</td><td>5</td><td>9 GB</td><td>20 GB</td><td>Balanced choice for an active server, up to 20 players.<br><span class='ru'>Сбалансированный выбор для активного сервера, до 20 игроков.</span></td></tr><tr><td><b>Advanced</b></td><td>40</td><td>7</td><td>13 GB</td><td>25 GB</td><td>Maximum plan, up to 40 players.<br><span class='ru'>Максимальный тариф, до 40 игроков.</span></td></tr></table>
+<div class="kv"><div><b>Load profile</b> (panel egg): base RAM 4000 MB, +200 MB/player; base CPU 150%, +15%/player; max players 40; disk base 15 GB</div>
+<div><b>Runtime:</b> wine · single-thread critical: yes · <b>Ports:</b> 9876-9877/udp · <b>Mods:</b> BepInEx</div>
+<div><b>Eggs (pelican-eggs):</b> v_rising/v_rising_bepinex, v_rising/v_rising_vanilla</div>
+<div><b>Harbor images:</b> <code class="img ok">yolks:wine_staging</code><code class="img ok">installers:debian</code><code class="img ok">yolks:wine_latest</code></div>
+<div class="note"><b>Note:</b> Windows server under Wine: CPU is heavier than a native Linux server. RAM driven by castle count.</div></div></div></details><details class="g" data-cat="Survival &amp; Sandbox" data-prio="A" data-text="enshrouded enshrouded voxel survival rpg with a huge flame-altar world. keen games formula: ~4.4 gb + 100 mb per player.">
+<summary><span class="n">Enshrouded</span><span class="pill pA">A</span>
+<span class="m">16 pl. max tier</span><span class="m">from 6 GB · 3 vCPU</span>
+<span class="cf ok">High</span></summary>
+<div class="body">
+<p>Voxel survival RPG with a huge flame-altar world. Keen Games formula: ~4.4 GB + 100 MB per player.<br><span class="ru">Воксельная выживалка-RPG с огромным миром. Формула Keen Games: ~4,4 ГБ + 100 МБ на игрока.</span></p>
+<table class="t"><tr><th>Tariff</th><th>Players</th><th>vCPU</th><th>RAM</th><th>Disk</th><th>Description (EN / RU)</th></tr><tr><td><b>Seed</b></td><td>4</td><td>3</td><td>6 GB</td><td>20 GB</td><td>Entry plan: a small group of friends, up to 4 players.<br><span class='ru'>Стартовый тариф: компания друзей, до 4 игроков.</span></td></tr><tr><td><b>Basic</b></td><td>8</td><td>4</td><td>7 GB</td><td>25 GB</td><td>Balanced choice for an active server, up to 8 players.<br><span class='ru'>Сбалансированный выбор для активного сервера, до 8 игроков.</span></td></tr><tr><td><b>Advanced</b></td><td>16</td><td>4</td><td>8 GB</td><td>30 GB</td><td>Maximum plan, up to 16 players.<br><span class='ru'>Максимальный тариф, до 16 игроков.</span></td></tr></table>
+<div class="kv"><div><b>Load profile</b> (panel egg): base RAM 4500 MB, +150 MB/player; base CPU 200%, +25%/player; max players 16; disk base 20 GB</div>
+<div><b>Runtime:</b> proton · single-thread critical: yes · <b>Ports:</b> 15636-15637/udp · <b>Mods:</b> —</div>
+<div><b>Eggs (pelican-eggs):</b> enshrouded</div>
+<div><b>Harbor images:</b> <code class="img ok">yolks:steamcmd_proton</code><code class="img ok">installers:debian</code></div>
+<div class="note"><b>Note:</b> Proton image. Single-core clock matters more than core count.</div></div></div></details><details class="g" data-cat="Survival &amp; Sandbox" data-prio="A" data-text="ark: survival ascended asa dinosaur survival on unreal engine 5. one map needs ~10-11 gb ram before the first player joins.">
+<summary><span class="n">ARK: Survival Ascended</span><span class="pill pA">A</span>
+<span class="m">70 pl. max tier</span><span class="m">from 15 GB · 5 vCPU</span>
+<span class="cf mid">Medium</span></summary>
+<div class="body">
+<p>Dinosaur survival on Unreal Engine 5. One map needs ~10-11 GB RAM before the first player joins.<br><span class="ru">Выживание с динозаврами на Unreal Engine 5. Одна карта занимает ~10-11 ГБ ОЗУ ещё до входа игроков.</span></p>
+<table class="t"><tr><th>Tariff</th><th>Players</th><th>vCPU</th><th>RAM</th><th>Disk</th><th>Description (EN / RU)</th></tr><tr><td><b>Seed</b></td><td>10</td><td>5</td><td>15 GB</td><td>40 GB</td><td>Entry plan: a small group of friends, up to 10 players.<br><span class='ru'>Стартовый тариф: компания друзей, до 10 игроков.</span></td></tr><tr><td><b>Starter</b></td><td>20</td><td>7</td><td>18 GB</td><td>50 GB</td><td>Balanced choice for an active server, up to 20 players.<br><span class='ru'>Сбалансированный выбор для активного сервера, до 20 игроков.</span></td></tr><tr><td><b>Plus</b></td><td>40</td><td>12</td><td>23 GB</td><td>60 GB</td><td>Extra headroom for mods and busy hours, up to 40 players.<br><span class='ru'>Запас под моды и пиковые часы, до 40 игроков.</span></td></tr><tr><td><b>Advanced</b></td><td>70</td><td>16</td><td>31 GB</td><td>65 GB</td><td>Maximum plan, up to 70 players.<br><span class='ru'>Максимальный тариф, до 70 игроков.</span></td></tr></table>
+<div class="kv"><div><b>Load profile</b> (panel egg): base RAM 11000 MB, +250 MB/player; base CPU 200%, +25%/player; max players 70; disk base 40 GB</div>
+<div><b>Runtime:</b> proton · single-thread critical: yes · <b>Ports:</b> 7777/udp, 27020/tcp (RCON) · <b>Mods:</b> CurseForge mods</div>
+<div><b>Eggs (pelican-eggs):</b> ark_survival_ascended</div>
+<div><b>Harbor images:</b> <code class="img ok">yolks:steamcmd_proton</code><code class="img ok">installers:debian</code></div>
+<div class="note"><b>Note:</b> Cluster = one server per map (RAM x number of maps). Big mods (Primal Fear etc.) can double RAM.</div></div></div></details><details class="g" data-cat="Survival &amp; Sandbox" data-prio="A" data-text="abiotic factor abiotic co-op sci-fi survival in an underground research facility, up to 6-24 players.">
+<summary><span class="n">Abiotic Factor</span><span class="pill pA">A</span>
+<span class="m">12 pl. max tier</span><span class="m">from 7 GB · 3 vCPU</span>
+<span class="cf mid">Medium</span></summary>
+<div class="body">
+<p>Co-op sci-fi survival in an underground research facility, up to 6-24 players.<br><span class="ru">Кооперативное sci-fi выживание в подземной лаборатории, до 6-24 игроков.</span></p>
+<table class="t"><tr><th>Tariff</th><th>Players</th><th>vCPU</th><th>RAM</th><th>Disk</th><th>Description (EN / RU)</th></tr><tr><td><b>Seed</b></td><td>4</td><td>3</td><td>7 GB</td><td>20 GB</td><td>Entry plan: a small group of friends, up to 4 players.<br><span class='ru'>Стартовый тариф: компания друзей, до 4 игроков.</span></td></tr><tr><td><b>Basic</b></td><td>6</td><td>4</td><td>8 GB</td><td>25 GB</td><td>Balanced choice for an active server, up to 6 players.<br><span class='ru'>Сбалансированный выбор для активного сервера, до 6 игроков.</span></td></tr><tr><td><b>Advanced</b></td><td>12</td><td>6</td><td>13 GB</td><td>30 GB</td><td>Maximum plan, up to 12 players.<br><span class='ru'>Максимальный тариф, до 12 игроков.</span></td></tr></table>
+<div class="kv"><div><b>Load profile</b> (panel egg): base RAM 3000 MB, +700 MB/player; base CPU 150%, +30%/player; max players 24; disk base 20 GB</div>
+<div><b>Runtime:</b> proton · single-thread critical: yes · <b>Ports:</b> 7777/udp, 27015/udp · <b>Mods:</b> —</div>
+<div><b>Eggs (pelican-eggs):</b> abiotic_factor</div>
+<div><b>Harbor images:</b> <code class="img ok">yolks:steamcmd_proton</code><code class="img ok">installers:debian</code></div>
+<div class="note"><b>Note:</b> Hosting guides: 8 GB for 6 players, 16 GB for 12. We use the lower, measured-style estimate.</div></div></div></details><details class="g" data-cat="Survival &amp; Sandbox" data-prio="A" data-text="soulmask soulmask tribal survival with controllable npcs and a huge map. heavy server: ~11-12 gb used before anyone joins.">
+<summary><span class="n">Soulmask</span><span class="pill pA">A</span>
+<span class="m">50 pl. max tier</span><span class="m">from 17 GB · 5 vCPU</span>
+<span class="cf mid">Medium</span></summary>
+<div class="body">
+<p>Tribal survival with controllable NPCs and a huge map. Heavy server: ~11-12 GB used before anyone joins.<br><span class="ru">Племенное выживание с управляемыми NPC и огромной картой. Тяжёлый сервер: ~11-12 ГБ ОЗУ до входа игроков.</span></p>
+<table class="t"><tr><th>Tariff</th><th>Players</th><th>vCPU</th><th>RAM</th><th>Disk</th><th>Description (EN / RU)</th></tr><tr><td><b>Seed</b></td><td>10</td><td>5</td><td>17 GB</td><td>30 GB</td><td>Entry plan: a small group of friends, up to 10 players.<br><span class='ru'>Стартовый тариф: компания друзей, до 10 игроков.</span></td></tr><tr><td><b>Basic</b></td><td>20</td><td>8</td><td>20 GB</td><td>40 GB</td><td>Balanced choice for an active server, up to 20 players.<br><span class='ru'>Сбалансированный выбор для активного сервера, до 20 игроков.</span></td></tr><tr><td><b>Advanced</b></td><td>50</td><td>15</td><td>30 GB</td><td>45 GB</td><td>Maximum plan, up to 50 players.<br><span class='ru'>Максимальный тариф, до 50 игроков.</span></td></tr></table>
+<div class="kv"><div><b>Load profile</b> (panel egg): base RAM 12000 MB, +300 MB/player; base CPU 200%, +30%/player; max players 50; disk base 30 GB</div>
+<div><b>Runtime:</b> native · single-thread critical: yes · <b>Ports:</b> 8777/udp, 27015/udp · <b>Mods:</b> Workshop, PvE/PvP</div>
+<div><b>Eggs (pelican-eggs):</b> soulmask</div>
+<div><b>Harbor images:</b> <code class="img ok">yolks:steamcmd_debian</code><code class="img ok">installers:debian</code></div>
+<div class="note"><b>Note:</b> Developer guidance: 16 GB and 2-4 cores for one server process.</div></div></div></details><details class="g" data-cat="Survival &amp; Sandbox" data-prio="A" data-text="icarus icarus session-based survival on a hostile alien planet by dean hall, up to 8 players per prospect.">
+<summary><span class="n">Icarus</span><span class="pill pA">A</span>
+<span class="m">8 pl. max tier</span><span class="m">from 9 GB · 4 vCPU</span>
+<span class="cf mid">Medium</span></summary>
+<div class="body">
+<p>Session-based survival on a hostile alien planet by Dean Hall, up to 8 players per prospect.<br><span class="ru">Сессионное выживание на враждебной планете от Дина Холла, до 8 игроков на прилёт.</span></p>
+<table class="t"><tr><th>Tariff</th><th>Players</th><th>vCPU</th><th>RAM</th><th>Disk</th><th>Description (EN / RU)</th></tr><tr><td><b>Seed</b></td><td>2</td><td>4</td><td>9 GB</td><td>25 GB</td><td>Entry plan: a small group of friends, up to 2 players.<br><span class='ru'>Стартовый тариф: компания друзей, до 2 игроков.</span></td></tr><tr><td><b>Basic</b></td><td>4</td><td>5</td><td>11 GB</td><td>30 GB</td><td>Balanced choice for an active server, up to 4 players.<br><span class='ru'>Сбалансированный выбор для активного сервера, до 4 игроков.</span></td></tr><tr><td><b>Advanced</b></td><td>8</td><td>7</td><td>16 GB</td><td>35 GB</td><td>Maximum plan, up to 8 players.<br><span class='ru'>Максимальный тариф, до 8 игроков.</span></td></tr></table>
+<div class="kv"><div><b>Load profile</b> (panel egg): base RAM 6000 MB, +1000 MB/player; base CPU 200%, +60%/player; max players 8; disk base 25 GB</div>
+<div><b>Runtime:</b> wine · single-thread critical: yes · <b>Ports:</b> 17777/udp, 27015/udp · <b>Mods:</b> —</div>
+<div><b>Eggs (pelican-eggs):</b> icarus</div>
+<div><b>Harbor images:</b> <code class="img ok">yolks:wine_latest</code><code class="img ok">installers:debian</code></div>
+<div class="note"><b>Note:</b> CPU-hungry (single thread). Several sources recommend 16 GB for 8 players.</div></div></div></details><details class="g" data-cat="Survival &amp; Sandbox" data-prio="B" data-text="the forest theforest plane crash on a cannibal-infested island. co-op for up to 8 players.">
+<summary><span class="n">The Forest</span><span class="pill pB">B</span>
+<span class="m">8 pl. max tier</span><span class="m">from 4 GB · 2 vCPU</span>
+<span class="cf mid">Medium</span></summary>
+<div class="body">
+<p>Plane crash on a cannibal-infested island. Co-op for up to 8 players.<br><span class="ru">Крушение самолёта на острове с каннибалами. Кооператив до 8 игроков.</span></p>
+<table class="t"><tr><th>Tariff</th><th>Players</th><th>vCPU</th><th>RAM</th><th>Disk</th><th>Description (EN / RU)</th></tr><tr><td><b>Seed</b></td><td>2</td><td>2</td><td>4 GB</td><td>10 GB</td><td>Entry plan: a small group of friends, up to 2 players.<br><span class='ru'>Стартовый тариф: компания друзей, до 2 игроков.</span></td></tr><tr><td><b>Basic</b></td><td>4</td><td>3</td><td>5 GB</td><td>15 GB</td><td>Balanced choice for an active server, up to 4 players.<br><span class='ru'>Сбалансированный выбор для активного сервера, до 4 игроков.</span></td></tr><tr><td><b>Advanced</b></td><td>8</td><td>4</td><td>7 GB</td><td>15 GB</td><td>Maximum plan, up to 8 players.<br><span class='ru'>Максимальный тариф, до 8 игроков.</span></td></tr></table>
+<div class="kv"><div><b>Load profile</b> (panel egg): base RAM 2500 MB, +400 MB/player; base CPU 150%, +20%/player; max players 8; disk base 10 GB</div>
+<div><b>Runtime:</b> wine · single-thread critical: yes · <b>Ports:</b> 8766/udp, 27015/udp, 27016/udp · <b>Mods:</b> —</div>
+<div><b>Eggs (pelican-eggs):</b> the_forest</div>
+<div><b>Harbor images:</b> <code class="img ok">yolks:wine_latest</code><code class="img ok">installers:debian</code></div>
+<div class="note"><b>Note:</b> Old Unity server, runs under Wine.</div></div></div></details><details class="g" data-cat="Survival &amp; Sandbox" data-prio="A" data-text="don&#x27;t starve together dst co-op survival with a hand-drawn art style. master + caves shards, workshop mod support.">
+<summary><span class="n">Don&#x27;t Starve Together</span><span class="pill pA">A</span>
+<span class="m">24 pl. max tier</span><span class="m">from 3 GB · 2 vCPU</span>
+<span class="cf mid">Medium</span></summary>
+<div class="body">
+<p>Co-op survival with a hand-drawn art style. Master + Caves shards, Workshop mod support.<br><span class="ru">Кооперативное выживание в рисованном стиле. Шарды Master + Caves, моды из Workshop.</span></p>
+<table class="t"><tr><th>Tariff</th><th>Players</th><th>vCPU</th><th>RAM</th><th>Disk</th><th>Description (EN / RU)</th></tr><tr><td><b>Seed</b></td><td>6</td><td>2</td><td>3 GB</td><td>5 GB</td><td>Entry plan: a small group of friends, up to 6 players.<br><span class='ru'>Стартовый тариф: компания друзей, до 6 игроков.</span></td></tr><tr><td><b>Basic</b></td><td>12</td><td>2</td><td>4 GB</td><td>10 GB</td><td>Balanced choice for an active server, up to 12 players.<br><span class='ru'>Сбалансированный выбор для активного сервера, до 12 игроков.</span></td></tr><tr><td><b>Advanced</b></td><td>24</td><td>3</td><td>5 GB</td><td>10 GB</td><td>Maximum plan, up to 24 players.<br><span class='ru'>Максимальный тариф, до 24 игроков.</span></td></tr></table>
+<div class="kv"><div><b>Load profile</b> (panel egg): base RAM 2000 MB, +100 MB/player; base CPU 100%, +10%/player; max players 64; disk base 5 GB</div>
+<div><b>Runtime:</b> native · single-thread critical: yes · <b>Ports:</b> 10999/udp (+10998 caves) · <b>Mods:</b> Workshop mods, Caves shard</div>
+<div><b>Eggs (pelican-eggs):</b> dont_starve</div>
+<div><b>Harbor images:</b> <code class="img ok">yolks:steamcmd_debian</code><code class="img ok">installers:debian</code></div>
+<div class="note"><b>Note:</b> Caves shard doubles the RAM.</div></div></div></details><details class="g" data-cat="Survival &amp; Sandbox" data-prio="B" data-text="core keeper corekeeper top-down mining sandbox in an underground world, 2-100 players.">
+<summary><span class="n">Core Keeper</span><span class="pill pB">B</span>
+<span class="m">16 pl. max tier</span><span class="m">from 2 GB · 2 vCPU</span>
+<span class="cf mid">Medium</span></summary>
+<div class="body">
+<p>Top-down mining sandbox in an underground world, 2-100 players.<br><span class="ru">Подземная 2D-песочница с добычей ресурсов, 2-100 игроков.</span></p>
+<table class="t"><tr><th>Tariff</th><th>Players</th><th>vCPU</th><th>RAM</th><th>Disk</th><th>Description (EN / RU)</th></tr><tr><td><b>Seed</b></td><td>4</td><td>2</td><td>2 GB</td><td>10 GB</td><td>Entry plan: a small group of friends, up to 4 players.<br><span class='ru'>Стартовый тариф: компания друзей, до 4 игроков.</span></td></tr><tr><td><b>Basic</b></td><td>8</td><td>2</td><td>3 GB</td><td>10 GB</td><td>Balanced choice for an active server, up to 8 players.<br><span class='ru'>Сбалансированный выбор для активного сервера, до 8 игроков.</span></td></tr><tr><td><b>Advanced</b></td><td>16</td><td>2</td><td>4 GB</td><td>10 GB</td><td>Maximum plan, up to 16 players.<br><span class='ru'>Максимальный тариф, до 16 игроков.</span></td></tr></table>
+<div class="kv"><div><b>Load profile</b> (panel egg): base RAM 1200 MB, +100 MB/player; base CPU 100%, +10%/player; max players 100; disk base 6 GB</div>
+<div><b>Runtime:</b> native · single-thread critical: yes · <b>Ports:</b> UDP via Steam Datagram / direct · <b>Mods:</b> —</div>
+<div><b>Eggs (pelican-eggs):</b> core_keeper</div>
+<div><b>Harbor images:</b> <code class="img ok">yolks:steamcmd_debian</code><code class="img ok">installers:debian</code></div>
+</div></div></details><details class="g" data-cat="Survival &amp; Sandbox" data-prio="B" data-text="eco eco society simulation about ecology and economy: the players build a civilisation and save the planet.">
+<summary><span class="n">Eco</span><span class="pill pB">B</span>
+<span class="m">50 pl. max tier</span><span class="m">from 5 GB · 3 vCPU</span>
+<span class="cf mid">Medium</span></summary>
+<div class="body">
+<p>Society simulation about ecology and economy: the players build a civilisation and save the planet.<br><span class="ru">Симулятор общества: игроки строят цивилизацию и спасают планету, экология и экономика.</span></p>
+<table class="t"><tr><th>Tariff</th><th>Players</th><th>vCPU</th><th>RAM</th><th>Disk</th><th>Description (EN / RU)</th></tr><tr><td><b>Seed</b></td><td>10</td><td>3</td><td>5 GB</td><td>10 GB</td><td>Entry plan: a small group of friends, up to 10 players.<br><span class='ru'>Стартовый тариф: компания друзей, до 10 игроков.</span></td></tr><tr><td><b>Basic</b></td><td>25</td><td>3</td><td>6 GB</td><td>15 GB</td><td>Balanced choice for an active server, up to 25 players.<br><span class='ru'>Сбалансированный выбор для активного сервера, до 25 игроков.</span></td></tr><tr><td><b>Advanced</b></td><td>50</td><td>5</td><td>9 GB</td><td>15 GB</td><td>Maximum plan, up to 50 players.<br><span class='ru'>Максимальный тариф, до 50 игроков.</span></td></tr></table>
+<div class="kv"><div><b>Load profile</b> (panel egg): base RAM 3000 MB, +100 MB/player; base CPU 150%, +10%/player; max players 100; disk base 10 GB</div>
+<div><b>Runtime:</b> dotnet · single-thread critical: yes · <b>Ports:</b> 3000/udp, 3001/tcp, 3001/udp · <b>Mods:</b> Mods, web UI</div>
+<div><b>Eggs (pelican-eggs):</b> eco</div>
+<div><b>Harbor images:</b> <code class="img ok">yolks:steamcmd_dotnet</code><code class="img ok">installers:debian</code></div>
+</div></div></details><details class="g" data-cat="Survival &amp; Sandbox" data-prio="B" data-text="empyrion: galactic survival empyrion space survival: ships, planets, bases, factions.">
+<summary><span class="n">Empyrion: Galactic Survival</span><span class="pill pB">B</span>
+<span class="m">20 pl. max tier</span><span class="m">from 7 GB · 3 vCPU</span>
+<span class="cf mid">Medium</span></summary>
+<div class="body">
+<p>Space survival: ships, planets, bases, factions.<br><span class="ru">Космическое выживание: корабли, планеты, базы, фракции.</span></p>
+<table class="t"><tr><th>Tariff</th><th>Players</th><th>vCPU</th><th>RAM</th><th>Disk</th><th>Description (EN / RU)</th></tr><tr><td><b>Seed</b></td><td>6</td><td>3</td><td>7 GB</td><td>20 GB</td><td>Entry plan: a small group of friends, up to 6 players.<br><span class='ru'>Стартовый тариф: компания друзей, до 6 игроков.</span></td></tr><tr><td><b>Basic</b></td><td>12</td><td>5</td><td>9 GB</td><td>25 GB</td><td>Balanced choice for an active server, up to 12 players.<br><span class='ru'>Сбалансированный выбор для активного сервера, до 12 игроков.</span></td></tr><tr><td><b>Advanced</b></td><td>20</td><td>6</td><td>11 GB</td><td>30 GB</td><td>Maximum plan, up to 20 players.<br><span class='ru'>Максимальный тариф, до 20 игроков.</span></td></tr></table>
+<div class="kv"><div><b>Load profile</b> (panel egg): base RAM 4000 MB, +300 MB/player; base CPU 150%, +25%/player; max players 20; disk base 20 GB</div>
+<div><b>Runtime:</b> wine · single-thread critical: yes · <b>Ports:</b> 30000/udp+ · <b>Mods:</b> Scenarios, mods</div>
+<div><b>Eggs (pelican-eggs):</b> empyrion</div>
+<div><b>Harbor images:</b> <code class="img ok">yolks:wine_staging</code><code class="img ok">installers:debian</code></div>
+<div class="note"><b>Note:</b> Windows server under Wine.</div></div></div></details><details class="g" data-cat="Survival &amp; Sandbox" data-prio="B" data-text="vintage story vintagestory voxel survival with realistic crafting, temperature and seasons.">
+<summary><span class="n">Vintage Story</span><span class="pill pB">B</span>
+<span class="m">24 pl. max tier</span><span class="m">from 3 GB · 2 vCPU</span>
+<span class="cf mid">Medium</span></summary>
+<div class="body">
+<p>Voxel survival with realistic crafting, temperature and seasons.<br><span class="ru">Воксельное выживание с реалистичным крафтом, температурой и сезонами.</span></p>
+<table class="t"><tr><th>Tariff</th><th>Players</th><th>vCPU</th><th>RAM</th><th>Disk</th><th>Description (EN / RU)</th></tr><tr><td><b>Seed</b></td><td>6</td><td>2</td><td>3 GB</td><td>5 GB</td><td>Entry plan: a small group of friends, up to 6 players.<br><span class='ru'>Стартовый тариф: компания друзей, до 6 игроков.</span></td></tr><tr><td><b>Basic</b></td><td>12</td><td>2</td><td>4 GB</td><td>10 GB</td><td>Balanced choice for an active server, up to 12 players.<br><span class='ru'>Сбалансированный выбор для активного сервера, до 12 игроков.</span></td></tr><tr><td><b>Advanced</b></td><td>24</td><td>3</td><td>6 GB</td><td>10 GB</td><td>Maximum plan, up to 24 players.<br><span class='ru'>Максимальный тариф, до 24 игроков.</span></td></tr></table>
+<div class="kv"><div><b>Load profile</b> (panel egg): base RAM 1500 MB, +150 MB/player; base CPU 100%, +10%/player; max players 20; disk base 5 GB</div>
+<div><b>Runtime:</b> dotnet · single-thread critical: yes · <b>Ports:</b> 42420/tcp · <b>Mods:</b> Mods</div>
+<div><b>Eggs (pelican-eggs):</b> vintage_story</div>
+<div><b>Harbor images:</b> <code class="img ok">yolks:dotnet_10</code><code class="img ok">yolks:dotnet_7</code><code class="img ok">yolks:dotnet_8</code><code class="img ok">installers:debian</code></div>
+</div></div></details><details class="g" data-cat="Survival &amp; Sandbox" data-prio="B" data-text="stationeers stationeers space-station engineering and survival with a detailed atmosphere simulation.">
+<summary><span class="n">Stationeers</span><span class="pill pB">B</span>
+<span class="m">10 pl. max tier</span><span class="m">from 6 GB · 2 vCPU</span>
+<span class="cf mid">Medium</span></summary>
+<div class="body">
+<p>Space-station engineering and survival with a detailed atmosphere simulation.<br><span class="ru">Инженерное выживание на космической станции с детальной симуляцией атмосферы.</span></p>
+<table class="t"><tr><th>Tariff</th><th>Players</th><th>vCPU</th><th>RAM</th><th>Disk</th><th>Description (EN / RU)</th></tr><tr><td><b>Seed</b></td><td>4</td><td>2</td><td>6 GB</td><td>10 GB</td><td>Entry plan: a small group of friends, up to 4 players.<br><span class='ru'>Стартовый тариф: компания друзей, до 4 игроков.</span></td></tr><tr><td><b>Basic</b></td><td>8</td><td>3</td><td>7 GB</td><td>15 GB</td><td>Balanced choice for an active server, up to 8 players.<br><span class='ru'>Сбалансированный выбор для активного сервера, до 8 игроков.</span></td></tr><tr><td><b>Advanced</b></td><td>10</td><td>3</td><td>7 GB</td><td>15 GB</td><td>Maximum plan, up to 10 players.<br><span class='ru'>Максимальный тариф, до 10 игроков.</span></td></tr></table>
+<div class="kv"><div><b>Load profile</b> (panel egg): base RAM 4000 MB, +200 MB/player; base CPU 100%, +20%/player; max players 10; disk base 10 GB</div>
+<div><b>Runtime:</b> native · single-thread critical: yes · <b>Ports:</b> 27016/udp, 27500/udp · <b>Mods:</b> BepInEx</div>
+<div><b>Eggs (pelican-eggs):</b> stationeers/stationeers_bepinex, stationeers/stationeers_vanilla</div>
+<div><b>Harbor images:</b> <code class="img ok">yolks:steamcmd_ubuntu</code><code class="img ok">installers:debian</code></div>
+</div></div></details><details class="g" data-cat="Survival &amp; Sandbox" data-prio="A" data-text="vein vein post-apocalyptic co-op survival with a living, parasite-infested world.">
+<summary><span class="n">VEIN</span><span class="pill pA">A</span>
+<span class="m">16 pl. max tier</span><span class="m">from 6 GB · 3 vCPU</span>
+<span class="cf low">Low (estimate)</span></summary>
+<div class="body">
+<p>Post-apocalyptic co-op survival with a living, parasite-infested world.<br><span class="ru">Постапокалиптическое кооперативное выживание в мире, заражённом паразитами.</span></p>
+<table class="t"><tr><th>Tariff</th><th>Players</th><th>vCPU</th><th>RAM</th><th>Disk</th><th>Description (EN / RU)</th></tr><tr><td><b>Seed</b></td><td>4</td><td>3</td><td>6 GB</td><td>15 GB</td><td>Entry plan: a small group of friends, up to 4 players.<br><span class='ru'>Стартовый тариф: компания друзей, до 4 игроков.</span></td></tr><tr><td><b>Basic</b></td><td>8</td><td>4</td><td>7 GB</td><td>20 GB</td><td>Balanced choice for an active server, up to 8 players.<br><span class='ru'>Сбалансированный выбор для активного сервера, до 8 игроков.</span></td></tr><tr><td><b>Advanced</b></td><td>16</td><td>5</td><td>9 GB</td><td>25 GB</td><td>Maximum plan, up to 16 players.<br><span class='ru'>Максимальный тариф, до 16 игроков.</span></td></tr></table>
+<div class="kv"><div><b>Load profile</b> (panel egg): base RAM 3500 MB, +300 MB/player; base CPU 150%, +20%/player; max players 16; disk base 15 GB</div>
+<div><b>Runtime:</b> native · single-thread critical: yes · <b>Ports:</b> 7777/udp, 27015/udp · <b>Mods:</b> —</div>
+<div><b>Eggs (pelican-eggs):</b> vein</div>
+<div><b>Harbor images:</b> <code class="img ok">yolks:steamcmd_debian</code><code class="img ok">installers:debian</code></div>
+<div class="note"><b>Note:</b> Early Access: numbers change between patches (sources say 4-16 GB).</div></div></div></details><details class="g" data-cat="Survival &amp; Sandbox" data-prio="B" data-text="humanitz humanitz top-down zombie survival with base building, up to 24 players.">
+<summary><span class="n">HumanitZ</span><span class="pill pB">B</span>
+<span class="m">24 pl. max tier</span><span class="m">from 6 GB · 3 vCPU</span>
+<span class="cf mid">Medium</span></summary>
+<div class="body">
+<p>Top-down zombie survival with base building, up to 24 players.<br><span class="ru">Зомби-выживание с видом сверху и строительством баз, до 24 игроков.</span></p>
+<table class="t"><tr><th>Tariff</th><th>Players</th><th>vCPU</th><th>RAM</th><th>Disk</th><th>Description (EN / RU)</th></tr><tr><td><b>Seed</b></td><td>6</td><td>3</td><td>6 GB</td><td>15 GB</td><td>Entry plan: a small group of friends, up to 6 players.<br><span class='ru'>Стартовый тариф: компания друзей, до 6 игроков.</span></td></tr><tr><td><b>Basic</b></td><td>12</td><td>4</td><td>7 GB</td><td>20 GB</td><td>Balanced choice for an active server, up to 12 players.<br><span class='ru'>Сбалансированный выбор для активного сервера, до 12 игроков.</span></td></tr><tr><td><b>Advanced</b></td><td>24</td><td>6</td><td>11 GB</td><td>25 GB</td><td>Maximum plan, up to 24 players.<br><span class='ru'>Максимальный тариф, до 24 игроков.</span></td></tr></table>
+<div class="kv"><div><b>Load profile</b> (panel egg): base RAM 3500 MB, +250 MB/player; base CPU 150%, +15%/player; max players 24; disk base 15 GB</div>
+<div><b>Runtime:</b> native · single-thread critical: yes · <b>Ports:</b> 7777/udp, 27015/udp · <b>Mods:</b> —</div>
+<div><b>Eggs (pelican-eggs):</b> humanitz</div>
+<div><b>Harbor images:</b> <code class="img ok">yolks:steamcmd_debian</code><code class="img ok">installers:debian</code></div>
+</div></div></details><details class="g" data-cat="Survival &amp; Sandbox" data-prio="B" data-text="nightingale nightingale gaslamp-fantasy survival crafting through fae realms.">
+<summary><span class="n">Nightingale</span><span class="pill pB">B</span>
+<span class="m">6 pl. max tier</span><span class="m">from 9 GB · 3 vCPU</span>
+<span class="cf low">Low (estimate)</span></summary>
+<div class="body">
+<p>Gaslamp-fantasy survival crafting through fae realms.<br><span class="ru">Выживание в мире фей и викторианского фэнтези, крафт и миры-реалмы.</span></p>
+<table class="t"><tr><th>Tariff</th><th>Players</th><th>vCPU</th><th>RAM</th><th>Disk</th><th>Description (EN / RU)</th></tr><tr><td><b>Seed</b></td><td>2</td><td>3</td><td>9 GB</td><td>30 GB</td><td>Entry plan: a small group of friends, up to 2 players.<br><span class='ru'>Стартовый тариф: компания друзей, до 2 игроков.</span></td></tr><tr><td><b>Basic</b></td><td>4</td><td>4</td><td>10 GB</td><td>40 GB</td><td>Balanced choice for an active server, up to 4 players.<br><span class='ru'>Сбалансированный выбор для активного сервера, до 4 игроков.</span></td></tr><tr><td><b>Advanced</b></td><td>6</td><td>5</td><td>12 GB</td><td>45 GB</td><td>Maximum plan, up to 6 players.<br><span class='ru'>Максимальный тариф, до 6 игроков.</span></td></tr></table>
+<div class="kv"><div><b>Load profile</b> (panel egg): base RAM 6000 MB, +800 MB/player; base CPU 200%, +40%/player; max players 6; disk base 30 GB</div>
+<div><b>Runtime:</b> native · single-thread critical: yes · <b>Ports:</b> 7777/udp · <b>Mods:</b> —</div>
+<div><b>Eggs (pelican-eggs):</b> nightingale</div>
+<div><b>Harbor images:</b> <code class="img ok">yolks:steamcmd_debian</code><code class="img ok">installers:debian</code></div>
+<div class="note"><b>Note:</b> Guides: 8-16 GB. Sources not official.</div></div></div></details><details class="g" data-cat="Survival &amp; Sandbox" data-prio="A" data-text="hytale hytale block adventure rpg from hypixel studios. java 25 server, view distance is the main load lever.">
+<summary><span class="n">Hytale</span><span class="pill pA">A</span>
+<span class="m">50 pl. max tier</span><span class="m">from 5 GB · 3 vCPU</span>
+<span class="cf mid">Medium</span></summary>
+<div class="body">
+<p>Block adventure RPG from Hypixel Studios. Java 25 server, view distance is the main load lever.<br><span class="ru">Блочная приключенческая RPG от Hypixel Studios. Java-сервер, главный рычаг нагрузки - дальность прорисовки.</span></p>
+<table class="t"><tr><th>Tariff</th><th>Players</th><th>vCPU</th><th>RAM</th><th>Disk</th><th>Description (EN / RU)</th></tr><tr><td><b>Seed</b></td><td>5</td><td>3</td><td>5 GB</td><td>10 GB</td><td>Entry plan: a small group of friends, up to 5 players.<br><span class='ru'>Стартовый тариф: компания друзей, до 5 игроков.</span></td></tr><tr><td><b>Basic</b></td><td>15</td><td>4</td><td>7 GB</td><td>15 GB</td><td>Balanced choice for an active server, up to 15 players.<br><span class='ru'>Сбалансированный выбор для активного сервера, до 15 игроков.</span></td></tr><tr><td><b>Advanced</b></td><td>50</td><td>7</td><td>14 GB</td><td>15 GB</td><td>Maximum plan, up to 50 players.<br><span class='ru'>Максимальный тариф, до 50 игроков.</span></td></tr></table>
+<div class="kv"><div><b>Load profile</b> (panel egg): base RAM 3000 MB, +200 MB/player; base CPU 150%, +20%/player; max players 50; disk base 10 GB</div>
+<div><b>Runtime:</b> java · single-thread critical: yes · <b>Ports:</b> 5520/udp (QUIC) · <b>Mods:</b> Mods, plugins</div>
+<div><b>Eggs (pelican-eggs):</b> hytale</div>
+<div><b>Harbor images:</b> <code class="img ok">games:hytale</code><code class="img ok">installers:debian</code></div>
+<div class="note"><b>Note:</b> Image games:hytale already in Harbor. Cutting view distance 480 -&gt; 192 blocks cuts CPU/RAM dramatically.</div></div></div></details><details class="g" data-cat="Survival &amp; Sandbox" data-prio="B" data-text="windrose windrose pirate-themed co-op survival, up to 8-10 players.">
+<summary><span class="n">Windrose</span><span class="pill pB">B</span>
+<span class="m">10 pl. max tier</span><span class="m">from 9 GB · 3 vCPU</span>
+<span class="cf mid">Medium</span></summary>
+<div class="body">
+<p>Pirate-themed co-op survival, up to 8-10 players.<br><span class="ru">Пиратское кооперативное выживание, до 8-10 игроков.</span></p>
+<table class="t"><tr><th>Tariff</th><th>Players</th><th>vCPU</th><th>RAM</th><th>Disk</th><th>Description (EN / RU)</th></tr><tr><td><b>Seed</b></td><td>2</td><td>3</td><td>9 GB</td><td>35 GB</td><td>Entry plan: a small group of friends, up to 2 players.<br><span class='ru'>Стартовый тариф: компания друзей, до 2 игроков.</span></td></tr><tr><td><b>Basic</b></td><td>4</td><td>4</td><td>11 GB</td><td>45 GB</td><td>Balanced choice for an active server, up to 4 players.<br><span class='ru'>Сбалансированный выбор для активного сервера, до 4 игроков.</span></td></tr><tr><td><b>Advanced</b></td><td>10</td><td>7</td><td>18 GB</td><td>50 GB</td><td>Maximum plan, up to 10 players.<br><span class='ru'>Максимальный тариф, до 10 игроков.</span></td></tr></table>
+<div class="kv"><div><b>Load profile</b> (panel egg): base RAM 6000 MB, +1000 MB/player; base CPU 200%, +50%/player; max players 10; disk base 35 GB</div>
+<div><b>Runtime:</b> proton · single-thread critical: yes · <b>Ports:</b> 7777/udp · <b>Mods:</b> —</div>
+<div><b>Eggs (pelican-eggs):</b> windrose</div>
+<div><b>Harbor images:</b> <code class="img ok">yolks:steamcmd_proton</code><code class="img ok">installers:debian</code></div>
+<div class="note"><b>Note:</b> Sources: 8 GB for 2, 12 GB for 4, 16 GB for 8-10.</div></div></div></details><details class="g" data-cat="Survival &amp; Sandbox" data-prio="B" data-text="starrupture starrupture co-op factory building and survival on a hostile planet.">
+<summary><span class="n">StarRupture</span><span class="pill pB">B</span>
+<span class="m">4 pl. max tier</span><span class="m">from 8 GB · 3 vCPU</span>
+<span class="cf low">Low (estimate)</span></summary>
+<div class="body">
+<p>Co-op factory building and survival on a hostile planet.<br><span class="ru">Кооперативное строительство заводов и выживание на враждебной планете.</span></p>
+<table class="t"><tr><th>Tariff</th><th>Players</th><th>vCPU</th><th>RAM</th><th>Disk</th><th>Description (EN / RU)</th></tr><tr><td><b>Seed</b></td><td>1</td><td>3</td><td>8 GB</td><td>30 GB</td><td>Entry plan: a small group of friends, up to 1 players.<br><span class='ru'>Стартовый тариф: компания друзей, до 1 игроков.</span></td></tr><tr><td><b>Basic</b></td><td>2</td><td>3</td><td>9 GB</td><td>40 GB</td><td>Balanced choice for an active server, up to 2 players.<br><span class='ru'>Сбалансированный выбор для активного сервера, до 2 игроков.</span></td></tr><tr><td><b>Advanced</b></td><td>4</td><td>4</td><td>11 GB</td><td>45 GB</td><td>Maximum plan, up to 4 players.<br><span class='ru'>Максимальный тариф, до 4 игроков.</span></td></tr></table>
+<div class="kv"><div><b>Load profile</b> (panel egg): base RAM 6000 MB, +1000 MB/player; base CPU 200%, +40%/player; max players 4; disk base 30 GB</div>
+<div><b>Runtime:</b> proton · single-thread critical: yes · <b>Ports:</b> 7777/udp · <b>Mods:</b> —</div>
+<div><b>Eggs (pelican-eggs):</b> star_rupture</div>
+<div><b>Harbor images:</b> <code class="img ok">yolks:steamcmd_proton</code><code class="img ok">installers:debian</code></div>
+<div class="note"><b>Note:</b> Early Access; sources range from 4 to 20 GB. Verify before launch.</div></div></div></details><details class="g" data-cat="Survival &amp; Sandbox" data-prio="B" data-text="runescape: dragonwilds dragonwilds co-op survival crafting set in gielinor. jagex formula: 2 gb base + 1 gb per player.">
+<summary><span class="n">RuneScape: Dragonwilds</span><span class="pill pB">B</span>
+<span class="m">10 pl. max tier</span><span class="m">from 7 GB · 3 vCPU</span>
+<span class="cf ok">High</span></summary>
+<div class="body">
+<p>Co-op survival crafting set in Gielinor. Jagex formula: 2 GB base + 1 GB per player.<br><span class="ru">Кооперативная выживалка в мире RuneScape. Формула Jagex: 2 ГБ база + 1 ГБ на игрока.</span></p>
+<table class="t"><tr><th>Tariff</th><th>Players</th><th>vCPU</th><th>RAM</th><th>Disk</th><th>Description (EN / RU)</th></tr><tr><td><b>Seed</b></td><td>4</td><td>3</td><td>7 GB</td><td>15 GB</td><td>Entry plan: a small group of friends, up to 4 players.<br><span class='ru'>Стартовый тариф: компания друзей, до 4 игроков.</span></td></tr><tr><td><b>Basic</b></td><td>6</td><td>4</td><td>9 GB</td><td>20 GB</td><td>Balanced choice for an active server, up to 6 players.<br><span class='ru'>Сбалансированный выбор для активного сервера, до 6 игроков.</span></td></tr><tr><td><b>Advanced</b></td><td>10</td><td>5</td><td>13 GB</td><td>25 GB</td><td>Maximum plan, up to 10 players.<br><span class='ru'>Максимальный тариф, до 10 игроков.</span></td></tr></table>
+<div class="kv"><div><b>Load profile</b> (panel egg): base RAM 2000 MB, +1000 MB/player; base CPU 150%, +30%/player; max players 10; disk base 15 GB</div>
+<div><b>Runtime:</b> native · single-thread critical: yes · <b>Ports:</b> 7777/udp · <b>Mods:</b> —</div>
+<div><b>Eggs (pelican-eggs):</b> runescape_dragonwilds</div>
+<div><b>Harbor images:</b> <code class="img ok">yolks:steamcmd_debian</code><code class="img ok">installers:debian</code></div>
+</div></div></details><details class="g" data-cat="Survival &amp; Sandbox" data-prio="A" data-text="terraria (vanilla / tshock / tmodloader) terraria 2d sandbox adventure. cores: vanilla, tshock (plugins), tmodloader (calamity, thorium...).">
+<summary><span class="n">Terraria (vanilla / tShock / tModLoader)</span><span class="pill pA">A</span>
+<span class="m">16 pl. max tier</span><span class="m">from 3 GB · 2 vCPU</span>
+<span class="cf mid">Medium</span></summary>
+<div class="body">
+<p>2D sandbox adventure. Cores: vanilla, tShock (plugins), tModLoader (Calamity, Thorium...).<br><span class="ru">2D-песочница. Ядра: vanilla, tShock (плагины), tModLoader (Calamity, Thorium и др.).</span></p>
+<table class="t"><tr><th>Tariff</th><th>Players</th><th>vCPU</th><th>RAM</th><th>Disk</th><th>Description (EN / RU)</th></tr><tr><td><b>Seed</b></td><td>4</td><td>2</td><td>3 GB</td><td>5 GB</td><td>Entry plan: a small group of friends, up to 4 players.<br><span class='ru'>Стартовый тариф: компания друзей, до 4 игроков.</span></td></tr><tr><td><b>Basic</b></td><td>8</td><td>2</td><td>3 GB</td><td>10 GB</td><td>Balanced choice for an active server, up to 8 players.<br><span class='ru'>Сбалансированный выбор для активного сервера, до 8 игроков.</span></td></tr><tr><td><b>Advanced</b></td><td>16</td><td>3</td><td>5 GB</td><td>10 GB</td><td>Maximum plan, up to 16 players.<br><span class='ru'>Максимальный тариф, до 16 игроков.</span></td></tr></table>
+<div class="kv"><div><b>Load profile</b> (panel egg): base RAM 1500 MB, +150 MB/player; base CPU 100%, +10%/player; max players 16; disk base 5 GB</div>
+<div><b>Runtime:</b> native · single-thread critical: yes · <b>Ports:</b> 7777/tcp · <b>Mods:</b> tShock plugins, tModLoader mods</div>
+<div><b>Eggs (pelican-eggs):</b> terraria/tmodloader, terraria/tshock, terraria/vanilla</div>
+<div><b>Harbor images:</b> <code class="img ok">yolks:dotnet_6</code><code class="img ok">yolks:dotnet_8</code><code class="img ok">installers:debian</code><code class="img ok">yolks:dotnet_9</code><code class="img ok">yolks:mono_latest</code><code class="img ok">yolks:debian</code></div>
+<div class="note"><b>Note:</b> Sized for tModLoader (heavy case). Vanilla needs ~0.5-1 GB. 64-bit tModLoader needed above 4 GB.</div></div></div></details><details class="g" data-cat="Survival &amp; Sandbox" data-prio="A" data-text="factorio factorio factory-building classic. load depends on factory size and single-core speed, not on player count.">
+<summary><span class="n">Factorio</span><span class="pill pA">A</span>
+<span class="m">25 pl. max tier</span><span class="m">from 2 GB · 2 vCPU</span>
+<span class="cf mid">Medium</span></summary>
+<div class="body">
+<p>Factory-building classic. Load depends on factory size and single-core speed, not on player count.<br><span class="ru">Классика про постройку фабрик. Нагрузка зависит от размера фабрики и скорости одного ядра, а не от числа игроков.</span></p>
+<table class="t"><tr><th>Tariff</th><th>Players</th><th>vCPU</th><th>RAM</th><th>Disk</th><th>Description (EN / RU)</th></tr><tr><td><b>Seed</b></td><td>5</td><td>2</td><td>2 GB</td><td>5 GB</td><td>Entry plan: a small group of friends, up to 5 players.<br><span class='ru'>Стартовый тариф: компания друзей, до 5 игроков.</span></td></tr><tr><td><b>Basic</b></td><td>10</td><td>2</td><td>2 GB</td><td>10 GB</td><td>Balanced choice for an active server, up to 10 players.<br><span class='ru'>Сбалансированный выбор для активного сервера, до 10 игроков.</span></td></tr><tr><td><b>Advanced</b></td><td>25</td><td>2</td><td>4 GB</td><td>10 GB</td><td>Maximum plan, up to 25 players.<br><span class='ru'>Максимальный тариф, до 25 игроков.</span></td></tr></table>
+<div class="kv"><div><b>Load profile</b> (panel egg): base RAM 800 MB, +100 MB/player; base CPU 100%, +10%/player; max players 50; disk base 5 GB</div>
+<div><b>Runtime:</b> native · single-thread critical: yes · <b>Ports:</b> 34197/udp · <b>Mods:</b> Mods (Krastorio, SE...)</div>
+<div><b>Eggs (pelican-eggs):</b> factorio/factorio</div>
+<div><b>Harbor images:</b> <code class="img miss">yolks:box64</code><code class="img ok">yolks:debian</code><code class="img ok">installers:debian</code></div>
+<div class="note"><b>Note:</b> Use the debian egg (box64 ARM image not needed). Mega-bases: 8-16 GB, 3.8 GHz+.</div></div></div></details><details class="g" data-cat="Survival &amp; Sandbox" data-prio="C" data-text="necesse necesse cosy 2d settlement + adventure co-op.">
+<summary><span class="n">Necesse</span><span class="pill pC">C</span>
+<span class="m">20 pl. max tier</span><span class="m">from 1 GB · 2 vCPU</span>
+<span class="cf mid">Medium</span></summary>
+<div class="body">
+<p>Cosy 2D settlement + adventure co-op.<br><span class="ru">Уютная 2D-игра про поселения и приключения в коопе.</span></p>
+<table class="t"><tr><th>Tariff</th><th>Players</th><th>vCPU</th><th>RAM</th><th>Disk</th><th>Description (EN / RU)</th></tr><tr><td><b>Seed</b></td><td>4</td><td>2</td><td>1 GB</td><td>5 GB</td><td>Entry plan: a small group of friends, up to 4 players.<br><span class='ru'>Стартовый тариф: компания друзей, до 4 игроков.</span></td></tr><tr><td><b>Basic</b></td><td>10</td><td>2</td><td>1 GB</td><td>5 GB</td><td>Balanced choice for an active server, up to 10 players.<br><span class='ru'>Сбалансированный выбор для активного сервера, до 10 игроков.</span></td></tr><tr><td><b>Advanced</b></td><td>20</td><td>2</td><td>1 GB</td><td>5 GB</td><td>Maximum plan, up to 20 players.<br><span class='ru'>Максимальный тариф, до 20 игроков.</span></td></tr></table>
+<div class="kv"><div><b>Load profile</b> (panel egg): base RAM 600 MB, +15 MB/player; base CPU 100%, +3%/player; max players 100; disk base 3 GB</div>
+<div><b>Runtime:</b> native · single-thread critical: no · <b>Ports:</b> 14159/udp · <b>Mods:</b> Mods</div>
+<div><b>Eggs (pelican-eggs):</b> necesse</div>
+<div><b>Harbor images:</b> <code class="img ok">yolks:steamcmd_debian</code><code class="img ok">installers:debian</code></div>
+</div></div></details><details class="g" data-cat="Survival &amp; Sandbox" data-prio="C" data-text="longvinter longvinter cozy multiplayer survival with a trading economy.">
+<summary><span class="n">Longvinter</span><span class="pill pC">C</span>
+<span class="m">32 pl. max tier</span><span class="m">from 3 GB · 2 vCPU</span>
+<span class="cf low">Low (estimate)</span></summary>
+<div class="body">
+<p>Cozy multiplayer survival with a trading economy.<br><span class="ru">Уютное мультиплеерное выживание с торговлей.</span></p>
+<table class="t"><tr><th>Tariff</th><th>Players</th><th>vCPU</th><th>RAM</th><th>Disk</th><th>Description (EN / RU)</th></tr><tr><td><b>Seed</b></td><td>8</td><td>2</td><td>3 GB</td><td>5 GB</td><td>Entry plan: a small group of friends, up to 8 players.<br><span class='ru'>Стартовый тариф: компания друзей, до 8 игроков.</span></td></tr><tr><td><b>Basic</b></td><td>16</td><td>2</td><td>3 GB</td><td>10 GB</td><td>Balanced choice for an active server, up to 16 players.<br><span class='ru'>Сбалансированный выбор для активного сервера, до 16 игроков.</span></td></tr><tr><td><b>Advanced</b></td><td>32</td><td>2</td><td>4 GB</td><td>10 GB</td><td>Maximum plan, up to 32 players.<br><span class='ru'>Максимальный тариф, до 32 игроков.</span></td></tr></table>
+<div class="kv"><div><b>Load profile</b> (panel egg): base RAM 1500 MB, +50 MB/player; base CPU 100%, +10%/player; max players 32; disk base 5 GB</div>
+<div><b>Runtime:</b> native · single-thread critical: yes · <b>Ports:</b> 7777/udp, 27016/udp · <b>Mods:</b> —</div>
+<div><b>Eggs (pelican-eggs):</b> longvinter</div>
+<div><b>Harbor images:</b> <code class="img ok">yolks:debian</code><code class="img ok">installers:debian</code></div>
+</div></div></details><details class="g" data-cat="Survival &amp; Sandbox" data-prio="C" data-text="hurtworld hurtworld open-world survival, rust-like pvp.">
+<summary><span class="n">Hurtworld</span><span class="pill pC">C</span>
+<span class="m">100 pl. max tier</span><span class="m">from 4 GB · 2 vCPU</span>
+<span class="cf low">Low (estimate)</span></summary>
+<div class="body">
+<p>Open-world survival, Rust-like PvP.<br><span class="ru">Выживание в открытом мире с PvP, похоже на Rust.</span></p>
+<table class="t"><tr><th>Tariff</th><th>Players</th><th>vCPU</th><th>RAM</th><th>Disk</th><th>Description (EN / RU)</th></tr><tr><td><b>Seed</b></td><td>20</td><td>2</td><td>4 GB</td><td>10 GB</td><td>Entry plan: a small group of friends, up to 20 players.<br><span class='ru'>Стартовый тариф: компания друзей, до 20 игроков.</span></td></tr><tr><td><b>Basic</b></td><td>50</td><td>3</td><td>5 GB</td><td>15 GB</td><td>Balanced choice for an active server, up to 50 players.<br><span class='ru'>Сбалансированный выбор для активного сервера, до 50 игроков.</span></td></tr><tr><td><b>Advanced</b></td><td>100</td><td>4</td><td>7 GB</td><td>15 GB</td><td>Maximum plan, up to 100 players.<br><span class='ru'>Максимальный тариф, до 100 игроков.</span></td></tr></table>
+<div class="kv"><div><b>Load profile</b> (panel egg): base RAM 2000 MB, +40 MB/player; base CPU 100%, +10%/player; max players 100; disk base 10 GB</div>
+<div><b>Runtime:</b> native · single-thread critical: yes · <b>Ports:</b> 12871/udp · <b>Mods:</b> —</div>
+<div><b>Eggs (pelican-eggs):</b> hurtworld</div>
+<div><b>Harbor images:</b> <code class="img ok">yolks:steamcmd_debian</code><code class="img ok">installers:debian</code></div>
+<div class="note"><b>Note:</b> Old game: low demand.</div></div></div></details><details class="g" data-cat="Survival &amp; Sandbox" data-prio="C" data-text="smalland: survive the wilds smalland tiny-hero survival in a giant world.">
+<summary><span class="n">Smalland: Survive the Wilds</span><span class="pill pC">C</span>
+<span class="m">10 pl. max tier</span><span class="m">from 7 GB · 4 vCPU</span>
+<span class="cf low">Low (estimate)</span></summary>
+<div class="body">
+<p>Tiny-hero survival in a giant world.<br><span class="ru">Выживание в роли крошечного героя в гигантском мире.</span></p>
+<table class="t"><tr><th>Tariff</th><th>Players</th><th>vCPU</th><th>RAM</th><th>Disk</th><th>Description (EN / RU)</th></tr><tr><td><b>Seed</b></td><td>4</td><td>4</td><td>7 GB</td><td>25 GB</td><td>Entry plan: a small group of friends, up to 4 players.<br><span class='ru'>Стартовый тариф: компания друзей, до 4 игроков.</span></td></tr><tr><td><b>Basic</b></td><td>6</td><td>4</td><td>8 GB</td><td>30 GB</td><td>Balanced choice for an active server, up to 6 players.<br><span class='ru'>Сбалансированный выбор для активного сервера, до 6 игроков.</span></td></tr><tr><td><b>Advanced</b></td><td>10</td><td>5</td><td>9 GB</td><td>35 GB</td><td>Maximum plan, up to 10 players.<br><span class='ru'>Максимальный тариф, до 10 игроков.</span></td></tr></table>
+<div class="kv"><div><b>Load profile</b> (panel egg): base RAM 5000 MB, +300 MB/player; base CPU 200%, +30%/player; max players 10; disk base 25 GB</div>
+<div><b>Runtime:</b> native · single-thread critical: yes · <b>Ports:</b> 7777/udp · <b>Mods:</b> —</div>
+<div><b>Eggs (pelican-eggs):</b> smalland_survive_the_wilds</div>
+<div><b>Harbor images:</b> <code class="img ok">yolks:steamcmd_debian</code><code class="img ok">installers:debian</code></div>
+</div></div></details><details class="g" data-cat="Survival &amp; Sandbox" data-prio="C" data-text="myth of empires myth chinese-style pvp/pve survival with sieges.">
+<summary><span class="n">Myth of Empires</span><span class="pill pC">C</span>
+<span class="m">50 pl. max tier</span><span class="m">from 10 GB · 4 vCPU</span>
+<span class="cf low">Low (estimate)</span></summary>
+<div class="body">
+<p>Chinese-style PvP/PvE survival with sieges.<br><span class="ru">Китайское PvP/PvE-выживание с осадами.</span></p>
+<table class="t"><tr><th>Tariff</th><th>Players</th><th>vCPU</th><th>RAM</th><th>Disk</th><th>Description (EN / RU)</th></tr><tr><td><b>Seed</b></td><td>10</td><td>4</td><td>10 GB</td><td>40 GB</td><td>Entry plan: a small group of friends, up to 10 players.<br><span class='ru'>Стартовый тариф: компания друзей, до 10 игроков.</span></td></tr><tr><td><b>Basic</b></td><td>20</td><td>6</td><td>11 GB</td><td>50 GB</td><td>Balanced choice for an active server, up to 20 players.<br><span class='ru'>Сбалансированный выбор для активного сервера, до 20 игроков.</span></td></tr><tr><td><b>Advanced</b></td><td>50</td><td>7</td><td>14 GB</td><td>60 GB</td><td>Maximum plan, up to 50 players.<br><span class='ru'>Максимальный тариф, до 50 игроков.</span></td></tr></table>
+<div class="kv"><div><b>Load profile</b> (panel egg): base RAM 8000 MB, +100 MB/player; base CPU 200%, +20%/player; max players 100; disk base 40 GB</div>
+<div><b>Runtime:</b> proton · single-thread critical: yes · <b>Ports:</b> 12888/udp+ · <b>Mods:</b> —</div>
+<div><b>Eggs (pelican-eggs):</b> myth_of_empires</div>
+<div><b>Harbor images:</b> <code class="img ok">yolks:steamcmd_proton</code><code class="img ok">installers:debian</code></div>
+<div class="note"><b>Note:</b> Heavy server; small audience.</div></div></div></details><details class="g" data-cat="Survival &amp; Sandbox" data-prio="C" data-text="wurm unlimited wurm sandbox mmo where you shape everything.">
+<summary><span class="n">Wurm Unlimited</span><span class="pill pC">C</span>
+<span class="m">20 pl. max tier</span><span class="m">from 2 GB · 2 vCPU</span>
+<span class="cf low">Low (estimate)</span></summary>
+<div class="body">
+<p>Sandbox MMO where you shape everything.<br><span class="ru">Песочница-MMO, в которой можно изменить всё.</span></p>
+<table class="t"><tr><th>Tariff</th><th>Players</th><th>vCPU</th><th>RAM</th><th>Disk</th><th>Description (EN / RU)</th></tr><tr><td><b>Seed</b></td><td>6</td><td>2</td><td>2 GB</td><td>5 GB</td><td>Entry plan: a small group of friends, up to 6 players.<br><span class='ru'>Стартовый тариф: компания друзей, до 6 игроков.</span></td></tr><tr><td><b>Basic</b></td><td>12</td><td>2</td><td>3 GB</td><td>10 GB</td><td>Balanced choice for an active server, up to 12 players.<br><span class='ru'>Сбалансированный выбор для активного сервера, до 12 игроков.</span></td></tr><tr><td><b>Advanced</b></td><td>20</td><td>2</td><td>3 GB</td><td>10 GB</td><td>Maximum plan, up to 20 players.<br><span class='ru'>Максимальный тариф, до 20 игроков.</span></td></tr></table>
+<div class="kv"><div><b>Load profile</b> (panel egg): base RAM 1500 MB, +60 MB/player; base CPU 100%, +10%/player; max players 20; disk base 5 GB</div>
+<div><b>Runtime:</b> java · single-thread critical: yes · <b>Ports:</b> 3724/tcp, 27016/udp · <b>Mods:</b> Mods</div>
+<div><b>Eggs (pelican-eggs):</b> wurm_unlimited</div>
+<div><b>Harbor images:</b> <code class="img ok">yolks:steamcmd_debian</code><code class="img ok">installers:debian</code></div>
+</div></div></details><details class="g" data-cat="Survival &amp; Sandbox" data-prio="C" data-text="rising world risingworld voxel survival-sandbox.">
+<summary><span class="n">Rising World</span><span class="pill pC">C</span>
+<span class="m">25 pl. max tier</span><span class="m">from 2 GB · 2 vCPU</span>
+<span class="cf low">Low (estimate)</span></summary>
+<div class="body">
+<p>Voxel survival-sandbox.<br><span class="ru">Воксельная песочница с выживанием.</span></p>
+<table class="t"><tr><th>Tariff</th><th>Players</th><th>vCPU</th><th>RAM</th><th>Disk</th><th>Description (EN / RU)</th></tr><tr><td><b>Seed</b></td><td>6</td><td>2</td><td>2 GB</td><td>5 GB</td><td>Entry plan: a small group of friends, up to 6 players.<br><span class='ru'>Стартовый тариф: компания друзей, до 6 игроков.</span></td></tr><tr><td><b>Basic</b></td><td>12</td><td>2</td><td>2 GB</td><td>10 GB</td><td>Balanced choice for an active server, up to 12 players.<br><span class='ru'>Сбалансированный выбор для активного сервера, до 12 игроков.</span></td></tr><tr><td><b>Advanced</b></td><td>25</td><td>2</td><td>3 GB</td><td>10 GB</td><td>Maximum plan, up to 25 players.<br><span class='ru'>Максимальный тариф, до 25 игроков.</span></td></tr></table>
+<div class="kv"><div><b>Load profile</b> (panel egg): base RAM 1000 MB, +50 MB/player; base CPU 100%, +10%/player; max players 25; disk base 5 GB</div>
+<div><b>Runtime:</b> native · single-thread critical: yes · <b>Ports:</b> 4255/tcp+udp · <b>Mods:</b> Plugins</div>
+<div><b>Eggs (pelican-eggs):</b> rising_world/legacy, rising_world/unity</div>
+<div><b>Harbor images:</b> <code class="img ok">yolks:java_8</code><code class="img ok">installers:debian</code><code class="img ok">games:source</code></div>
+</div></div></details><details class="g" data-cat="Survival &amp; Sandbox" data-prio="C" data-text="starmade starmade space-ship building sandbox.">
+<summary><span class="n">StarMade</span><span class="pill pC">C</span>
+<span class="m">32 pl. max tier</span><span class="m">from 3 GB · 2 vCPU</span>
+<span class="cf low">Low (estimate)</span></summary>
+<div class="body">
+<p>Space-ship building sandbox.<br><span class="ru">Песочница про постройку космических кораблей.</span></p>
+<table class="t"><tr><th>Tariff</th><th>Players</th><th>vCPU</th><th>RAM</th><th>Disk</th><th>Description (EN / RU)</th></tr><tr><td><b>Seed</b></td><td>6</td><td>2</td><td>3 GB</td><td>5 GB</td><td>Entry plan: a small group of friends, up to 6 players.<br><span class='ru'>Стартовый тариф: компания друзей, до 6 игроков.</span></td></tr><tr><td><b>Basic</b></td><td>12</td><td>2</td><td>4 GB</td><td>10 GB</td><td>Balanced choice for an active server, up to 12 players.<br><span class='ru'>Сбалансированный выбор для активного сервера, до 12 игроков.</span></td></tr><tr><td><b>Advanced</b></td><td>32</td><td>3</td><td>6 GB</td><td>10 GB</td><td>Maximum plan, up to 32 players.<br><span class='ru'>Максимальный тариф, до 32 игроков.</span></td></tr></table>
+<div class="kv"><div><b>Load profile</b> (panel egg): base RAM 2000 MB, +100 MB/player; base CPU 150%, +15%/player; max players 32; disk base 5 GB</div>
+<div><b>Runtime:</b> java · single-thread critical: yes · <b>Ports:</b> 4242/tcp · <b>Mods:</b> Mods</div>
+<div><b>Eggs (pelican-eggs):</b> starmade</div>
+<div><b>Harbor images:</b> <code class="img ok">yolks:java_16</code><code class="img miss">eclipse-temurin:16-jdk-focal</code></div>
+<div class="note"><b>Note:</b> Egg uses eclipse-temurin image: we use Harbor java_16 instead.</div></div></div></details><details class="g" data-cat="Survival &amp; Sandbox" data-prio="C" data-text="subnautica (nitrox) subnautica underwater survival co-op through the nitrox mod.">
+<summary><span class="n">Subnautica (Nitrox)</span><span class="pill pC">C</span>
+<span class="m">8 pl. max tier</span><span class="m">from 2 GB · 2 vCPU</span>
+<span class="cf low">Low (estimate)</span></summary>
+<div class="body">
+<p>Underwater survival co-op through the Nitrox mod.<br><span class="ru">Подводное выживание в коопе через мод Nitrox.</span></p>
+<table class="t"><tr><th>Tariff</th><th>Players</th><th>vCPU</th><th>RAM</th><th>Disk</th><th>Description (EN / RU)</th></tr><tr><td><b>Seed</b></td><td>2</td><td>2</td><td>2 GB</td><td>5 GB</td><td>Entry plan: a small group of friends, up to 2 players.<br><span class='ru'>Стартовый тариф: компания друзей, до 2 игроков.</span></td></tr><tr><td><b>Basic</b></td><td>4</td><td>2</td><td>2 GB</td><td>10 GB</td><td>Balanced choice for an active server, up to 4 players.<br><span class='ru'>Сбалансированный выбор для активного сервера, до 4 игроков.</span></td></tr><tr><td><b>Advanced</b></td><td>8</td><td>2</td><td>2 GB</td><td>10 GB</td><td>Maximum plan, up to 8 players.<br><span class='ru'>Максимальный тариф, до 8 игроков.</span></td></tr></table>
+<div class="kv"><div><b>Load profile</b> (panel egg): base RAM 1000 MB, +100 MB/player; base CPU 100%, +10%/player; max players 8; disk base 5 GB</div>
+<div><b>Runtime:</b> dotnet · single-thread critical: yes · <b>Ports:</b> 11000/udp · <b>Mods:</b> Nitrox</div>
+<div><b>Eggs (pelican-eggs):</b> subnautica_nitrox_mod</div>
+<div><b>Harbor images:</b> <code class="img ok">yolks:dotnet_9</code><code class="img ok">yolks:mono_latest</code><code class="img ok">installers:debian</code></div>
+</div></div></details><details class="g" data-cat="Survival &amp; Sandbox" data-prio="C" data-text="brickadia brickadia brick-building multiplayer sandbox.">
+<summary><span class="n">Brickadia</span><span class="pill pC">C</span>
+<span class="m">32 pl. max tier</span><span class="m">from 4 GB · 2 vCPU</span>
+<span class="cf low">Low (estimate)</span></summary>
+<div class="body">
+<p>Brick-building multiplayer sandbox.<br><span class="ru">Мультиплеерная песочница из кирпичиков.</span></p>
+<table class="t"><tr><th>Tariff</th><th>Players</th><th>vCPU</th><th>RAM</th><th>Disk</th><th>Description (EN / RU)</th></tr><tr><td><b>Seed</b></td><td>8</td><td>2</td><td>4 GB</td><td>10 GB</td><td>Entry plan: a small group of friends, up to 8 players.<br><span class='ru'>Стартовый тариф: компания друзей, до 8 игроков.</span></td></tr><tr><td><b>Basic</b></td><td>16</td><td>3</td><td>5 GB</td><td>15 GB</td><td>Balanced choice for an active server, up to 16 players.<br><span class='ru'>Сбалансированный выбор для активного сервера, до 16 игроков.</span></td></tr><tr><td><b>Advanced</b></td><td>32</td><td>4</td><td>7 GB</td><td>15 GB</td><td>Maximum plan, up to 32 players.<br><span class='ru'>Максимальный тариф, до 32 игроков.</span></td></tr></table>
+<div class="kv"><div><b>Load profile</b> (panel egg): base RAM 2500 MB, +100 MB/player; base CPU 150%, +15%/player; max players 32; disk base 10 GB</div>
+<div><b>Runtime:</b> mono · single-thread critical: yes · <b>Ports:</b> 7777/udp · <b>Mods:</b> —</div>
+<div><b>Eggs (pelican-eggs):</b> brickadia</div>
+<div><b>Harbor images:</b> <code class="img ok">yolks:mono_latest</code><code class="img ok">installers:debian</code></div>
+</div></div></details><details class="g" data-cat="Survival &amp; Sandbox" data-prio="B" data-text="space station 14 spacestation14 open-source roleplay sim on a space station.">
+<summary><span class="n">Space Station 14</span><span class="pill pB">B</span>
+<span class="m">100 pl. max tier</span><span class="m">from 3 GB · 2 vCPU</span>
+<span class="cf mid">Medium</span></summary>
+<div class="body">
+<p>Open-source roleplay sim on a space station.<br><span class="ru">Открытая ролевая симуляция на космической станции.</span></p>
+<table class="t"><tr><th>Tariff</th><th>Players</th><th>vCPU</th><th>RAM</th><th>Disk</th><th>Description (EN / RU)</th></tr><tr><td><b>Seed</b></td><td>20</td><td>2</td><td>3 GB</td><td>5 GB</td><td>Entry plan: a small group of friends, up to 20 players.<br><span class='ru'>Стартовый тариф: компания друзей, до 20 игроков.</span></td></tr><tr><td><b>Basic</b></td><td>50</td><td>2</td><td>4 GB</td><td>10 GB</td><td>Balanced choice for an active server, up to 50 players.<br><span class='ru'>Сбалансированный выбор для активного сервера, до 50 игроков.</span></td></tr><tr><td><b>Advanced</b></td><td>100</td><td>3</td><td>5 GB</td><td>10 GB</td><td>Maximum plan, up to 100 players.<br><span class='ru'>Максимальный тариф, до 100 игроков.</span></td></tr></table>
+<div class="kv"><div><b>Load profile</b> (panel egg): base RAM 2000 MB, +25 MB/player; base CPU 200%, +5%/player; max players 100; disk base 5 GB</div>
+<div><b>Runtime:</b> dotnet · single-thread critical: yes · <b>Ports:</b> 1212/tcp+udp · <b>Mods:</b> Content packs</div>
+<div><b>Eggs (pelican-eggs):</b> spacestation_14</div>
+<div><b>Harbor images:</b> <code class="img ok">yolks:dotnet_10</code><code class="img ok">yolks:dotnet_8</code><code class="img ok">yolks:dotnet_9</code><code class="img ok">installers:debian</code></div>
+</div></div></details><details class="g" data-cat="Survival &amp; Sandbox" data-prio="C" data-text="veloren veloren open-source voxel rpg.">
+<summary><span class="n">Veloren</span><span class="pill pC">C</span>
+<span class="m">100 pl. max tier</span><span class="m">from 2 GB · 2 vCPU</span>
+<span class="cf low">Low (estimate)</span></summary>
+<div class="body">
+<p>Open-source voxel RPG.<br><span class="ru">Открытая воксельная RPG.</span></p>
+<table class="t"><tr><th>Tariff</th><th>Players</th><th>vCPU</th><th>RAM</th><th>Disk</th><th>Description (EN / RU)</th></tr><tr><td><b>Seed</b></td><td>20</td><td>2</td><td>2 GB</td><td>5 GB</td><td>Entry plan: a small group of friends, up to 20 players.<br><span class='ru'>Стартовый тариф: компания друзей, до 20 игроков.</span></td></tr><tr><td><b>Basic</b></td><td>50</td><td>2</td><td>3 GB</td><td>10 GB</td><td>Balanced choice for an active server, up to 50 players.<br><span class='ru'>Сбалансированный выбор для активного сервера, до 50 игроков.</span></td></tr><tr><td><b>Advanced</b></td><td>100</td><td>2</td><td>4 GB</td><td>10 GB</td><td>Maximum plan, up to 100 players.<br><span class='ru'>Максимальный тариф, до 100 игроков.</span></td></tr></table>
+<div class="kv"><div><b>Load profile</b> (panel egg): base RAM 1500 MB, +15 MB/player; base CPU 150%, +10%/player; max players 100; disk base 5 GB</div>
+<div><b>Runtime:</b> native · single-thread critical: yes · <b>Ports:</b> 14004/tcp+udp · <b>Mods:</b> —</div>
+<div><b>Eggs (pelican-eggs):</b> veloren</div>
+<div><b>Harbor images:</b> <code class="img ok">yolks:ubuntu</code><code class="img ok">installers:debian</code></div>
+</div></div></details><details class="g" data-cat="Survival &amp; Sandbox" data-prio="C" data-text="starbound starbound 2d space exploration sandbox.">
+<summary><span class="n">Starbound</span><span class="pill pC">C</span>
+<span class="m">16 pl. max tier</span><span class="m">from 1 GB · 2 vCPU</span>
+<span class="cf mid">Medium</span></summary>
+<div class="body">
+<p>2D space exploration sandbox.<br><span class="ru">2D-песочница про исследование космоса.</span></p>
+<table class="t"><tr><th>Tariff</th><th>Players</th><th>vCPU</th><th>RAM</th><th>Disk</th><th>Description (EN / RU)</th></tr><tr><td><b>Seed</b></td><td>4</td><td>2</td><td>1 GB</td><td>5 GB</td><td>Entry plan: a small group of friends, up to 4 players.<br><span class='ru'>Стартовый тариф: компания друзей, до 4 игроков.</span></td></tr><tr><td><b>Basic</b></td><td>8</td><td>2</td><td>1 GB</td><td>10 GB</td><td>Balanced choice for an active server, up to 8 players.<br><span class='ru'>Сбалансированный выбор для активного сервера, до 8 игроков.</span></td></tr><tr><td><b>Advanced</b></td><td>16</td><td>2</td><td>1 GB</td><td>10 GB</td><td>Maximum plan, up to 16 players.<br><span class='ru'>Максимальный тариф, до 16 игроков.</span></td></tr></table>
+<div class="kv"><div><b>Load profile</b> (panel egg): base RAM 600 MB, +20 MB/player; base CPU 100%, +5%/player; max players 16; disk base 5 GB</div>
+<div><b>Runtime:</b> native · single-thread critical: no · <b>Ports:</b> 21025/tcp · <b>Mods:</b> Workshop mods</div>
+<div><b>Eggs (pelican-eggs):</b> starbound</div>
+<div><b>Harbor images:</b> <code class="img ok">games:source</code><code class="img ok">installers:debian</code></div>
+<div class="note"><b>Note:</b> Egg uses games:source image (available).</div></div></div></details><details class="g" data-cat="Survival &amp; Sandbox" data-prio="C" data-text="mindustry mindustry tower-defence factory game.">
+<summary><span class="n">Mindustry</span><span class="pill pC">C</span>
+<span class="m">50 pl. max tier</span><span class="m">from 1 GB · 2 vCPU</span>
+<span class="cf mid">Medium</span></summary>
+<div class="body">
+<p>Tower-defence factory game.<br><span class="ru">Тауэр-дефенс с фабриками.</span></p>
+<table class="t"><tr><th>Tariff</th><th>Players</th><th>vCPU</th><th>RAM</th><th>Disk</th><th>Description (EN / RU)</th></tr><tr><td><b>Seed</b></td><td>8</td><td>2</td><td>1 GB</td><td>5 GB</td><td>Entry plan: a small group of friends, up to 8 players.<br><span class='ru'>Стартовый тариф: компания друзей, до 8 игроков.</span></td></tr><tr><td><b>Basic</b></td><td>20</td><td>2</td><td>1 GB</td><td>5 GB</td><td>Balanced choice for an active server, up to 20 players.<br><span class='ru'>Сбалансированный выбор для активного сервера, до 20 игроков.</span></td></tr><tr><td><b>Advanced</b></td><td>50</td><td>2</td><td>1 GB</td><td>5 GB</td><td>Maximum plan, up to 50 players.<br><span class='ru'>Максимальный тариф, до 50 игроков.</span></td></tr></table>
+<div class="kv"><div><b>Load profile</b> (panel egg): base RAM 400 MB, +8 MB/player; base CPU 100%, +3%/player; max players 50; disk base 1 GB</div>
+<div><b>Runtime:</b> java · single-thread critical: no · <b>Ports:</b> 6567/tcp+udp · <b>Mods:</b> Plugins</div>
+<div><b>Eggs (pelican-eggs):</b> mindustry</div>
+<div><b>Harbor images:</b> <code class="img ok">yolks:java_11</code><code class="img ok">installers:debian</code></div>
+</div></div></details><details class="g" data-cat="Survival &amp; Sandbox" data-prio="C" data-text="cryofall cryofall 2d sci-fi survival.">
+<summary><span class="n">CryoFall</span><span class="pill pC">C</span>
+<span class="m">50 pl. max tier</span><span class="m">from 2 GB · 2 vCPU</span>
+<span class="cf low">Low (estimate)</span></summary>
+<div class="body">
+<p>2D sci-fi survival.<br><span class="ru">2D sci-fi выживание.</span></p>
+<table class="t"><tr><th>Tariff</th><th>Players</th><th>vCPU</th><th>RAM</th><th>Disk</th><th>Description (EN / RU)</th></tr><tr><td><b>Seed</b></td><td>10</td><td>2</td><td>2 GB</td><td>5 GB</td><td>Entry plan: a small group of friends, up to 10 players.<br><span class='ru'>Стартовый тариф: компания друзей, до 10 игроков.</span></td></tr><tr><td><b>Basic</b></td><td>25</td><td>2</td><td>2 GB</td><td>5 GB</td><td>Balanced choice for an active server, up to 25 players.<br><span class='ru'>Сбалансированный выбор для активного сервера, до 25 игроков.</span></td></tr><tr><td><b>Advanced</b></td><td>50</td><td>2</td><td>2 GB</td><td>5 GB</td><td>Maximum plan, up to 50 players.<br><span class='ru'>Максимальный тариф, до 50 игроков.</span></td></tr></table>
+<div class="kv"><div><b>Load profile</b> (panel egg): base RAM 800 MB, +15 MB/player; base CPU 100%, +3%/player; max players 100; disk base 3 GB</div>
+<div><b>Runtime:</b> dotnet · single-thread critical: no · <b>Ports:</b> 6000/udp · <b>Mods:</b> —</div>
+<div><b>Eggs (pelican-eggs):</b> cryofall</div>
+<div><b>Harbor images:</b> <code class="img ok">yolks:dotnet_6</code><code class="img ok">installers:debian</code></div>
+</div></div></details><details class="g" data-cat="Survival &amp; Sandbox" data-prio="B" data-text="the isle: evrima isle dinosaur survival.">
+<summary><span class="n">The Isle: Evrima</span><span class="pill pB">B</span>
+<span class="m">100 pl. max tier</span><span class="m">from 10 GB · 5 vCPU</span>
+<span class="cf mid">Medium</span></summary>
+<div class="body">
+<p>Dinosaur survival.<br><span class="ru">Выживание за динозавров.</span></p>
+<table class="t"><tr><th>Tariff</th><th>Players</th><th>vCPU</th><th>RAM</th><th>Disk</th><th>Description (EN / RU)</th></tr><tr><td><b>Seed</b></td><td>25</td><td>5</td><td>10 GB</td><td>25 GB</td><td>Entry plan: a small group of friends, up to 25 players.<br><span class='ru'>Стартовый тариф: компания друзей, до 25 игроков.</span></td></tr><tr><td><b>Basic</b></td><td>50</td><td>6</td><td>12 GB</td><td>30 GB</td><td>Balanced choice for an active server, up to 50 players.<br><span class='ru'>Сбалансированный выбор для активного сервера, до 50 игроков.</span></td></tr><tr><td><b>Advanced</b></td><td>100</td><td>9</td><td>18 GB</td><td>35 GB</td><td>Maximum plan, up to 100 players.<br><span class='ru'>Максимальный тариф, до 100 игроков.</span></td></tr></table>
+<div class="kv"><div><b>Load profile</b> (panel egg): base RAM 6000 MB, +100 MB/player; base CPU 200%, +10%/player; max players 100; disk base 25 GB</div>
+<div><b>Runtime:</b> native · single-thread critical: yes · <b>Ports:</b> 7777/udp · <b>Mods:</b> —</div>
+<div><b>Eggs (pelican-eggs):</b> the_isle/evrima</div>
+<div><b>Harbor images:</b> <code class="img ok">yolks:steamcmd_debian</code><code class="img ok">installers:debian</code></div>
+</div></div></details><details class="g" data-cat="Survival &amp; Sandbox" data-prio="C" data-text="path of titans pot dinosaur mmo.">
+<summary><span class="n">Path of Titans</span><span class="pill pC">C</span>
+<span class="m">100 pl. max tier</span><span class="m">from 5 GB · 3 vCPU</span>
+<span class="cf low">Low (estimate)</span></summary>
+<div class="body">
+<p>Dinosaur MMO.<br><span class="ru">MMO про динозавров.</span></p>
+<table class="t"><tr><th>Tariff</th><th>Players</th><th>vCPU</th><th>RAM</th><th>Disk</th><th>Description (EN / RU)</th></tr><tr><td><b>Seed</b></td><td>25</td><td>3</td><td>5 GB</td><td>15 GB</td><td>Entry plan: a small group of friends, up to 25 players.<br><span class='ru'>Стартовый тариф: компания друзей, до 25 игроков.</span></td></tr><tr><td><b>Basic</b></td><td>50</td><td>3</td><td>6 GB</td><td>20 GB</td><td>Balanced choice for an active server, up to 50 players.<br><span class='ru'>Сбалансированный выбор для активного сервера, до 50 игроков.</span></td></tr><tr><td><b>Advanced</b></td><td>100</td><td>5</td><td>9 GB</td><td>25 GB</td><td>Maximum plan, up to 100 players.<br><span class='ru'>Максимальный тариф, до 100 игроков.</span></td></tr></table>
+<div class="kv"><div><b>Load profile</b> (panel egg): base RAM 3000 MB, +50 MB/player; base CPU 150%, +10%/player; max players 100; disk base 15 GB</div>
+<div><b>Runtime:</b> native · single-thread critical: yes · <b>Ports:</b> 7777/udp · <b>Mods:</b> Mods</div>
+<div><b>Eggs (pelican-eggs):</b> path_of_titans</div>
+<div><b>Harbor images:</b> <code class="img ok">yolks:debian</code><code class="img ok">installers:debian</code></div>
+</div></div></details><h3 class="cat">Co-op &amp; Indie <span>5</span></h3><details class="g" data-cat="Co-op &amp; Indie" data-prio="C" data-text="midnight ghost hunt midnightghost asymmetric ghost-hunt party game.">
+<summary><span class="n">Midnight Ghost Hunt</span><span class="pill pC">C</span>
+<span class="m">10 pl. max tier</span><span class="m">from 3 GB · 2 vCPU</span>
+<span class="cf low">Low (estimate)</span></summary>
+<div class="body">
+<p>Asymmetric ghost-hunt party game.<br><span class="ru">Асимметричная игра про охоту на призраков.</span></p>
+<table class="t"><tr><th>Tariff</th><th>Players</th><th>vCPU</th><th>RAM</th><th>Disk</th><th>Description (EN / RU)</th></tr><tr><td><b>Seed</b></td><td>4</td><td>2</td><td>3 GB</td><td>10 GB</td><td>Entry plan: a small group of friends, up to 4 players.<br><span class='ru'>Стартовый тариф: компания друзей, до 4 игроков.</span></td></tr><tr><td><b>Basic</b></td><td>6</td><td>2</td><td>3 GB</td><td>15 GB</td><td>Balanced choice for an active server, up to 6 players.<br><span class='ru'>Сбалансированный выбор для активного сервера, до 6 игроков.</span></td></tr><tr><td><b>Advanced</b></td><td>10</td><td>2</td><td>4 GB</td><td>15 GB</td><td>Maximum plan, up to 10 players.<br><span class='ru'>Максимальный тариф, до 10 игроков.</span></td></tr></table>
+<div class="kv"><div><b>Load profile</b> (panel egg): base RAM 2000 MB, +100 MB/player; base CPU 150%, +15%/player; max players 10; disk base 10 GB</div>
+<div><b>Runtime:</b> proton · single-thread critical: yes · <b>Ports:</b> 7777/udp · <b>Mods:</b> —</div>
+<div><b>Eggs (pelican-eggs):</b> midnight_ghost_hunt</div>
+<div><b>Harbor images:</b> <code class="img ok">yolks:steamcmd_proton</code><code class="img ok">installers:debian</code></div>
+</div></div></details><details class="g" data-cat="Co-op &amp; Indie" data-prio="C" data-text="tower unite tower social multiplayer game with a casino and minigames.">
+<summary><span class="n">Tower Unite</span><span class="pill pC">C</span>
+<span class="m">24 pl. max tier</span><span class="m">from 3 GB · 2 vCPU</span>
+<span class="cf low">Low (estimate)</span></summary>
+<div class="body">
+<p>Social multiplayer game with a casino and minigames.<br><span class="ru">Социальная мультиплеерная игра с казино и мини-играми.</span></p>
+<table class="t"><tr><th>Tariff</th><th>Players</th><th>vCPU</th><th>RAM</th><th>Disk</th><th>Description (EN / RU)</th></tr><tr><td><b>Seed</b></td><td>8</td><td>2</td><td>3 GB</td><td>10 GB</td><td>Entry plan: a small group of friends, up to 8 players.<br><span class='ru'>Стартовый тариф: компания друзей, до 8 игроков.</span></td></tr><tr><td><b>Basic</b></td><td>16</td><td>2</td><td>4 GB</td><td>15 GB</td><td>Balanced choice for an active server, up to 16 players.<br><span class='ru'>Сбалансированный выбор для активного сервера, до 16 игроков.</span></td></tr><tr><td><b>Advanced</b></td><td>24</td><td>3</td><td>5 GB</td><td>15 GB</td><td>Maximum plan, up to 24 players.<br><span class='ru'>Максимальный тариф, до 24 игроков.</span></td></tr></table>
+<div class="kv"><div><b>Load profile</b> (panel egg): base RAM 2000 MB, +80 MB/player; base CPU 100%, +10%/player; max players 24; disk base 10 GB</div>
+<div><b>Runtime:</b> native · single-thread critical: yes · <b>Ports:</b> 7777/udp · <b>Mods:</b> Workshop</div>
+<div><b>Eggs (pelican-eggs):</b> tower_unite</div>
+<div><b>Harbor images:</b> <code class="img ok">yolks:steamcmd_debian</code><code class="img ok">installers:debian</code></div>
+</div></div></details><details class="g" data-cat="Co-op &amp; Indie" data-prio="C" data-text="neverwinter nights: ee nwn persistent-world rpg.">
+<summary><span class="n">Neverwinter Nights: EE</span><span class="pill pC">C</span>
+<span class="m">96 pl. max tier</span><span class="m">from 1 GB · 2 vCPU</span>
+<span class="cf mid">Medium</span></summary>
+<div class="body">
+<p>Persistent-world RPG.<br><span class="ru">RPG с постоянными мирами.</span></p>
+<table class="t"><tr><th>Tariff</th><th>Players</th><th>vCPU</th><th>RAM</th><th>Disk</th><th>Description (EN / RU)</th></tr><tr><td><b>Seed</b></td><td>16</td><td>2</td><td>1 GB</td><td>5 GB</td><td>Entry plan: a small group of friends, up to 16 players.<br><span class='ru'>Стартовый тариф: компания друзей, до 16 игроков.</span></td></tr><tr><td><b>Basic</b></td><td>48</td><td>2</td><td>1 GB</td><td>10 GB</td><td>Balanced choice for an active server, up to 48 players.<br><span class='ru'>Сбалансированный выбор для активного сервера, до 48 игроков.</span></td></tr><tr><td><b>Advanced</b></td><td>96</td><td>2</td><td>2 GB</td><td>10 GB</td><td>Maximum plan, up to 96 players.<br><span class='ru'>Максимальный тариф, до 96 игроков.</span></td></tr></table>
+<div class="kv"><div><b>Load profile</b> (panel egg): base RAM 400 MB, +10 MB/player; base CPU 60%, +5%/player; max players 96; disk base 5 GB</div>
+<div><b>Runtime:</b> native · single-thread critical: no · <b>Ports:</b> 5121/udp · <b>Mods:</b> Modules</div>
+<div><b>Eggs (pelican-eggs):</b> neverwinter_nights_ee</div>
+<div><b>Harbor images:</b> <code class="img ok">yolks:debian</code><code class="img ok">installers:debian</code></div>
+</div></div></details><details class="g" data-cat="Co-op &amp; Indie" data-prio="C" data-text="rimworld together rimworld rimworld multiplayer mod server.">
+<summary><span class="n">RimWorld Together</span><span class="pill pC">C</span>
+<span class="m">50 pl. max tier</span><span class="m">from 1 GB · 2 vCPU</span>
+<span class="cf low">Low (estimate)</span></summary>
+<div class="body">
+<p>RimWorld multiplayer mod server.<br><span class="ru">Сервер мультиплеерного мода для RimWorld.</span></p>
+<table class="t"><tr><th>Tariff</th><th>Players</th><th>vCPU</th><th>RAM</th><th>Disk</th><th>Description (EN / RU)</th></tr><tr><td><b>Seed</b></td><td>10</td><td>2</td><td>1 GB</td><td>5 GB</td><td>Entry plan: a small group of friends, up to 10 players.<br><span class='ru'>Стартовый тариф: компания друзей, до 10 игроков.</span></td></tr><tr><td><b>Basic</b></td><td>25</td><td>2</td><td>1 GB</td><td>5 GB</td><td>Balanced choice for an active server, up to 25 players.<br><span class='ru'>Сбалансированный выбор для активного сервера, до 25 игроков.</span></td></tr><tr><td><b>Advanced</b></td><td>50</td><td>2</td><td>2 GB</td><td>5 GB</td><td>Maximum plan, up to 50 players.<br><span class='ru'>Максимальный тариф, до 50 игроков.</span></td></tr></table>
+<div class="kv"><div><b>Load profile</b> (panel egg): base RAM 500 MB, +15 MB/player; base CPU 80%, +5%/player; max players 50; disk base 3 GB</div>
+<div><b>Runtime:</b> dotnet · single-thread critical: no · <b>Ports:</b> 25555/tcp · <b>Mods:</b> Mods</div>
+<div><b>Eggs (pelican-eggs):</b> rimworld/open_world, rimworld/together</div>
+<div><b>Harbor images:</b> <code class="img ok">yolks:dotnet_3.1</code><code class="img ok">yolks:dotnet_6</code><code class="img ok">installers:debian</code><code class="img ok">yolks:dotnet_7</code></div>
+</div></div></details><details class="g" data-cat="Co-op &amp; Indie" data-prio="C" data-text="among us (impostor) impostor custom among us server hosting many lobbies.">
+<summary><span class="n">Among Us (Impostor)</span><span class="pill pC">C</span>
+<span class="m">100 pl. max tier</span><span class="m">from 1 GB · 1 vCPU</span>
+<span class="cf mid">Medium</span></summary>
+<div class="body">
+<p>Custom Among Us server hosting many lobbies.<br><span class="ru">Кастомный сервер Among Us для многих лобби.</span></p>
+<table class="t"><tr><th>Tariff</th><th>Players</th><th>vCPU</th><th>RAM</th><th>Disk</th><th>Description (EN / RU)</th></tr><tr><td><b>Seed</b></td><td>10</td><td>1</td><td>1 GB</td><td>5 GB</td><td>Entry plan: a small group of friends, up to 10 players.<br><span class='ru'>Стартовый тариф: компания друзей, до 10 игроков.</span></td></tr><tr><td><b>Basic</b></td><td>50</td><td>2</td><td>1 GB</td><td>5 GB</td><td>Balanced choice for an active server, up to 50 players.<br><span class='ru'>Сбалансированный выбор для активного сервера, до 50 игроков.</span></td></tr><tr><td><b>Advanced</b></td><td>100</td><td>2</td><td>1 GB</td><td>5 GB</td><td>Maximum plan, up to 100 players.<br><span class='ru'>Максимальный тариф, до 100 игроков.</span></td></tr></table>
+<div class="kv"><div><b>Load profile</b> (panel egg): base RAM 150 MB, +2 MB/player; base CPU 40%, +3%/player; max players 15; disk base 1 GB</div>
+<div><b>Runtime:</b> dotnet · single-thread critical: no · <b>Ports:</b> 22023/udp, 22024/udp · <b>Mods:</b> Plugins</div>
+<div><b>Eggs (pelican-eggs):</b> among_us/impostor_server</div>
+<div><b>Harbor images:</b> <code class="img ok">yolks:dotnet_6</code><code class="img ok">yolks:dotnet_7</code><code class="img ok">yolks:dotnet_8</code><code class="img ok">installers:debian</code></div>
+<div class="note"><b>Note:</b> Player counts = lobbies x 15.</div></div></div></details><h3 class="cat">Shooters <span>28</span></h3><details class="g" data-cat="Shooters" data-prio="A" data-text="mordhau mordhau medieval multiplayer melee, up to 40+ players with big team battles.">
+<summary><span class="n">Mordhau</span><span class="pill pA">A</span>
+<span class="m">40 pl. max tier</span><span class="m">from 4 GB · 2 vCPU</span>
+<span class="cf mid">Medium</span></summary>
+<div class="body">
+<p>Medieval multiplayer melee, up to 40+ players with big team battles.<br><span class="ru">Средневековая мультиплеерная рубка, до 40+ игроков и большие командные бои.</span></p>
+<table class="t"><tr><th>Tariff</th><th>Players</th><th>vCPU</th><th>RAM</th><th>Disk</th><th>Description (EN / RU)</th></tr><tr><td><b>Seed</b></td><td>16</td><td>2</td><td>4 GB</td><td>20 GB</td><td>Entry plan: a small group of friends, up to 16 players.<br><span class='ru'>Стартовый тариф: компания друзей, до 16 игроков.</span></td></tr><tr><td><b>Basic</b></td><td>32</td><td>3</td><td>5 GB</td><td>25 GB</td><td>Balanced choice for an active server, up to 32 players.<br><span class='ru'>Сбалансированный выбор для активного сервера, до 32 игроков.</span></td></tr><tr><td><b>Advanced</b></td><td>40</td><td>3</td><td>5 GB</td><td>30 GB</td><td>Maximum plan, up to 40 players.<br><span class='ru'>Максимальный тариф, до 40 игроков.</span></td></tr></table>
+<div class="kv"><div><b>Load profile</b> (panel egg): base RAM 2500 MB, +50 MB/player; base CPU 150%, +10%/player; max players 40; disk base 20 GB</div>
+<div><b>Runtime:</b> native · single-thread critical: yes · <b>Ports:</b> 7777/udp, 15000/udp · <b>Mods:</b> Maps, mods</div>
+<div><b>Eggs (pelican-eggs):</b> mordhau</div>
+<div><b>Harbor images:</b> <code class="img ok">yolks:steamcmd_debian</code><code class="img ok">yolks:wine_latest</code><code class="img ok">installers:debian</code></div>
+</div></div></details><details class="g" data-cat="Shooters" data-prio="A" data-text="insurgency (2014) insurgency tactical source-engine shooter.">
+<summary><span class="n">Insurgency (2014)</span><span class="pill pA">A</span>
+<span class="m">32 pl. max tier</span><span class="m">from 2 GB · 2 vCPU</span>
+<span class="cf mid">Medium</span></summary>
+<div class="body">
+<p>Tactical Source-engine shooter.<br><span class="ru">Тактический шутер на движке Source.</span></p>
+<table class="t"><tr><th>Tariff</th><th>Players</th><th>vCPU</th><th>RAM</th><th>Disk</th><th>Description (EN / RU)</th></tr><tr><td><b>Seed</b></td><td>16</td><td>2</td><td>2 GB</td><td>10 GB</td><td>Entry plan: a small group of friends, up to 16 players.<br><span class='ru'>Стартовый тариф: компания друзей, до 16 игроков.</span></td></tr><tr><td><b>Basic</b></td><td>24</td><td>2</td><td>2 GB</td><td>10 GB</td><td>Balanced choice for an active server, up to 24 players.<br><span class='ru'>Сбалансированный выбор для активного сервера, до 24 игроков.</span></td></tr><tr><td><b>Advanced</b></td><td>32</td><td>2</td><td>2 GB</td><td>15 GB</td><td>Maximum plan, up to 32 players.<br><span class='ru'>Максимальный тариф, до 32 игроков.</span></td></tr></table>
+<div class="kv"><div><b>Load profile</b> (panel egg): base RAM 800 MB, +25 MB/player; base CPU 100%, +5%/player; max players 32; disk base 8 GB</div>
+<div><b>Runtime:</b> native · single-thread critical: yes · <b>Ports:</b> 27015/udp · <b>Mods:</b> SourceMod, maps</div>
+<div><b>Eggs (pelican-eggs):</b> insurgency</div>
+<div><b>Harbor images:</b> <code class="img ok">yolks:steamcmd_debian</code><code class="img ok">installers:debian</code></div>
+</div></div></details><details class="g" data-cat="Shooters" data-prio="A" data-text="insurgency: sandstorm sandstorm modern tactical fps, co-op and pvp.">
+<summary><span class="n">Insurgency: Sandstorm</span><span class="pill pA">A</span>
+<span class="m">32 pl. max tier</span><span class="m">from 6 GB · 3 vCPU</span>
+<span class="cf mid">Medium</span></summary>
+<div class="body">
+<p>Modern tactical FPS, co-op and PvP.<br><span class="ru">Современный тактический шутер, кооператив и PvP.</span></p>
+<table class="t"><tr><th>Tariff</th><th>Players</th><th>vCPU</th><th>RAM</th><th>Disk</th><th>Description (EN / RU)</th></tr><tr><td><b>Seed</b></td><td>16</td><td>3</td><td>6 GB</td><td>25 GB</td><td>Entry plan: a small group of friends, up to 16 players.<br><span class='ru'>Стартовый тариф: компания друзей, до 16 игроков.</span></td></tr><tr><td><b>Basic</b></td><td>24</td><td>4</td><td>7 GB</td><td>30 GB</td><td>Balanced choice for an active server, up to 24 players.<br><span class='ru'>Сбалансированный выбор для активного сервера, до 24 игроков.</span></td></tr><tr><td><b>Advanced</b></td><td>32</td><td>4</td><td>8 GB</td><td>35 GB</td><td>Maximum plan, up to 32 players.<br><span class='ru'>Максимальный тариф, до 32 игроков.</span></td></tr></table>
+<div class="kv"><div><b>Load profile</b> (panel egg): base RAM 3500 MB, +100 MB/player; base CPU 200%, +15%/player; max players 32; disk base 25 GB</div>
+<div><b>Runtime:</b> native · single-thread critical: yes · <b>Ports:</b> 27102/udp, 27131/udp · <b>Mods:</b> Mods (mod.io), Checkpoint/Push/...</div>
+<div><b>Eggs (pelican-eggs):</b> insurgency_sandstorm</div>
+<div><b>Harbor images:</b> <code class="img ok">yolks:steamcmd_ubuntu</code><code class="img ok">installers:debian</code></div>
+</div></div></details><details class="g" data-cat="Shooters" data-prio="B" data-text="post scriptum postscriptum wwii large-scale infantry shooter.">
+<summary><span class="n">Post Scriptum</span><span class="pill pB">B</span>
+<span class="m">80 pl. max tier</span><span class="m">from 7 GB · 4 vCPU</span>
+<span class="cf mid">Medium</span></summary>
+<div class="body">
+<p>WWII large-scale infantry shooter.<br><span class="ru">Масштабный шутер про пехоту Второй мировой.</span></p>
+<table class="t"><tr><th>Tariff</th><th>Players</th><th>vCPU</th><th>RAM</th><th>Disk</th><th>Description (EN / RU)</th></tr><tr><td><b>Seed</b></td><td>40</td><td>4</td><td>7 GB</td><td>45 GB</td><td>Entry plan: a small group of friends, up to 40 players.<br><span class='ru'>Стартовый тариф: компания друзей, до 40 игроков.</span></td></tr><tr><td><b>Basic</b></td><td>64</td><td>4</td><td>8 GB</td><td>55 GB</td><td>Balanced choice for an active server, up to 64 players.<br><span class='ru'>Сбалансированный выбор для активного сервера, до 64 игроков.</span></td></tr><tr><td><b>Advanced</b></td><td>80</td><td>5</td><td>9 GB</td><td>65 GB</td><td>Maximum plan, up to 80 players.<br><span class='ru'>Максимальный тариф, до 80 игроков.</span></td></tr></table>
+<div class="kv"><div><b>Load profile</b> (panel egg): base RAM 4500 MB, +40 MB/player; base CPU 200%, +10%/player; max players 80; disk base 45 GB</div>
+<div><b>Runtime:</b> native · single-thread critical: yes · <b>Ports:</b> 10037/udp, 7787/udp · <b>Mods:</b> Maps</div>
+<div><b>Eggs (pelican-eggs):</b> post_scriptum</div>
+<div><b>Harbor images:</b> <code class="img ok">yolks:steamcmd_debian</code><code class="img ok">installers:debian</code></div>
+</div></div></details><details class="g" data-cat="Shooters" data-prio="B" data-text="black mesa blackmesa half-life remake, multiplayer deathmatch.">
+<summary><span class="n">Black Mesa</span><span class="pill pB">B</span>
+<span class="m">32 pl. max tier</span><span class="m">from 2 GB · 2 vCPU</span>
+<span class="cf mid">Medium</span></summary>
+<div class="body">
+<p>Half-Life remake, multiplayer deathmatch.<br><span class="ru">Ремейк Half-Life, мультиплеерный дезматч.</span></p>
+<table class="t"><tr><th>Tariff</th><th>Players</th><th>vCPU</th><th>RAM</th><th>Disk</th><th>Description (EN / RU)</th></tr><tr><td><b>Seed</b></td><td>16</td><td>2</td><td>2 GB</td><td>40 GB</td><td>Entry plan: a small group of friends, up to 16 players.<br><span class='ru'>Стартовый тариф: компания друзей, до 16 игроков.</span></td></tr><tr><td><b>Basic</b></td><td>24</td><td>2</td><td>2 GB</td><td>50 GB</td><td>Balanced choice for an active server, up to 24 players.<br><span class='ru'>Сбалансированный выбор для активного сервера, до 24 игроков.</span></td></tr><tr><td><b>Advanced</b></td><td>32</td><td>2</td><td>2 GB</td><td>60 GB</td><td>Maximum plan, up to 32 players.<br><span class='ru'>Максимальный тариф, до 32 игроков.</span></td></tr></table>
+<div class="kv"><div><b>Load profile</b> (panel egg): base RAM 800 MB, +25 MB/player; base CPU 100%, +5%/player; max players 32; disk base 40 GB</div>
+<div><b>Runtime:</b> native · single-thread critical: yes · <b>Ports:</b> 27015/udp · <b>Mods:</b> SourceMod</div>
+<div><b>Eggs (pelican-eggs):</b> black_mesa</div>
+<div><b>Harbor images:</b> <code class="img ok">games:source</code><code class="img ok">installers:debian</code></div>
+</div></div></details><details class="g" data-cat="Shooters" data-prio="B" data-text="sven co-op svencoop half-life co-op with thousands of maps.">
+<summary><span class="n">Sven Co-op</span><span class="pill pB">B</span>
+<span class="m">32 pl. max tier</span><span class="m">from 1 GB · 1 vCPU</span>
+<span class="cf ok">High</span></summary>
+<div class="body">
+<p>Half-Life co-op with thousands of maps.<br><span class="ru">Кооператив по Half-Life с тысячами карт.</span></p>
+<table class="t"><tr><th>Tariff</th><th>Players</th><th>vCPU</th><th>RAM</th><th>Disk</th><th>Description (EN / RU)</th></tr><tr><td><b>Seed</b></td><td>8</td><td>1</td><td>1 GB</td><td>5 GB</td><td>Entry plan: a small group of friends, up to 8 players.<br><span class='ru'>Стартовый тариф: компания друзей, до 8 игроков.</span></td></tr><tr><td><b>Basic</b></td><td>16</td><td>2</td><td>1 GB</td><td>5 GB</td><td>Balanced choice for an active server, up to 16 players.<br><span class='ru'>Сбалансированный выбор для активного сервера, до 16 игроков.</span></td></tr><tr><td><b>Advanced</b></td><td>32</td><td>2</td><td>1 GB</td><td>5 GB</td><td>Maximum plan, up to 32 players.<br><span class='ru'>Максимальный тариф, до 32 игроков.</span></td></tr></table>
+<div class="kv"><div><b>Load profile</b> (panel egg): base RAM 300 MB, +10 MB/player; base CPU 60%, +3%/player; max players 32; disk base 3 GB</div>
+<div><b>Runtime:</b> native · single-thread critical: no · <b>Ports:</b> 27015/udp · <b>Mods:</b> AngelScript, maps</div>
+<div><b>Eggs (pelican-eggs):</b> svencoop</div>
+<div><b>Harbor images:</b> <code class="img ok">yolks:steamcmd_debian</code><code class="img ok">installers:debian</code></div>
+</div></div></details><details class="g" data-cat="Shooters" data-prio="C" data-text="no more room in hell nmrih realistic zombie survival co-op.">
+<summary><span class="n">No More Room in Hell</span><span class="pill pC">C</span>
+<span class="m">16 pl. max tier</span><span class="m">from 1 GB · 2 vCPU</span>
+<span class="cf mid">Medium</span></summary>
+<div class="body">
+<p>Realistic zombie survival co-op.<br><span class="ru">Реалистичный зомби-кооператив на выживание.</span></p>
+<table class="t"><tr><th>Tariff</th><th>Players</th><th>vCPU</th><th>RAM</th><th>Disk</th><th>Description (EN / RU)</th></tr><tr><td><b>Seed</b></td><td>8</td><td>2</td><td>1 GB</td><td>10 GB</td><td>Entry plan: a small group of friends, up to 8 players.<br><span class='ru'>Стартовый тариф: компания друзей, до 8 игроков.</span></td></tr><tr><td><b>Basic</b></td><td>12</td><td>2</td><td>1 GB</td><td>10 GB</td><td>Balanced choice for an active server, up to 12 players.<br><span class='ru'>Сбалансированный выбор для активного сервера, до 12 игроков.</span></td></tr><tr><td><b>Advanced</b></td><td>16</td><td>2</td><td>1 GB</td><td>15 GB</td><td>Maximum plan, up to 16 players.<br><span class='ru'>Максимальный тариф, до 16 игроков.</span></td></tr></table>
+<div class="kv"><div><b>Load profile</b> (panel egg): base RAM 600 MB, +20 MB/player; base CPU 100%, +5%/player; max players 16; disk base 8 GB</div>
+<div><b>Runtime:</b> native · single-thread critical: yes · <b>Ports:</b> 27015/udp · <b>Mods:</b> SourceMod</div>
+<div><b>Eggs (pelican-eggs):</b> nmrih</div>
+<div><b>Harbor images:</b> <code class="img ok">games:source</code><code class="img ok">installers:debian</code></div>
+</div></div></details><details class="g" data-cat="Shooters" data-prio="C" data-text="left 4 dead l4d1 classic zombie co-op.">
+<summary><span class="n">Left 4 Dead</span><span class="pill pC">C</span>
+<span class="m">8 pl. max tier</span><span class="m">from 1 GB · 2 vCPU</span>
+<span class="cf mid">Medium</span></summary>
+<div class="body">
+<p>Classic zombie co-op.<br><span class="ru">Классический кооператив про зомби.</span></p>
+<table class="t"><tr><th>Tariff</th><th>Players</th><th>vCPU</th><th>RAM</th><th>Disk</th><th>Description (EN / RU)</th></tr><tr><td><b>Seed</b></td><td>2</td><td>2</td><td>1 GB</td><td>10 GB</td><td>Entry plan: a small group of friends, up to 2 players.<br><span class='ru'>Стартовый тариф: компания друзей, до 2 игроков.</span></td></tr><tr><td><b>Basic</b></td><td>4</td><td>2</td><td>1 GB</td><td>10 GB</td><td>Balanced choice for an active server, up to 4 players.<br><span class='ru'>Сбалансированный выбор для активного сервера, до 4 игроков.</span></td></tr><tr><td><b>Advanced</b></td><td>8</td><td>2</td><td>2 GB</td><td>10 GB</td><td>Maximum plan, up to 8 players.<br><span class='ru'>Максимальный тариф, до 8 игроков.</span></td></tr></table>
+<div class="kv"><div><b>Load profile</b> (panel egg): base RAM 600 MB, +50 MB/player; base CPU 100%, +10%/player; max players 8; disk base 6 GB</div>
+<div><b>Runtime:</b> native · single-thread critical: yes · <b>Ports:</b> 27015/udp · <b>Mods:</b> SourceMod</div>
+<div><b>Eggs (pelican-eggs):</b> left4dead</div>
+<div><b>Harbor images:</b> <code class="img ok">games:source</code><code class="img ok">installers:debian</code></div>
+<div class="note"><b>Note:</b> L4D2 is already on the site.</div></div></div></details><details class="g" data-cat="Shooters" data-prio="C" data-text="fistful of frags fof wild-west arena shooter.">
+<summary><span class="n">Fistful of Frags</span><span class="pill pC">C</span>
+<span class="m">32 pl. max tier</span><span class="m">from 1 GB · 2 vCPU</span>
+<span class="cf mid">Medium</span></summary>
+<div class="body">
+<p>Wild-West arena shooter.<br><span class="ru">Аркадный шутер на Диком Западе.</span></p>
+<table class="t"><tr><th>Tariff</th><th>Players</th><th>vCPU</th><th>RAM</th><th>Disk</th><th>Description (EN / RU)</th></tr><tr><td><b>Seed</b></td><td>12</td><td>2</td><td>1 GB</td><td>5 GB</td><td>Entry plan: a small group of friends, up to 12 players.<br><span class='ru'>Стартовый тариф: компания друзей, до 12 игроков.</span></td></tr><tr><td><b>Basic</b></td><td>24</td><td>2</td><td>1 GB</td><td>10 GB</td><td>Balanced choice for an active server, up to 24 players.<br><span class='ru'>Сбалансированный выбор для активного сервера, до 24 игроков.</span></td></tr><tr><td><b>Advanced</b></td><td>32</td><td>2</td><td>2 GB</td><td>10 GB</td><td>Maximum plan, up to 32 players.<br><span class='ru'>Максимальный тариф, до 32 игроков.</span></td></tr></table>
+<div class="kv"><div><b>Load profile</b> (panel egg): base RAM 500 MB, +15 MB/player; base CPU 100%, +5%/player; max players 32; disk base 5 GB</div>
+<div><b>Runtime:</b> native · single-thread critical: yes · <b>Ports:</b> 27015/udp · <b>Mods:</b> SourceMod</div>
+<div><b>Eggs (pelican-eggs):</b> fof</div>
+<div><b>Harbor images:</b> <code class="img ok">games:source</code><code class="img ok">installers:debian</code></div>
+</div></div></details><details class="g" data-cat="Shooters" data-prio="B" data-text="team fortress 2 classic tf2 class-based team shooter (tf2 classic mod). vanilla tf2 egg already exists in the panel (source nest).">
+<summary><span class="n">Team Fortress 2 Classic</span><span class="pill pB">B</span>
+<span class="m">32 pl. max tier</span><span class="m">from 2 GB · 2 vCPU</span>
+<span class="cf mid">Medium</span></summary>
+<div class="body">
+<p>Class-based team shooter (TF2 Classic mod). Vanilla TF2 egg already exists in the panel (Source nest).<br><span class="ru">Командный шутер с классами (мод TF2 Classic). Яйцо ванильного TF2 уже есть в панели (Source).</span></p>
+<table class="t"><tr><th>Tariff</th><th>Players</th><th>vCPU</th><th>RAM</th><th>Disk</th><th>Description (EN / RU)</th></tr><tr><td><b>Seed</b></td><td>16</td><td>2</td><td>2 GB</td><td>15 GB</td><td>Entry plan: a small group of friends, up to 16 players.<br><span class='ru'>Стартовый тариф: компания друзей, до 16 игроков.</span></td></tr><tr><td><b>Basic</b></td><td>24</td><td>2</td><td>2 GB</td><td>20 GB</td><td>Balanced choice for an active server, up to 24 players.<br><span class='ru'>Сбалансированный выбор для активного сервера, до 24 игроков.</span></td></tr><tr><td><b>Advanced</b></td><td>32</td><td>2</td><td>2 GB</td><td>25 GB</td><td>Maximum plan, up to 32 players.<br><span class='ru'>Максимальный тариф, до 32 игроков.</span></td></tr></table>
+<div class="kv"><div><b>Load profile</b> (panel egg): base RAM 800 MB, +30 MB/player; base CPU 100%, +8%/player; max players 32; disk base 15 GB</div>
+<div><b>Runtime:</b> native · single-thread critical: yes · <b>Ports:</b> 27015/udp · <b>Mods:</b> SourceMod, MvM, custom maps</div>
+<div><b>Eggs (pelican-eggs):</b> team_fortress_2_classic</div>
+<div><b>Harbor images:</b> <code class="img ok">yolks:steamcmd_debian</code><code class="img ok">installers:debian</code></div>
+<div class="note"><b>Note:</b> Also run CS:GO legacy, DoD:S, HL2DM via the custom Source egg.</div></div></div></details><details class="g" data-cat="Shooters" data-prio="C" data-text="quake live quakelive arena fps.">
+<summary><span class="n">Quake Live</span><span class="pill pC">C</span>
+<span class="m">16 pl. max tier</span><span class="m">from 1 GB · 2 vCPU</span>
+<span class="cf mid">Medium</span></summary>
+<div class="body">
+<p>Arena FPS.<br><span class="ru">Аренный шутер.</span></p>
+<table class="t"><tr><th>Tariff</th><th>Players</th><th>vCPU</th><th>RAM</th><th>Disk</th><th>Description (EN / RU)</th></tr><tr><td><b>Seed</b></td><td>4</td><td>2</td><td>1 GB</td><td>5 GB</td><td>Entry plan: a small group of friends, up to 4 players.<br><span class='ru'>Стартовый тариф: компания друзей, до 4 игроков.</span></td></tr><tr><td><b>Basic</b></td><td>8</td><td>2</td><td>1 GB</td><td>5 GB</td><td>Balanced choice for an active server, up to 8 players.<br><span class='ru'>Сбалансированный выбор для активного сервера, до 8 игроков.</span></td></tr><tr><td><b>Advanced</b></td><td>16</td><td>2</td><td>1 GB</td><td>5 GB</td><td>Maximum plan, up to 16 players.<br><span class='ru'>Максимальный тариф, до 16 игроков.</span></td></tr></table>
+<div class="kv"><div><b>Load profile</b> (panel egg): base RAM 400 MB, +20 MB/player; base CPU 80%, +10%/player; max players 16; disk base 3 GB</div>
+<div><b>Runtime:</b> native · single-thread critical: yes · <b>Ports:</b> 27960/udp · <b>Mods:</b> Maps</div>
+<div><b>Eggs (pelican-eggs):</b> quake_live</div>
+<div><b>Harbor images:</b> <code class="img ok">yolks:steamcmd_debian</code><code class="img ok">installers:debian</code></div>
+</div></div></details><details class="g" data-cat="Shooters" data-prio="C" data-text="xonotic xonotic free fast arena shooter.">
+<summary><span class="n">Xonotic</span><span class="pill pC">C</span>
+<span class="m">32 pl. max tier</span><span class="m">from 1 GB · 2 vCPU</span>
+<span class="cf mid">Medium</span></summary>
+<div class="body">
+<p>Free fast arena shooter.<br><span class="ru">Бесплатный быстрый аренный шутер.</span></p>
+<table class="t"><tr><th>Tariff</th><th>Players</th><th>vCPU</th><th>RAM</th><th>Disk</th><th>Description (EN / RU)</th></tr><tr><td><b>Seed</b></td><td>12</td><td>2</td><td>1 GB</td><td>5 GB</td><td>Entry plan: a small group of friends, up to 12 players.<br><span class='ru'>Стартовый тариф: компания друзей, до 12 игроков.</span></td></tr><tr><td><b>Basic</b></td><td>24</td><td>2</td><td>1 GB</td><td>5 GB</td><td>Balanced choice for an active server, up to 24 players.<br><span class='ru'>Сбалансированный выбор для активного сервера, до 24 игроков.</span></td></tr><tr><td><b>Advanced</b></td><td>32</td><td>2</td><td>1 GB</td><td>5 GB</td><td>Maximum plan, up to 32 players.<br><span class='ru'>Максимальный тариф, до 32 игроков.</span></td></tr></table>
+<div class="kv"><div><b>Load profile</b> (panel egg): base RAM 300 MB, +15 MB/player; base CPU 60%, +8%/player; max players 32; disk base 2 GB</div>
+<div><b>Runtime:</b> native · single-thread critical: yes · <b>Ports:</b> 26000/udp · <b>Mods:</b> Maps</div>
+<div><b>Eggs (pelican-eggs):</b> xonotic</div>
+<div><b>Harbor images:</b> <code class="img ok">yolks:steamcmd_debian</code><code class="img ok">installers:alpine</code></div>
+</div></div></details><details class="g" data-cat="Shooters" data-prio="C" data-text="urban terror urbanterror tactical quake 3 mod.">
+<summary><span class="n">Urban Terror</span><span class="pill pC">C</span>
+<span class="m">32 pl. max tier</span><span class="m">from 1 GB · 2 vCPU</span>
+<span class="cf mid">Medium</span></summary>
+<div class="body">
+<p>Tactical Quake 3 mod.<br><span class="ru">Тактический шутер на движке Quake 3.</span></p>
+<table class="t"><tr><th>Tariff</th><th>Players</th><th>vCPU</th><th>RAM</th><th>Disk</th><th>Description (EN / RU)</th></tr><tr><td><b>Seed</b></td><td>12</td><td>2</td><td>1 GB</td><td>5 GB</td><td>Entry plan: a small group of friends, up to 12 players.<br><span class='ru'>Стартовый тариф: компания друзей, до 12 игроков.</span></td></tr><tr><td><b>Basic</b></td><td>24</td><td>2</td><td>1 GB</td><td>5 GB</td><td>Balanced choice for an active server, up to 24 players.<br><span class='ru'>Сбалансированный выбор для активного сервера, до 24 игроков.</span></td></tr><tr><td><b>Advanced</b></td><td>32</td><td>2</td><td>1 GB</td><td>5 GB</td><td>Maximum plan, up to 32 players.<br><span class='ru'>Максимальный тариф, до 32 игроков.</span></td></tr></table>
+<div class="kv"><div><b>Load profile</b> (panel egg): base RAM 200 MB, +8 MB/player; base CPU 60%, +5%/player; max players 32; disk base 2 GB</div>
+<div><b>Runtime:</b> native · single-thread critical: yes · <b>Ports:</b> 27960/udp · <b>Mods:</b> Maps</div>
+<div><b>Eggs (pelican-eggs):</b> urbanterror</div>
+<div><b>Harbor images:</b> <code class="img ok">yolks:debian</code><code class="img ok">installers:debian</code></div>
+</div></div></details><details class="g" data-cat="Shooters" data-prio="C" data-text="openarena openarena free quake 3-style deathmatch.">
+<summary><span class="n">OpenArena</span><span class="pill pC">C</span>
+<span class="m">32 pl. max tier</span><span class="m">from 1 GB · 2 vCPU</span>
+<span class="cf mid">Medium</span></summary>
+<div class="body">
+<p>Free Quake 3-style deathmatch.<br><span class="ru">Бесплатный дезматч в стиле Quake 3.</span></p>
+<table class="t"><tr><th>Tariff</th><th>Players</th><th>vCPU</th><th>RAM</th><th>Disk</th><th>Description (EN / RU)</th></tr><tr><td><b>Seed</b></td><td>12</td><td>2</td><td>1 GB</td><td>5 GB</td><td>Entry plan: a small group of friends, up to 12 players.<br><span class='ru'>Стартовый тариф: компания друзей, до 12 игроков.</span></td></tr><tr><td><b>Basic</b></td><td>24</td><td>2</td><td>1 GB</td><td>5 GB</td><td>Balanced choice for an active server, up to 24 players.<br><span class='ru'>Сбалансированный выбор для активного сервера, до 24 игроков.</span></td></tr><tr><td><b>Advanced</b></td><td>32</td><td>2</td><td>1 GB</td><td>5 GB</td><td>Maximum plan, up to 32 players.<br><span class='ru'>Максимальный тариф, до 32 игроков.</span></td></tr></table>
+<div class="kv"><div><b>Load profile</b> (panel egg): base RAM 200 MB, +6 MB/player; base CPU 60%, +5%/player; max players 32; disk base 1 GB</div>
+<div><b>Runtime:</b> native · single-thread critical: yes · <b>Ports:</b> 27960/udp · <b>Mods:</b> Maps</div>
+<div><b>Eggs (pelican-eggs):</b> openarena</div>
+<div><b>Harbor images:</b> <code class="img ok">yolks:debian</code><code class="img ok">installers:debian</code></div>
+</div></div></details><details class="g" data-cat="Shooters" data-prio="C" data-text="assaultcube assaultcube lightweight fps (also cube 2: sauerbraten).">
+<summary><span class="n">AssaultCube</span><span class="pill pC">C</span>
+<span class="m">20 pl. max tier</span><span class="m">from 1 GB · 1 vCPU</span>
+<span class="cf mid">Medium</span></summary>
+<div class="body">
+<p>Lightweight FPS (also Cube 2: Sauerbraten).<br><span class="ru">Лёгкий FPS (и Cube 2: Sauerbraten).</span></p>
+<table class="t"><tr><th>Tariff</th><th>Players</th><th>vCPU</th><th>RAM</th><th>Disk</th><th>Description (EN / RU)</th></tr><tr><td><b>Seed</b></td><td>5</td><td>1</td><td>1 GB</td><td>5 GB</td><td>Entry plan: a small group of friends, up to 5 players.<br><span class='ru'>Стартовый тариф: компания друзей, до 5 игроков.</span></td></tr><tr><td><b>Basic</b></td><td>10</td><td>1</td><td>1 GB</td><td>5 GB</td><td>Balanced choice for an active server, up to 10 players.<br><span class='ru'>Сбалансированный выбор для активного сервера, до 10 игроков.</span></td></tr><tr><td><b>Advanced</b></td><td>20</td><td>2</td><td>1 GB</td><td>5 GB</td><td>Maximum plan, up to 20 players.<br><span class='ru'>Максимальный тариф, до 20 игроков.</span></td></tr></table>
+<div class="kv"><div><b>Load profile</b> (panel egg): base RAM 128 MB, +4 MB/player; base CPU 50%, +3%/player; max players 20; disk base 1 GB</div>
+<div><b>Runtime:</b> native · single-thread critical: no · <b>Ports:</b> 28763/udp · <b>Mods:</b> Maps</div>
+<div><b>Eggs (pelican-eggs):</b> cubeengine/assaultcube, cubeengine/cube2</div>
+<div><b>Harbor images:</b> <code class="img ok">yolks:debian</code><code class="img ok">installers:debian</code></div>
+</div></div></details><details class="g" data-cat="Shooters" data-prio="C" data-text="et: legacy etlegacy wolfenstein: enemy territory community engine.">
+<summary><span class="n">ET: Legacy</span><span class="pill pC">C</span>
+<span class="m">64 pl. max tier</span><span class="m">from 1 GB · 2 vCPU</span>
+<span class="cf mid">Medium</span></summary>
+<div class="body">
+<p>Wolfenstein: Enemy Territory community engine.<br><span class="ru">Движок сообщества для Wolfenstein: Enemy Territory.</span></p>
+<table class="t"><tr><th>Tariff</th><th>Players</th><th>vCPU</th><th>RAM</th><th>Disk</th><th>Description (EN / RU)</th></tr><tr><td><b>Seed</b></td><td>16</td><td>2</td><td>1 GB</td><td>5 GB</td><td>Entry plan: a small group of friends, up to 16 players.<br><span class='ru'>Стартовый тариф: компания друзей, до 16 игроков.</span></td></tr><tr><td><b>Basic</b></td><td>32</td><td>2</td><td>1 GB</td><td>5 GB</td><td>Balanced choice for an active server, up to 32 players.<br><span class='ru'>Сбалансированный выбор для активного сервера, до 32 игроков.</span></td></tr><tr><td><b>Advanced</b></td><td>64</td><td>2</td><td>1 GB</td><td>5 GB</td><td>Maximum plan, up to 64 players.<br><span class='ru'>Максимальный тариф, до 64 игроков.</span></td></tr></table>
+<div class="kv"><div><b>Load profile</b> (panel egg): base RAM 300 MB, +6 MB/player; base CPU 60%, +5%/player; max players 64; disk base 2 GB</div>
+<div><b>Runtime:</b> native · single-thread critical: yes · <b>Ports:</b> 27960/udp · <b>Mods:</b> Maps, lua</div>
+<div><b>Eggs (pelican-eggs):</b> wolfenstein_enemy_territory/etlegacy</div>
+<div><b>Harbor images:</b> <code class="img ok">yolks:steamcmd_debian</code><code class="img ok">installers:debian</code></div>
+</div></div></details><details class="g" data-cat="Shooters" data-prio="C" data-text="zandronum (doom) zandronum multiplayer doom, co-op and deathmatch. harbor image games:zandronum exists.">
+<summary><span class="n">Zandronum (Doom)</span><span class="pill pC">C</span>
+<span class="m">32 pl. max tier</span><span class="m">from 1 GB · 1 vCPU</span>
+<span class="cf mid">Medium</span></summary>
+<div class="body">
+<p>Multiplayer Doom, co-op and deathmatch. Harbor image games:zandronum exists.<br><span class="ru">Мультиплеерный Doom, кооператив и дезматч. Образ games:zandronum уже есть в Harbor.</span></p>
+<table class="t"><tr><th>Tariff</th><th>Players</th><th>vCPU</th><th>RAM</th><th>Disk</th><th>Description (EN / RU)</th></tr><tr><td><b>Seed</b></td><td>8</td><td>1</td><td>1 GB</td><td>5 GB</td><td>Entry plan: a small group of friends, up to 8 players.<br><span class='ru'>Стартовый тариф: компания друзей, до 8 игроков.</span></td></tr><tr><td><b>Basic</b></td><td>16</td><td>2</td><td>1 GB</td><td>5 GB</td><td>Balanced choice for an active server, up to 16 players.<br><span class='ru'>Сбалансированный выбор для активного сервера, до 16 игроков.</span></td></tr><tr><td><b>Advanced</b></td><td>32</td><td>2</td><td>1 GB</td><td>5 GB</td><td>Maximum plan, up to 32 players.<br><span class='ru'>Максимальный тариф, до 32 игроков.</span></td></tr></table>
+<div class="kv"><div><b>Load profile</b> (panel egg): base RAM 250 MB, +8 MB/player; base CPU 60%, +5%/player; max players 32; disk base 2 GB</div>
+<div><b>Runtime:</b> native · single-thread critical: no · <b>Ports:</b> 10666/udp · <b>Mods:</b> WADs</div>
+<div><b>Eggs (pelican-eggs):</b> doom/zandronum</div>
+<div><b>Harbor images:</b> <code class="img ok">yolks:debian</code><code class="img ok">installers:alpine</code></div>
+</div></div></details><details class="g" data-cat="Shooters" data-prio="C" data-text="medal of honor: allied assault mohaa classic wwii fps. harbor image games:mohaa exists.">
+<summary><span class="n">Medal of Honor: Allied Assault</span><span class="pill pC">C</span>
+<span class="m">64 pl. max tier</span><span class="m">from 1 GB · 2 vCPU</span>
+<span class="cf mid">Medium</span></summary>
+<div class="body">
+<p>Classic WWII FPS. Harbor image games:mohaa exists.<br><span class="ru">Классический шутер про Вторую мировую. Образ games:mohaa уже есть в Harbor.</span></p>
+<table class="t"><tr><th>Tariff</th><th>Players</th><th>vCPU</th><th>RAM</th><th>Disk</th><th>Description (EN / RU)</th></tr><tr><td><b>Seed</b></td><td>16</td><td>2</td><td>1 GB</td><td>5 GB</td><td>Entry plan: a small group of friends, up to 16 players.<br><span class='ru'>Стартовый тариф: компания друзей, до 16 игроков.</span></td></tr><tr><td><b>Basic</b></td><td>32</td><td>2</td><td>1 GB</td><td>5 GB</td><td>Balanced choice for an active server, up to 32 players.<br><span class='ru'>Сбалансированный выбор для активного сервера, до 32 игроков.</span></td></tr><tr><td><b>Advanced</b></td><td>64</td><td>2</td><td>1 GB</td><td>5 GB</td><td>Maximum plan, up to 64 players.<br><span class='ru'>Максимальный тариф, до 64 игроков.</span></td></tr></table>
+<div class="kv"><div><b>Load profile</b> (panel egg): base RAM 200 MB, +4 MB/player; base CPU 60%, +5%/player; max players 64; disk base 2 GB</div>
+<div><b>Runtime:</b> native · single-thread critical: no · <b>Ports:</b> 12203/udp · <b>Mods:</b> Maps</div>
+<div><b>Eggs (pelican-eggs):</b> mohaa</div>
+<div><b>Harbor images:</b> <code class="img ok">games:mohaa</code><code class="img ok">installers:alpine</code></div>
+</div></div></details><details class="g" data-cat="Shooters" data-prio="A" data-text="scp: secret laboratory scpsl asymmetric horror: scps vs humans.">
+<summary><span class="n">SCP: Secret Laboratory</span><span class="pill pA">A</span>
+<span class="m">35 pl. max tier</span><span class="m">from 3 GB · 2 vCPU</span>
+<span class="cf mid">Medium</span></summary>
+<div class="body">
+<p>Asymmetric horror: SCPs vs humans.<br><span class="ru">Асимметричный хоррор: SCP против людей.</span></p>
+<table class="t"><tr><th>Tariff</th><th>Players</th><th>vCPU</th><th>RAM</th><th>Disk</th><th>Description (EN / RU)</th></tr><tr><td><b>Seed</b></td><td>10</td><td>2</td><td>3 GB</td><td>10 GB</td><td>Entry plan: a small group of friends, up to 10 players.<br><span class='ru'>Стартовый тариф: компания друзей, до 10 игроков.</span></td></tr><tr><td><b>Basic</b></td><td>20</td><td>2</td><td>3 GB</td><td>10 GB</td><td>Balanced choice for an active server, up to 20 players.<br><span class='ru'>Сбалансированный выбор для активного сервера, до 20 игроков.</span></td></tr><tr><td><b>Advanced</b></td><td>35</td><td>2</td><td>4 GB</td><td>10 GB</td><td>Maximum plan, up to 35 players.<br><span class='ru'>Максимальный тариф, до 35 игроков.</span></td></tr></table>
+<div class="kv"><div><b>Load profile</b> (panel egg): base RAM 1500 MB, +60 MB/player; base CPU 150%, +10%/player; max players 35; disk base 6 GB</div>
+<div><b>Runtime:</b> mono · single-thread critical: yes · <b>Ports:</b> 7777/udp · <b>Mods:</b> EXILED plugins</div>
+<div><b>Eggs (pelican-eggs):</b> scpsl/dedicated, scpsl/exiled</div>
+<div><b>Harbor images:</b> <code class="img ok">yolks:mono_latest</code><code class="img ok">installers:debian</code></div>
+</div></div></details><details class="g" data-cat="Shooters" data-prio="C" data-text="pavlov vr pavlov vr tactical shooter.">
+<summary><span class="n">Pavlov VR</span><span class="pill pC">C</span>
+<span class="m">24 pl. max tier</span><span class="m">from 4 GB · 2 vCPU</span>
+<span class="cf low">Low (estimate)</span></summary>
+<div class="body">
+<p>VR tactical shooter.<br><span class="ru">VR-тактический шутер.</span></p>
+<table class="t"><tr><th>Tariff</th><th>Players</th><th>vCPU</th><th>RAM</th><th>Disk</th><th>Description (EN / RU)</th></tr><tr><td><b>Seed</b></td><td>10</td><td>2</td><td>4 GB</td><td>20 GB</td><td>Entry plan: a small group of friends, up to 10 players.<br><span class='ru'>Стартовый тариф: компания друзей, до 10 игроков.</span></td></tr><tr><td><b>Basic</b></td><td>16</td><td>3</td><td>5 GB</td><td>25 GB</td><td>Balanced choice for an active server, up to 16 players.<br><span class='ru'>Сбалансированный выбор для активного сервера, до 16 игроков.</span></td></tr><tr><td><b>Advanced</b></td><td>24</td><td>3</td><td>6 GB</td><td>30 GB</td><td>Maximum plan, up to 24 players.<br><span class='ru'>Максимальный тариф, до 24 игроков.</span></td></tr></table>
+<div class="kv"><div><b>Load profile</b> (panel egg): base RAM 2500 MB, +100 MB/player; base CPU 150%, +10%/player; max players 24; disk base 20 GB</div>
+<div><b>Runtime:</b> native · single-thread critical: yes · <b>Ports:</b> 7777/udp, 8177/udp · <b>Mods:</b> Workshop maps</div>
+<div><b>Eggs (pelican-eggs):</b> pavlov_vr</div>
+<div><b>Harbor images:</b> <code class="img ok">yolks:steamcmd_ubuntu</code><code class="img ok">installers:debian</code></div>
+</div></div></details><details class="g" data-cat="Shooters" data-prio="C" data-text="ground branch groundbranch tactical swat-like shooter.">
+<summary><span class="n">Ground Branch</span><span class="pill pC">C</span>
+<span class="m">16 pl. max tier</span><span class="m">from 5 GB · 3 vCPU</span>
+<span class="cf low">Low (estimate)</span></summary>
+<div class="body">
+<p>Tactical SWAT-like shooter.<br><span class="ru">Тактический шутер в стиле SWAT.</span></p>
+<table class="t"><tr><th>Tariff</th><th>Players</th><th>vCPU</th><th>RAM</th><th>Disk</th><th>Description (EN / RU)</th></tr><tr><td><b>Seed</b></td><td>8</td><td>3</td><td>5 GB</td><td>20 GB</td><td>Entry plan: a small group of friends, up to 8 players.<br><span class='ru'>Стартовый тариф: компания друзей, до 8 игроков.</span></td></tr><tr><td><b>Basic</b></td><td>12</td><td>3</td><td>5 GB</td><td>25 GB</td><td>Balanced choice for an active server, up to 12 players.<br><span class='ru'>Сбалансированный выбор для активного сервера, до 12 игроков.</span></td></tr><tr><td><b>Advanced</b></td><td>16</td><td>3</td><td>6 GB</td><td>30 GB</td><td>Maximum plan, up to 16 players.<br><span class='ru'>Максимальный тариф, до 16 игроков.</span></td></tr></table>
+<div class="kv"><div><b>Load profile</b> (panel egg): base RAM 3000 MB, +120 MB/player; base CPU 150%, +15%/player; max players 16; disk base 20 GB</div>
+<div><b>Runtime:</b> wine · single-thread critical: yes · <b>Ports:</b> 7777/udp · <b>Mods:</b> —</div>
+<div><b>Eggs (pelican-eggs):</b> ground_branch</div>
+<div><b>Harbor images:</b> <code class="img ok">yolks:wine_staging</code><code class="img ok">installers:debian</code></div>
+</div></div></details><details class="g" data-cat="Shooters" data-prio="C" data-text="operation: harsh doorstop harshdoorstop free tactical shooter.">
+<summary><span class="n">Operation: Harsh Doorstop</span><span class="pill pC">C</span>
+<span class="m">32 pl. max tier</span><span class="m">from 6 GB · 3 vCPU</span>
+<span class="cf low">Low (estimate)</span></summary>
+<div class="body">
+<p>Free tactical shooter.<br><span class="ru">Бесплатный тактический шутер.</span></p>
+<table class="t"><tr><th>Tariff</th><th>Players</th><th>vCPU</th><th>RAM</th><th>Disk</th><th>Description (EN / RU)</th></tr><tr><td><b>Seed</b></td><td>16</td><td>3</td><td>6 GB</td><td>15 GB</td><td>Entry plan: a small group of friends, up to 16 players.<br><span class='ru'>Стартовый тариф: компания друзей, до 16 игроков.</span></td></tr><tr><td><b>Basic</b></td><td>24</td><td>4</td><td>7 GB</td><td>20 GB</td><td>Balanced choice for an active server, up to 24 players.<br><span class='ru'>Сбалансированный выбор для активного сервера, до 24 игроков.</span></td></tr><tr><td><b>Advanced</b></td><td>32</td><td>4</td><td>8 GB</td><td>25 GB</td><td>Maximum plan, up to 32 players.<br><span class='ru'>Максимальный тариф, до 32 игроков.</span></td></tr></table>
+<div class="kv"><div><b>Load profile</b> (panel egg): base RAM 3500 MB, +100 MB/player; base CPU 150%, +10%/player; max players 32; disk base 15 GB</div>
+<div><b>Runtime:</b> native · single-thread critical: yes · <b>Ports:</b> 7777/udp · <b>Mods:</b> —</div>
+<div><b>Eggs (pelican-eggs):</b> operation_harsh_doorstop</div>
+<div><b>Harbor images:</b> <code class="img ok">yolks:steamcmd_debian</code><code class="img ok">installers:debian</code></div>
+</div></div></details><details class="g" data-cat="Shooters" data-prio="C" data-text="battalion: legacy battalion tactical fps.">
+<summary><span class="n">BATTALION: Legacy</span><span class="pill pC">C</span>
+<span class="m">32 pl. max tier</span><span class="m">from 5 GB · 3 vCPU</span>
+<span class="cf low">Low (estimate)</span></summary>
+<div class="body">
+<p>Tactical FPS.<br><span class="ru">Тактический FPS.</span></p>
+<table class="t"><tr><th>Tariff</th><th>Players</th><th>vCPU</th><th>RAM</th><th>Disk</th><th>Description (EN / RU)</th></tr><tr><td><b>Seed</b></td><td>16</td><td>3</td><td>5 GB</td><td>20 GB</td><td>Entry plan: a small group of friends, up to 16 players.<br><span class='ru'>Стартовый тариф: компания друзей, до 16 игроков.</span></td></tr><tr><td><b>Basic</b></td><td>24</td><td>3</td><td>6 GB</td><td>25 GB</td><td>Balanced choice for an active server, up to 24 players.<br><span class='ru'>Сбалансированный выбор для активного сервера, до 24 игроков.</span></td></tr><tr><td><b>Advanced</b></td><td>32</td><td>4</td><td>7 GB</td><td>30 GB</td><td>Maximum plan, up to 32 players.<br><span class='ru'>Максимальный тариф, до 32 игроков.</span></td></tr></table>
+<div class="kv"><div><b>Load profile</b> (panel egg): base RAM 3000 MB, +100 MB/player; base CPU 150%, +10%/player; max players 32; disk base 20 GB</div>
+<div><b>Runtime:</b> native · single-thread critical: yes · <b>Ports:</b> 7777/udp · <b>Mods:</b> —</div>
+<div><b>Eggs (pelican-eggs):</b> battalion_legacy</div>
+<div><b>Harbor images:</b> <code class="img ok">yolks:steamcmd_debian</code><code class="img ok">installers:debian</code></div>
+</div></div></details><details class="g" data-cat="Shooters" data-prio="C" data-text="the front thefront survival shooter.">
+<summary><span class="n">The Front</span><span class="pill pC">C</span>
+<span class="m">50 pl. max tier</span><span class="m">from 9 GB · 4 vCPU</span>
+<span class="cf low">Low (estimate)</span></summary>
+<div class="body">
+<p>Survival shooter.<br><span class="ru">Шутер-выживание.</span></p>
+<table class="t"><tr><th>Tariff</th><th>Players</th><th>vCPU</th><th>RAM</th><th>Disk</th><th>Description (EN / RU)</th></tr><tr><td><b>Seed</b></td><td>16</td><td>4</td><td>9 GB</td><td>30 GB</td><td>Entry plan: a small group of friends, up to 16 players.<br><span class='ru'>Стартовый тариф: компания друзей, до 16 игроков.</span></td></tr><tr><td><b>Basic</b></td><td>32</td><td>5</td><td>10 GB</td><td>40 GB</td><td>Balanced choice for an active server, up to 32 players.<br><span class='ru'>Сбалансированный выбор для активного сервера, до 32 игроков.</span></td></tr><tr><td><b>Advanced</b></td><td>50</td><td>6</td><td>12 GB</td><td>45 GB</td><td>Maximum plan, up to 50 players.<br><span class='ru'>Максимальный тариф, до 50 игроков.</span></td></tr></table>
+<div class="kv"><div><b>Load profile</b> (panel egg): base RAM 6000 MB, +100 MB/player; base CPU 200%, +10%/player; max players 50; disk base 30 GB</div>
+<div><b>Runtime:</b> native · single-thread critical: yes · <b>Ports:</b> 7777/udp · <b>Mods:</b> —</div>
+<div><b>Eggs (pelican-eggs):</b> thefront</div>
+<div><b>Harbor images:</b> <code class="img ok">yolks:steamcmd_debian</code><code class="img ok">installers:debian</code></div>
+</div></div></details><details class="g" data-cat="Shooters" data-prio="C" data-text="banana shooter banana fast arcade fps.">
+<summary><span class="n">Banana Shooter</span><span class="pill pC">C</span>
+<span class="m">16 pl. max tier</span><span class="m">from 2 GB · 2 vCPU</span>
+<span class="cf low">Low (estimate)</span></summary>
+<div class="body">
+<p>Fast arcade FPS.<br><span class="ru">Быстрый аркадный FPS.</span></p>
+<table class="t"><tr><th>Tariff</th><th>Players</th><th>vCPU</th><th>RAM</th><th>Disk</th><th>Description (EN / RU)</th></tr><tr><td><b>Seed</b></td><td>8</td><td>2</td><td>2 GB</td><td>5 GB</td><td>Entry plan: a small group of friends, up to 8 players.<br><span class='ru'>Стартовый тариф: компания друзей, до 8 игроков.</span></td></tr><tr><td><b>Basic</b></td><td>12</td><td>2</td><td>2 GB</td><td>5 GB</td><td>Balanced choice for an active server, up to 12 players.<br><span class='ru'>Сбалансированный выбор для активного сервера, до 12 игроков.</span></td></tr><tr><td><b>Advanced</b></td><td>16</td><td>2</td><td>2 GB</td><td>5 GB</td><td>Maximum plan, up to 16 players.<br><span class='ru'>Максимальный тариф, до 16 игроков.</span></td></tr></table>
+<div class="kv"><div><b>Load profile</b> (panel egg): base RAM 800 MB, +40 MB/player; base CPU 100%, +5%/player; max players 16; disk base 3 GB</div>
+<div><b>Runtime:</b> native · single-thread critical: yes · <b>Ports:</b> 7777/udp · <b>Mods:</b> —</div>
+<div><b>Eggs (pelican-eggs):</b> banana_shooter</div>
+<div><b>Harbor images:</b> <code class="img ok">yolks:steamcmd_debian</code><code class="img ok">installers:debian</code></div>
+</div></div></details><details class="g" data-cat="Shooters" data-prio="C" data-text="cs2d cs2d 2d counter-strike lookalike.">
+<summary><span class="n">CS2D</span><span class="pill pC">C</span>
+<span class="m">32 pl. max tier</span><span class="m">from 1 GB · 1 vCPU</span>
+<span class="cf mid">Medium</span></summary>
+<div class="body">
+<p>2D Counter-Strike lookalike.<br><span class="ru">2D-аналог Counter-Strike.</span></p>
+<table class="t"><tr><th>Tariff</th><th>Players</th><th>vCPU</th><th>RAM</th><th>Disk</th><th>Description (EN / RU)</th></tr><tr><td><b>Seed</b></td><td>8</td><td>1</td><td>1 GB</td><td>5 GB</td><td>Entry plan: a small group of friends, up to 8 players.<br><span class='ru'>Стартовый тариф: компания друзей, до 8 игроков.</span></td></tr><tr><td><b>Basic</b></td><td>16</td><td>1</td><td>1 GB</td><td>5 GB</td><td>Balanced choice for an active server, up to 16 players.<br><span class='ru'>Сбалансированный выбор для активного сервера, до 16 игроков.</span></td></tr><tr><td><b>Advanced</b></td><td>32</td><td>2</td><td>1 GB</td><td>5 GB</td><td>Maximum plan, up to 32 players.<br><span class='ru'>Максимальный тариф, до 32 игроков.</span></td></tr></table>
+<div class="kv"><div><b>Load profile</b> (panel egg): base RAM 150 MB, +2 MB/player; base CPU 50%, +3%/player; max players 32; disk base 1 GB</div>
+<div><b>Runtime:</b> native · single-thread critical: no · <b>Ports:</b> 36963/udp · <b>Mods:</b> Lua</div>
+<div><b>Eggs (pelican-eggs):</b> cs2d</div>
+<div><b>Harbor images:</b> <code class="img ok">games:source</code><code class="img ok">installers:debian</code></div>
+</div></div></details><details class="g" data-cat="Shooters" data-prio="C" data-text="iosoccer iosoccer multiplayer football.">
+<summary><span class="n">IOSoccer</span><span class="pill pC">C</span>
+<span class="m">24 pl. max tier</span><span class="m">from 1 GB · 2 vCPU</span>
+<span class="cf low">Low (estimate)</span></summary>
+<div class="body">
+<p>Multiplayer football.<br><span class="ru">Мультиплеерный футбол.</span></p>
+<table class="t"><tr><th>Tariff</th><th>Players</th><th>vCPU</th><th>RAM</th><th>Disk</th><th>Description (EN / RU)</th></tr><tr><td><b>Seed</b></td><td>6</td><td>2</td><td>1 GB</td><td>5 GB</td><td>Entry plan: a small group of friends, up to 6 players.<br><span class='ru'>Стартовый тариф: компания друзей, до 6 игроков.</span></td></tr><tr><td><b>Basic</b></td><td>12</td><td>2</td><td>1 GB</td><td>10 GB</td><td>Balanced choice for an active server, up to 12 players.<br><span class='ru'>Сбалансированный выбор для активного сервера, до 12 игроков.</span></td></tr><tr><td><b>Advanced</b></td><td>24</td><td>2</td><td>2 GB</td><td>10 GB</td><td>Maximum plan, up to 24 players.<br><span class='ru'>Максимальный тариф, до 24 игроков.</span></td></tr></table>
+<div class="kv"><div><b>Load profile</b> (panel egg): base RAM 600 MB, +20 MB/player; base CPU 100%, +5%/player; max players 24; disk base 5 GB</div>
+<div><b>Runtime:</b> native · single-thread critical: yes · <b>Ports:</b> 27015/udp · <b>Mods:</b> —</div>
+<div><b>Eggs (pelican-eggs):</b> iosoccer</div>
+<div><b>Harbor images:</b> <code class="img ok">yolks:steamcmd_debian</code><code class="img ok">installers:debian</code></div>
+</div></div></details><details class="g" data-cat="Shooters" data-prio="B" data-text="mount &amp; blade ii: bannerlord bannerlord medieval battles with up to 120 players.">
+<summary><span class="n">Mount &amp; Blade II: Bannerlord</span><span class="pill pB">B</span>
+<span class="m">120 pl. max tier</span><span class="m">from 4 GB · 2 vCPU</span>
+<span class="cf low">Low (estimate)</span></summary>
+<div class="body">
+<p>Medieval battles with up to 120 players.<br><span class="ru">Средневековые битвы до 120 игроков.</span></p>
+<table class="t"><tr><th>Tariff</th><th>Players</th><th>vCPU</th><th>RAM</th><th>Disk</th><th>Description (EN / RU)</th></tr><tr><td><b>Seed</b></td><td>32</td><td>2</td><td>4 GB</td><td>15 GB</td><td>Entry plan: a small group of friends, up to 32 players.<br><span class='ru'>Стартовый тариф: компания друзей, до 32 игроков.</span></td></tr><tr><td><b>Basic</b></td><td>64</td><td>3</td><td>5 GB</td><td>20 GB</td><td>Balanced choice for an active server, up to 64 players.<br><span class='ru'>Сбалансированный выбор для активного сервера, до 64 игроков.</span></td></tr><tr><td><b>Advanced</b></td><td>120</td><td>3</td><td>6 GB</td><td>25 GB</td><td>Maximum plan, up to 120 players.<br><span class='ru'>Максимальный тариф, до 120 игроков.</span></td></tr></table>
+<div class="kv"><div><b>Load profile</b> (panel egg): base RAM 2500 MB, +20 MB/player; base CPU 200%, +5%/player; max players 120; disk base 15 GB</div>
+<div><b>Runtime:</b> wine · single-thread critical: yes · <b>Ports:</b> 7210/udp · <b>Mods:</b> Modules</div>
+<div><b>Eggs (pelican-eggs):</b> mount_blade_II_bannerlord</div>
+<div><b>Harbor images:</b> <code class="img ok">yolks:wine_latest</code><code class="img ok">installers:debian</code></div>
+</div></div></details><h3 class="cat">Racing &amp; Sim <span>6</span></h3><details class="g" data-cat="Racing &amp; Sim" data-prio="A" data-text="beamng: beammp beammp beamng.drive multiplayer.">
+<summary><span class="n">BeamNG: BeamMP</span><span class="pill pA">A</span>
+<span class="m">40 pl. max tier</span><span class="m">from 1 GB · 2 vCPU</span>
+<span class="cf mid">Medium</span></summary>
+<div class="body">
+<p>BeamNG.drive multiplayer.<br><span class="ru">Мультиплеер для BeamNG.drive.</span></p>
+<table class="t"><tr><th>Tariff</th><th>Players</th><th>vCPU</th><th>RAM</th><th>Disk</th><th>Description (EN / RU)</th></tr><tr><td><b>Seed</b></td><td>10</td><td>2</td><td>1 GB</td><td>15 GB</td><td>Entry plan: a small group of friends, up to 10 players.<br><span class='ru'>Стартовый тариф: компания друзей, до 10 игроков.</span></td></tr><tr><td><b>Basic</b></td><td>20</td><td>2</td><td>2 GB</td><td>20 GB</td><td>Balanced choice for an active server, up to 20 players.<br><span class='ru'>Сбалансированный выбор для активного сервера, до 20 игроков.</span></td></tr><tr><td><b>Advanced</b></td><td>40</td><td>2</td><td>3 GB</td><td>25 GB</td><td>Maximum plan, up to 40 players.<br><span class='ru'>Максимальный тариф, до 40 игроков.</span></td></tr></table>
+<div class="kv"><div><b>Load profile</b> (panel egg): base RAM 500 MB, +40 MB/player; base CPU 100%, +10%/player; max players 40; disk base 15 GB</div>
+<div><b>Runtime:</b> native · single-thread critical: yes · <b>Ports:</b> 30814/tcp+udp · <b>Mods:</b> Resources, mods</div>
+<div><b>Eggs (pelican-eggs):</b> beamng/beammp</div>
+<div><b>Harbor images:</b> <code class="img ok">yolks:debian</code><code class="img ok">installers:debian</code></div>
+</div></div></details><details class="g" data-cat="Racing &amp; Sim" data-prio="B" data-text="wreckfest wreckfest destruction derby racing.">
+<summary><span class="n">Wreckfest</span><span class="pill pB">B</span>
+<span class="m">24 pl. max tier</span><span class="m">from 2 GB · 2 vCPU</span>
+<span class="cf low">Low (estimate)</span></summary>
+<div class="body">
+<p>Destruction derby racing.<br><span class="ru">Гонки с разрушениями.</span></p>
+<table class="t"><tr><th>Tariff</th><th>Players</th><th>vCPU</th><th>RAM</th><th>Disk</th><th>Description (EN / RU)</th></tr><tr><td><b>Seed</b></td><td>8</td><td>2</td><td>2 GB</td><td>10 GB</td><td>Entry plan: a small group of friends, up to 8 players.<br><span class='ru'>Стартовый тариф: компания друзей, до 8 игроков.</span></td></tr><tr><td><b>Basic</b></td><td>16</td><td>2</td><td>3 GB</td><td>15 GB</td><td>Balanced choice for an active server, up to 16 players.<br><span class='ru'>Сбалансированный выбор для активного сервера, до 16 игроков.</span></td></tr><tr><td><b>Advanced</b></td><td>24</td><td>2</td><td>4 GB</td><td>15 GB</td><td>Maximum plan, up to 24 players.<br><span class='ru'>Максимальный тариф, до 24 игроков.</span></td></tr></table>
+<div class="kv"><div><b>Load profile</b> (panel egg): base RAM 1200 MB, +80 MB/player; base CPU 150%, +15%/player; max players 24; disk base 10 GB</div>
+<div><b>Runtime:</b> wine · single-thread critical: yes · <b>Ports:</b> 33540/udp · <b>Mods:</b> Workshop</div>
+<div><b>Eggs (pelican-eggs):</b> wreckfest</div>
+<div><b>Harbor images:</b> <code class="img ok">yolks:wine_latest</code><code class="img ok">installers:debian</code></div>
+</div></div></details><details class="g" data-cat="Racing &amp; Sim" data-prio="C" data-text="wreckfest 2 wreckfest2 destruction derby racing, new generation.">
+<summary><span class="n">Wreckfest 2</span><span class="pill pC">C</span>
+<span class="m">24 pl. max tier</span><span class="m">from 4 GB · 2 vCPU</span>
+<span class="cf low">Low (estimate)</span></summary>
+<div class="body">
+<p>Destruction derby racing, new generation.<br><span class="ru">Гонки с разрушениями, новое поколение.</span></p>
+<table class="t"><tr><th>Tariff</th><th>Players</th><th>vCPU</th><th>RAM</th><th>Disk</th><th>Description (EN / RU)</th></tr><tr><td><b>Seed</b></td><td>8</td><td>2</td><td>4 GB</td><td>15 GB</td><td>Entry plan: a small group of friends, up to 8 players.<br><span class='ru'>Стартовый тариф: компания друзей, до 8 игроков.</span></td></tr><tr><td><b>Basic</b></td><td>16</td><td>2</td><td>4 GB</td><td>20 GB</td><td>Balanced choice for an active server, up to 16 players.<br><span class='ru'>Сбалансированный выбор для активного сервера, до 16 игроков.</span></td></tr><tr><td><b>Advanced</b></td><td>24</td><td>3</td><td>5 GB</td><td>25 GB</td><td>Maximum plan, up to 24 players.<br><span class='ru'>Максимальный тариф, до 24 игроков.</span></td></tr></table>
+<div class="kv"><div><b>Load profile</b> (panel egg): base RAM 2000 MB, +100 MB/player; base CPU 150%, +15%/player; max players 24; disk base 15 GB</div>
+<div><b>Runtime:</b> wine · single-thread critical: yes · <b>Ports:</b> 7777/udp · <b>Mods:</b> —</div>
+<div><b>Eggs (pelican-eggs):</b> wreckfest_2</div>
+<div><b>Harbor images:</b> <code class="img ok">yolks:wine_latest</code><code class="img ok">installers:debian</code></div>
+</div></div></details><details class="g" data-cat="Racing &amp; Sim" data-prio="B" data-text="ets2 / ats convoy trucks euro truck simulator 2 / american truck simulator convoy servers.">
+<summary><span class="n">ETS2 / ATS Convoy</span><span class="pill pB">B</span>
+<span class="m">8 pl. max tier</span><span class="m">from 1 GB · 2 vCPU</span>
+<span class="cf mid">Medium</span></summary>
+<div class="body">
+<p>Euro Truck Simulator 2 / American Truck Simulator convoy servers.<br><span class="ru">Конвой-серверы для Euro Truck Simulator 2 и American Truck Simulator.</span></p>
+<table class="t"><tr><th>Tariff</th><th>Players</th><th>vCPU</th><th>RAM</th><th>Disk</th><th>Description (EN / RU)</th></tr><tr><td><b>Seed</b></td><td>2</td><td>2</td><td>1 GB</td><td>10 GB</td><td>Entry plan: a small group of friends, up to 2 players.<br><span class='ru'>Стартовый тариф: компания друзей, до 2 игроков.</span></td></tr><tr><td><b>Basic</b></td><td>4</td><td>2</td><td>1 GB</td><td>10 GB</td><td>Balanced choice for an active server, up to 4 players.<br><span class='ru'>Сбалансированный выбор для активного сервера, до 4 игроков.</span></td></tr><tr><td><b>Advanced</b></td><td>8</td><td>2</td><td>2 GB</td><td>10 GB</td><td>Maximum plan, up to 8 players.<br><span class='ru'>Максимальный тариф, до 8 игроков.</span></td></tr></table>
+<div class="kv"><div><b>Load profile</b> (panel egg): base RAM 600 MB, +60 MB/player; base CPU 100%, +10%/player; max players 8; disk base 6 GB</div>
+<div><b>Runtime:</b> native · single-thread critical: yes · <b>Ports:</b> 27015/udp, 27016/udp · <b>Mods:</b> Mods</div>
+<div><b>Eggs (pelican-eggs):</b> truck-simulator/american-truck-simulator, truck-simulator/euro-truck-simulator2</div>
+<div><b>Harbor images:</b> <code class="img ok">yolks:steamcmd_debian</code><code class="img ok">installers:debian</code></div>
+</div></div></details><details class="g" data-cat="Racing &amp; Sim" data-prio="B" data-text="trackmania (2020) trackmania racing with custom tracks and plugins.">
+<summary><span class="n">Trackmania (2020)</span><span class="pill pB">B</span>
+<span class="m">100 pl. max tier</span><span class="m">from 2 GB · 2 vCPU</span>
+<span class="cf mid">Medium</span></summary>
+<div class="body">
+<p>Racing with custom tracks and plugins.<br><span class="ru">Гонки с кастомными трассами и плагинами.</span></p>
+<table class="t"><tr><th>Tariff</th><th>Players</th><th>vCPU</th><th>RAM</th><th>Disk</th><th>Description (EN / RU)</th></tr><tr><td><b>Seed</b></td><td>20</td><td>2</td><td>2 GB</td><td>5 GB</td><td>Entry plan: a small group of friends, up to 20 players.<br><span class='ru'>Стартовый тариф: компания друзей, до 20 игроков.</span></td></tr><tr><td><b>Basic</b></td><td>50</td><td>2</td><td>2 GB</td><td>5 GB</td><td>Balanced choice for an active server, up to 50 players.<br><span class='ru'>Сбалансированный выбор для активного сервера, до 50 игроков.</span></td></tr><tr><td><b>Advanced</b></td><td>100</td><td>2</td><td>2 GB</td><td>5 GB</td><td>Maximum plan, up to 100 players.<br><span class='ru'>Максимальный тариф, до 100 игроков.</span></td></tr></table>
+<div class="kv"><div><b>Load profile</b> (panel egg): base RAM 800 MB, +10 MB/player; base CPU 100%, +3%/player; max players 100; disk base 3 GB</div>
+<div><b>Runtime:</b> native · single-thread critical: yes · <b>Ports:</b> 2350/udp+tcp · <b>Mods:</b> Plugins</div>
+<div><b>Eggs (pelican-eggs):</b> trackmania2020</div>
+<div><b>Harbor images:</b> <code class="img ok">yolks:debian</code><code class="img ok">installers:debian</code></div>
+</div></div></details><details class="g" data-cat="Racing &amp; Sim" data-prio="C" data-text="stormworks stormworks vehicle building and rescue sim.">
+<summary><span class="n">Stormworks</span><span class="pill pC">C</span>
+<span class="m">16 pl. max tier</span><span class="m">from 2 GB · 2 vCPU</span>
+<span class="cf low">Low (estimate)</span></summary>
+<div class="body">
+<p>Vehicle building and rescue sim.<br><span class="ru">Симулятор строительства техники и спасательных операций.</span></p>
+<table class="t"><tr><th>Tariff</th><th>Players</th><th>vCPU</th><th>RAM</th><th>Disk</th><th>Description (EN / RU)</th></tr><tr><td><b>Seed</b></td><td>4</td><td>2</td><td>2 GB</td><td>5 GB</td><td>Entry plan: a small group of friends, up to 4 players.<br><span class='ru'>Стартовый тариф: компания друзей, до 4 игроков.</span></td></tr><tr><td><b>Basic</b></td><td>8</td><td>2</td><td>2 GB</td><td>5 GB</td><td>Balanced choice for an active server, up to 8 players.<br><span class='ru'>Сбалансированный выбор для активного сервера, до 8 игроков.</span></td></tr><tr><td><b>Advanced</b></td><td>16</td><td>2</td><td>2 GB</td><td>5 GB</td><td>Maximum plan, up to 16 players.<br><span class='ru'>Максимальный тариф, до 16 игроков.</span></td></tr></table>
+<div class="kv"><div><b>Load profile</b> (panel egg): base RAM 800 MB, +40 MB/player; base CPU 100%, +10%/player; max players 16; disk base 3 GB</div>
+<div><b>Runtime:</b> wine · single-thread critical: yes · <b>Ports:</b> 25564/udp · <b>Mods:</b> —</div>
+<div><b>Eggs (pelican-eggs):</b> stormworks</div>
+<div><b>Harbor images:</b> <code class="img ok">yolks:wine_staging</code><code class="img ok">installers:debian</code></div>
+</div></div></details><h3 class="cat">Strategy &amp; Arcade <span>6</span></h3><details class="g" data-cat="Strategy &amp; Arcade" data-prio="C" data-text="openttd openttd open transport tycoon.">
+<summary><span class="n">OpenTTD</span><span class="pill pC">C</span>
+<span class="m">50 pl. max tier</span><span class="m">from 1 GB · 2 vCPU</span>
+<span class="cf mid">Medium</span></summary>
+<div class="body">
+<p>Open transport tycoon.<br><span class="ru">Открытый транспортный тайкун.</span></p>
+<table class="t"><tr><th>Tariff</th><th>Players</th><th>vCPU</th><th>RAM</th><th>Disk</th><th>Description (EN / RU)</th></tr><tr><td><b>Seed</b></td><td>10</td><td>2</td><td>1 GB</td><td>5 GB</td><td>Entry plan: a small group of friends, up to 10 players.<br><span class='ru'>Стартовый тариф: компания друзей, до 10 игроков.</span></td></tr><tr><td><b>Basic</b></td><td>25</td><td>2</td><td>1 GB</td><td>5 GB</td><td>Balanced choice for an active server, up to 25 players.<br><span class='ru'>Сбалансированный выбор для активного сервера, до 25 игроков.</span></td></tr><tr><td><b>Advanced</b></td><td>50</td><td>2</td><td>1 GB</td><td>5 GB</td><td>Maximum plan, up to 50 players.<br><span class='ru'>Максимальный тариф, до 50 игроков.</span></td></tr></table>
+<div class="kv"><div><b>Load profile</b> (panel egg): base RAM 250 MB, +10 MB/player; base CPU 60%, +5%/player; max players 255; disk base 1 GB</div>
+<div><b>Runtime:</b> native · single-thread critical: no · <b>Ports:</b> 3979/tcp+udp · <b>Mods:</b> NewGRF</div>
+<div><b>Eggs (pelican-eggs):</b> openttd</div>
+<div><b>Harbor images:</b> <code class="img ok">yolks:debian</code><code class="img miss">alpine:latest</code></div>
+<div class="note"><b>Note:</b> Egg uses alpine:latest for the installer (public Docker image).</div></div></div></details><details class="g" data-cat="Strategy &amp; Arcade" data-prio="C" data-text="openra openra red alert / c&amp;c / dune 2000 rts.">
+<summary><span class="n">OpenRA</span><span class="pill pC">C</span>
+<span class="m">32 pl. max tier</span><span class="m">from 1 GB · 2 vCPU</span>
+<span class="cf mid">Medium</span></summary>
+<div class="body">
+<p>Red Alert / C&amp;C / Dune 2000 RTS.<br><span class="ru">RTS по Red Alert / C&amp;C / Dune 2000.</span></p>
+<table class="t"><tr><th>Tariff</th><th>Players</th><th>vCPU</th><th>RAM</th><th>Disk</th><th>Description (EN / RU)</th></tr><tr><td><b>Seed</b></td><td>8</td><td>2</td><td>1 GB</td><td>5 GB</td><td>Entry plan: a small group of friends, up to 8 players.<br><span class='ru'>Стартовый тариф: компания друзей, до 8 игроков.</span></td></tr><tr><td><b>Basic</b></td><td>16</td><td>2</td><td>1 GB</td><td>5 GB</td><td>Balanced choice for an active server, up to 16 players.<br><span class='ru'>Сбалансированный выбор для активного сервера, до 16 игроков.</span></td></tr><tr><td><b>Advanced</b></td><td>32</td><td>2</td><td>1 GB</td><td>5 GB</td><td>Maximum plan, up to 32 players.<br><span class='ru'>Максимальный тариф, до 32 игроков.</span></td></tr></table>
+<div class="kv"><div><b>Load profile</b> (panel egg): base RAM 300 MB, +15 MB/player; base CPU 80%, +5%/player; max players 32; disk base 2 GB</div>
+<div><b>Runtime:</b> mono · single-thread critical: no · <b>Ports:</b> 1234/tcp · <b>Mods:</b> Maps</div>
+<div><b>Eggs (pelican-eggs):</b> openra/openra_dune2000, openra/openra_red_alert, openra/openra_tiberian_dawn</div>
+<div><b>Harbor images:</b> <code class="img ok">yolks:mono_latest</code><code class="img ok">installers:debian</code></div>
+</div></div></details><details class="g" data-cat="Strategy &amp; Arcade" data-prio="B" data-text="teeworlds / ddnet / ddrace teeworlds cute multiplayer platformer shooter with huge ddrace community.">
+<summary><span class="n">Teeworlds / DDNet / DDRace</span><span class="pill pB">B</span>
+<span class="m">64 pl. max tier</span><span class="m">from 1 GB · 1 vCPU</span>
+<span class="cf ok">High</span></summary>
+<div class="body">
+<p>Cute multiplayer platformer shooter with huge DDRace community.<br><span class="ru">Милый мультиплеерный платформер-шутер с огромным DDRace-сообществом.</span></p>
+<table class="t"><tr><th>Tariff</th><th>Players</th><th>vCPU</th><th>RAM</th><th>Disk</th><th>Description (EN / RU)</th></tr><tr><td><b>Seed</b></td><td>16</td><td>1</td><td>1 GB</td><td>5 GB</td><td>Entry plan: a small group of friends, up to 16 players.<br><span class='ru'>Стартовый тариф: компания друзей, до 16 игроков.</span></td></tr><tr><td><b>Basic</b></td><td>32</td><td>2</td><td>1 GB</td><td>5 GB</td><td>Balanced choice for an active server, up to 32 players.<br><span class='ru'>Сбалансированный выбор для активного сервера, до 32 игроков.</span></td></tr><tr><td><b>Advanced</b></td><td>64</td><td>2</td><td>1 GB</td><td>5 GB</td><td>Maximum plan, up to 64 players.<br><span class='ru'>Максимальный тариф, до 64 игроков.</span></td></tr></table>
+<div class="kv"><div><b>Load profile</b> (panel egg): base RAM 100 MB, +2 MB/player; base CPU 40%, +3%/player; max players 64; disk base 1 GB</div>
+<div><b>Runtime:</b> native · single-thread critical: no · <b>Ports:</b> 8303/udp · <b>Mods:</b> Maps</div>
+<div><b>Eggs (pelican-eggs):</b> ddnet, ddracenetwork, teeworlds</div>
+<div><b>Harbor images:</b> <code class="img ok">yolks:steamcmd_debian</code><code class="img ok">installers:debian</code><code class="img ok">yolks:debian</code></div>
+</div></div></details><details class="g" data-cat="Strategy &amp; Arcade" data-prio="C" data-text="soldat soldat 2d deathmatch shooter.">
+<summary><span class="n">Soldat</span><span class="pill pC">C</span>
+<span class="m">32 pl. max tier</span><span class="m">from 1 GB · 1 vCPU</span>
+<span class="cf mid">Medium</span></summary>
+<div class="body">
+<p>2D deathmatch shooter.<br><span class="ru">2D-шутер в формате дезматча.</span></p>
+<table class="t"><tr><th>Tariff</th><th>Players</th><th>vCPU</th><th>RAM</th><th>Disk</th><th>Description (EN / RU)</th></tr><tr><td><b>Seed</b></td><td>8</td><td>1</td><td>1 GB</td><td>5 GB</td><td>Entry plan: a small group of friends, up to 8 players.<br><span class='ru'>Стартовый тариф: компания друзей, до 8 игроков.</span></td></tr><tr><td><b>Basic</b></td><td>16</td><td>1</td><td>1 GB</td><td>5 GB</td><td>Balanced choice for an active server, up to 16 players.<br><span class='ru'>Сбалансированный выбор для активного сервера, до 16 игроков.</span></td></tr><tr><td><b>Advanced</b></td><td>32</td><td>2</td><td>1 GB</td><td>5 GB</td><td>Maximum plan, up to 32 players.<br><span class='ru'>Максимальный тариф, до 32 игроков.</span></td></tr></table>
+<div class="kv"><div><b>Load profile</b> (panel egg): base RAM 150 MB, +3 MB/player; base CPU 40%, +3%/player; max players 32; disk base 1 GB</div>
+<div><b>Runtime:</b> native · single-thread critical: no · <b>Ports:</b> 23073/udp · <b>Mods:</b> Maps</div>
+<div><b>Eggs (pelican-eggs):</b> soldat</div>
+<div><b>Harbor images:</b> <code class="img ok">yolks:steamcmd_debian</code><code class="img ok">installers:debian</code></div>
+</div></div></details><details class="g" data-cat="Strategy &amp; Arcade" data-prio="B" data-text="luanti (minetest) minetest open voxel engine with thousands of mods. harbor image games:minetest exists.">
+<summary><span class="n">Luanti (Minetest)</span><span class="pill pB">B</span>
+<span class="m">50 pl. max tier</span><span class="m">from 1 GB · 2 vCPU</span>
+<span class="cf mid">Medium</span></summary>
+<div class="body">
+<p>Open voxel engine with thousands of mods. Harbor image games:minetest exists.<br><span class="ru">Открытый воксельный движок с тысячами модов. Образ games:minetest уже есть в Harbor.</span></p>
+<table class="t"><tr><th>Tariff</th><th>Players</th><th>vCPU</th><th>RAM</th><th>Disk</th><th>Description (EN / RU)</th></tr><tr><td><b>Seed</b></td><td>10</td><td>2</td><td>1 GB</td><td>5 GB</td><td>Entry plan: a small group of friends, up to 10 players.<br><span class='ru'>Стартовый тариф: компания друзей, до 10 игроков.</span></td></tr><tr><td><b>Basic</b></td><td>25</td><td>2</td><td>1 GB</td><td>5 GB</td><td>Balanced choice for an active server, up to 25 players.<br><span class='ru'>Сбалансированный выбор для активного сервера, до 25 игроков.</span></td></tr><tr><td><b>Advanced</b></td><td>50</td><td>2</td><td>2 GB</td><td>5 GB</td><td>Maximum plan, up to 50 players.<br><span class='ru'>Максимальный тариф, до 50 игроков.</span></td></tr></table>
+<div class="kv"><div><b>Load profile</b> (panel egg): base RAM 300 MB, +20 MB/player; base CPU 80%, +5%/player; max players 50; disk base 3 GB</div>
+<div><b>Runtime:</b> native · single-thread critical: no · <b>Ports:</b> 30000/udp · <b>Mods:</b> Mods</div>
+<div><b>Eggs (pelican-eggs):</b> minetest</div>
+<div><b>Harbor images:</b> <code class="img ok">games:minetest</code><code class="img ok">installers:debian</code></div>
+</div></div></details><details class="g" data-cat="Strategy &amp; Arcade" data-prio="C" data-text="the battle for wesnoth wesnoth turn-based fantasy strategy. harbor image exists.">
+<summary><span class="n">The Battle for Wesnoth</span><span class="pill pC">C</span>
+<span class="m">8 pl. max tier</span><span class="m">from 1 GB · 1 vCPU</span>
+<span class="cf mid">Medium</span></summary>
+<div class="body">
+<p>Turn-based fantasy strategy. Harbor image exists.<br><span class="ru">Пошаговая фэнтези-стратегия. Образ уже есть в Harbor.</span></p>
+<table class="t"><tr><th>Tariff</th><th>Players</th><th>vCPU</th><th>RAM</th><th>Disk</th><th>Description (EN / RU)</th></tr><tr><td><b>Seed</b></td><td>2</td><td>1</td><td>1 GB</td><td>5 GB</td><td>Entry plan: a small group of friends, up to 2 players.<br><span class='ru'>Стартовый тариф: компания друзей, до 2 игроков.</span></td></tr><tr><td><b>Basic</b></td><td>4</td><td>1</td><td>1 GB</td><td>5 GB</td><td>Balanced choice for an active server, up to 4 players.<br><span class='ru'>Сбалансированный выбор для активного сервера, до 4 игроков.</span></td></tr><tr><td><b>Advanced</b></td><td>8</td><td>1</td><td>1 GB</td><td>5 GB</td><td>Maximum plan, up to 8 players.<br><span class='ru'>Максимальный тариф, до 8 игроков.</span></td></tr></table>
+<div class="kv"><div><b>Load profile</b> (panel egg): base RAM 150 MB, +10 MB/player; base CPU 40%, +3%/player; max players 8; disk base 1 GB</div>
+<div><b>Runtime:</b> native · single-thread critical: no · <b>Ports:</b> 15000/tcp · <b>Mods:</b> Add-ons</div>
+<div><b>Eggs (pelican-eggs):</b> thebattleforwesnoth</div>
+<div><b>Harbor images:</b> <code class="img ok">games:thebattleforwesnoth</code><code class="img ok">installers:debian</code></div>
+</div></div></details>
+
+<h2 id="images">Docker images missing in Harbor</h2>
+<div class="card"><table><tr><th>Add to Harbor</th><th>Source</th><th>Needed by</th></tr><tr><td><code>mygamehost/installers:java_11</code></td><td><code>ghcr.io/pelican-eggs/installers:java_11</code></td><td>Minecraft: Fabric</td></tr><tr><td><code>mygamehost/installers:java_17</code></td><td><code>ghcr.io/pelican-eggs/installers:java_17</code></td><td>Minecraft: Modrinth modpack</td></tr><tr><td><code>mygamehost/installers:java_21</code></td><td><code>ghcr.io/pelican-eggs/installers:java_21</code></td><td>Minecraft: FTB modpacks, Minecraft: Quilt</td></tr><tr><td><code>mygamehost/installers:java_8</code></td><td><code>ghcr.io/pelican-eggs/installers:java_8</code></td><td>Minecraft: CurseForge modpack, Minecraft: FTB modpacks</td></tr></table></div>
+<h3>Swap inside the egg (do not add)</h3><div class="card"><table><tr><th>Image in egg</th><th>Used by</th><th>What to do</th></tr><tr><td><code>yolks:box64</code></td><td>Factorio, Minecraft: Vanilla Bedrock</td><td>ARM64-only variant of the egg (Factorio ARM64, Bedrock ARM64). No ARM nodes: import the amd64 egg variant instead.</td></tr><tr><td><code>eclipse-temurin:16-jdk-focal</code></td><td>StarMade</td><td>StarMade egg: replace with harbor yolks:java_16 (exists).</td></tr><tr><td><code>alpine:latest</code></td><td>OpenTTD</td><td>OpenTTD egg installer: replace with harbor installers:alpine (exists).</td></tr></table></div>
+<p class="sub">Everything else the selected eggs use is already in Harbor (see images-to-add.md). Existing game images such as games:hytale, games:valheim, games:minetest, games:zandronum, games:mohaa, games:thebattleforwesnoth are reused.</p>
+
+<h2 id="mc">Minecraft cores (use existing Minecraft tariffs, no new plans)</h2>
+<div class="card"><table><tr><th>Core</th><th>What it is</th><th>Egg</th><th>Images</th></tr><tr><td><b>Purpur</b></td><td>Paper fork with many gameplay options</td><td><code>java/purpur</code></td><td><code class="img ok">yolks:java_11</code> <code class="img ok">yolks:java_16</code> <code class="img ok">yolks:java_17</code> <code class="img ok">yolks:java_21</code> <code class="img ok">yolks:java_25</code> <code class="img ok">yolks:java_8</code> <code class="img ok">installers:alpine</code></td></tr><tr><td><b>Folia</b></td><td>Multi-threaded Paper fork, big servers</td><td><code>java/folia</code></td><td><code class="img ok">yolks:java_11</code> <code class="img ok">yolks:java_16</code> <code class="img ok">yolks:java_17</code> <code class="img ok">yolks:java_18</code> <code class="img ok">yolks:java_21</code> <code class="img ok">yolks:java_25</code> <code class="img ok">yolks:java_8</code> <code class="img ok">installers:alpine</code></td></tr><tr><td><b>Spigot</b></td><td>Classic plugin server</td><td><code>java/spigot</code></td><td><code class="img ok">yolks:java_11</code> <code class="img ok">yolks:java_16</code> <code class="img ok">yolks:java_17</code> <code class="img ok">yolks:java_21</code> <code class="img ok">yolks:java_25</code> <code class="img ok">yolks:java_8</code> <code class="img ok">installers:debian</code></td></tr><tr><td><b>Fabric</b></td><td>Lightweight mod loader</td><td><code>java/fabric</code></td><td><code class="img ok">yolks:java_11</code> <code class="img ok">yolks:java_16</code> <code class="img ok">yolks:java_17</code> <code class="img ok">yolks:java_21</code> <code class="img ok">yolks:java_25</code> <code class="img ok">yolks:java_8</code> <code class="img miss">installers:java_11</code></td></tr><tr><td><b>NeoForge</b></td><td>Modern Forge successor</td><td><code>java/neoforge</code></td><td><code class="img ok">yolks:java_11</code> <code class="img ok">yolks:java_16</code> <code class="img ok">yolks:java_17</code> <code class="img ok">yolks:java_21</code> <code class="img ok">yolks:java_25</code> <code class="img ok">yolks:java_8</code> <code class="img ok">installers:debian</code></td></tr><tr><td><b>Quilt</b></td><td>Fabric-compatible loader</td><td><code>java/quilt</code></td><td><code class="img ok">yolks:java_11</code> <code class="img ok">yolks:java_16</code> <code class="img ok">yolks:java_17</code> <code class="img ok">yolks:java_21</code> <code class="img ok">yolks:java_25</code> <code class="img ok">yolks:java_8</code> <code class="img miss">installers:java_21</code></td></tr><tr><td><b>Mohist</b></td><td>Forge + Bukkit plugins hybrid</td><td><code>java/mohist</code></td><td><code class="img ok">yolks:java_11</code> <code class="img ok">yolks:java_16</code> <code class="img ok">yolks:java_17</code> <code class="img ok">yolks:java_21</code> <code class="img ok">yolks:java_25</code> <code class="img ok">yolks:java_8</code> <code class="img ok">installers:alpine</code></td></tr><tr><td><b>Magma</b></td><td>Forge + Bukkit hybrid</td><td><code>java/magma</code></td><td><code class="img ok">yolks:java_11</code> <code class="img ok">yolks:java_16</code> <code class="img ok">yolks:java_17</code> <code class="img ok">yolks:java_18</code> <code class="img ok">yolks:java_21</code> <code class="img ok">yolks:java_25</code> <code class="img ok">yolks:java_8</code> <code class="img ok">installers:debian</code></td></tr><tr><td><b>Ketting</b></td><td>Forge + Bukkit hybrid</td><td><code>java/ketting</code></td><td><code class="img ok">yolks:java_17</code> <code class="img ok">yolks:java_21</code> <code class="img ok">yolks:java_25</code> <code class="img ok">installers:debian</code></td></tr><tr><td><b>CurseForge modpack</b></td><td>Any CurseForge modpack by ID</td><td><code>java/curseforge</code></td><td><code class="img ok">yolks:java_11</code> <code class="img ok">yolks:java_16</code> <code class="img ok">yolks:java_17</code> <code class="img ok">yolks:java_21</code> <code class="img ok">yolks:java_25</code> <code class="img ok">yolks:java_8</code> <code class="img miss">installers:java_8</code></td></tr><tr><td><b>Modrinth modpack</b></td><td>Any Modrinth modpack</td><td><code>java/modrinth</code></td><td><code class="img ok">yolks:java_11</code> <code class="img ok">yolks:java_16</code> <code class="img ok">yolks:java_17</code> <code class="img ok">yolks:java_21</code> <code class="img ok">yolks:java_25</code> <code class="img ok">yolks:java_8</code> <code class="img miss">installers:java_17</code></td></tr><tr><td><b>FTB modpacks</b></td><td>Feed The Beast packs</td><td><code>java/ftb</code></td><td><code class="img ok">yolks:java_11</code> <code class="img ok">yolks:java_16</code> <code class="img ok">yolks:java_17</code> <code class="img ok">yolks:java_19</code> <code class="img ok">yolks:java_21</code> <code class="img ok">yolks:java_25</code> <code class="img ok">yolks:java_8</code> <code class="img miss">installers:java_21</code> <code class="img ok">yolks:java_18</code> <code class="img ok">installers:alpine</code> <code class="img miss">installers:java_8</code></td></tr><tr><td><b>Technic / Tekkit</b></td><td>Tekkit, Hexxit, Blightfall...(legacy packs)</td><td><code>java/technic</code></td><td><code class="img ok">yolks:java_11</code> <code class="img ok">yolks:java_8</code> <code class="img ok">installers:debian</code> <code class="img ok">yolks:java_16</code> <code class="img ok">yolks:java_17</code> <code class="img ok">installers:alpine</code></td></tr><tr><td><b>Vanilla Bedrock</b></td><td>Official Bedrock server</td><td><code>bedrock/bedrock</code></td><td><code class="img miss">yolks:box64</code> <code class="img ok">yolks:debian</code> <code class="img ok">installers:debian</code></td></tr><tr><td><b>PocketMine-MP</b></td><td>Bedrock PHP server</td><td><code>bedrock/pocketmine_mp</code></td><td><code class="img ok">yolks:debian</code> <code class="img ok">installers:debian</code></td></tr><tr><td><b>Nukkit / PowerNukkitX</b></td><td>Bedrock Java servers</td><td><code>bedrock/nukkit</code></td><td><code class="img ok">yolks:java_11</code> <code class="img ok">yolks:java_16</code> <code class="img ok">yolks:java_17</code> <code class="img ok">yolks:java_8</code> <code class="img ok">installers:alpine</code></td></tr><tr><td><b>Geyser + Floodgate (Purpur)</b></td><td>Java+Bedrock crossplay</td><td><code>crossplay</code></td><td><code class="img ok">yolks:java_11</code> <code class="img ok">yolks:java_16</code> <code class="img ok">yolks:java_17</code> <code class="img ok">yolks:java_21</code> <code class="img ok">yolks:java_25</code> <code class="img ok">yolks:java_8</code> <code class="img ok">installers:alpine</code></td></tr><tr><td><b>Velocity</b></td><td>Modern proxy</td><td><code>proxy/java/velocity</code></td><td><code class="img ok">yolks:java_11</code> <code class="img ok">yolks:java_16</code> <code class="img ok">yolks:java_17</code> <code class="img ok">yolks:java_21</code> <code class="img ok">yolks:java_25</code> <code class="img ok">yolks:java_8</code> <code class="img ok">installers:alpine</code></td></tr><tr><td><b>Waterfall / Travertine</b></td><td>Legacy proxy</td><td><code>proxy/java/waterfall</code></td><td><code class="img ok">yolks:java_11</code> <code class="img ok">yolks:java_16</code> <code class="img ok">yolks:java_17</code> <code class="img ok">yolks:java_8</code> <code class="img ok">installers:debian</code></td></tr><tr><td><b>Cuberite</b></td><td>C++ lightweight server</td><td><code>java/cuberite</code></td><td><code class="img ok">yolks:debian</code> <code class="img ok">installers:debian</code></td></tr><tr><td><b>Limbo / NanoLimbo</b></td><td>Lobby/AFK server</td><td><code>java/limbo</code></td><td><code class="img ok">yolks:java_17</code> <code class="img ok">installers:alpine</code></td></tr></table></div>
+
+<h2 id="how">How the tariffs were calculated</h2>
+<div class="card"><p>For each tier with N players: RAM = (base RAM + per-player RAM × N) × 1.10, rounded up to whole GB; vCPU = (base CPU + per-player CPU × N) / 100 rounded up, minimum 2 for single-thread-critical games with ≥4 GB; disk = base × (1 + 0.2 × tier index) rounded up to 5 GB.
+Price is not set by hand: billing computes (RAM × price/GB + vCPU × price/core + disk × price/GB) × period. The load profile fields go into the panel egg (base_ram_mb, ram_per_player_mb, base_cpu, cpu_per_player, max_players_hint) so the billing shows "≈ N players" per plan.</p></div>
+
+<h2 id="wiki">Wiki articles to write per game</h2>
+<div class="card"><table><tr><th>Game</th><th>Proposed articles (slugs)</th></tr><tr><td>Valheim</td><td>valheim-server-setup (ports, first start, config)<br>valheim-admin-commands-and-settings<br>valheim-mods-and-plugins<br>valheim-ram-cpu-sizing (which plan to choose)</td></tr><tr><td>V Rising</td><td>vrising-server-setup (ports, first start, config)<br>vrising-admin-commands-and-settings<br>vrising-mods-and-plugins<br>vrising-ram-cpu-sizing (which plan to choose)</td></tr><tr><td>Enshrouded</td><td>enshrouded-server-setup (ports, first start, config)<br>enshrouded-admin-commands-and-settings<br>enshrouded-ram-cpu-sizing (which plan to choose)</td></tr><tr><td>ARK: Survival Ascended</td><td>asa-server-setup (ports, first start, config)<br>asa-admin-commands-and-settings<br>asa-mods-and-plugins<br>asa-ram-cpu-sizing (which plan to choose)</td></tr><tr><td>Abiotic Factor</td><td>abiotic-server-setup (ports, first start, config)<br>abiotic-admin-commands-and-settings<br>abiotic-ram-cpu-sizing (which plan to choose)</td></tr><tr><td>Soulmask</td><td>soulmask-server-setup (ports, first start, config)<br>soulmask-admin-commands-and-settings<br>soulmask-mods-and-plugins<br>soulmask-ram-cpu-sizing (which plan to choose)</td></tr><tr><td>Icarus</td><td>icarus-server-setup (ports, first start, config)<br>icarus-admin-commands-and-settings<br>icarus-ram-cpu-sizing (which plan to choose)</td></tr><tr><td>The Forest</td><td>theforest-server-setup (ports, first start, config)<br>theforest-admin-commands-and-settings</td></tr><tr><td>Don&#x27;t Starve Together</td><td>dst-server-setup (ports, first start, config)<br>dst-admin-commands-and-settings<br>dst-mods-and-plugins<br>dst-ram-cpu-sizing (which plan to choose)</td></tr><tr><td>Core Keeper</td><td>corekeeper-server-setup (ports, first start, config)<br>corekeeper-admin-commands-and-settings</td></tr><tr><td>Eco</td><td>eco-server-setup (ports, first start, config)<br>eco-admin-commands-and-settings<br>eco-mods-and-plugins</td></tr><tr><td>Empyrion: Galactic Survival</td><td>empyrion-server-setup (ports, first start, config)<br>empyrion-admin-commands-and-settings<br>empyrion-mods-and-plugins</td></tr><tr><td>Vintage Story</td><td>vintagestory-server-setup (ports, first start, config)<br>vintagestory-admin-commands-and-settings<br>vintagestory-mods-and-plugins</td></tr><tr><td>Stationeers</td><td>stationeers-server-setup (ports, first start, config)<br>stationeers-admin-commands-and-settings<br>stationeers-mods-and-plugins</td></tr><tr><td>VEIN</td><td>vein-server-setup (ports, first start, config)<br>vein-admin-commands-and-settings<br>vein-ram-cpu-sizing (which plan to choose)</td></tr><tr><td>HumanitZ</td><td>humanitz-server-setup (ports, first start, config)<br>humanitz-admin-commands-and-settings</td></tr><tr><td>Nightingale</td><td>nightingale-server-setup (ports, first start, config)<br>nightingale-admin-commands-and-settings</td></tr><tr><td>Hytale</td><td>hytale-server-setup (ports, first start, config)<br>hytale-admin-commands-and-settings<br>hytale-mods-and-plugins<br>hytale-ram-cpu-sizing (which plan to choose)</td></tr><tr><td>Windrose</td><td>windrose-server-setup (ports, first start, config)<br>windrose-admin-commands-and-settings</td></tr><tr><td>StarRupture</td><td>starrupture-server-setup (ports, first start, config)<br>starrupture-admin-commands-and-settings</td></tr><tr><td>RuneScape: Dragonwilds</td><td>dragonwilds-server-setup (ports, first start, config)<br>dragonwilds-admin-commands-and-settings</td></tr><tr><td>Terraria (vanilla / tShock / tModLoader)</td><td>terraria-server-setup (ports, first start, config)<br>terraria-admin-commands-and-settings<br>terraria-mods-and-plugins<br>terraria-ram-cpu-sizing (which plan to choose)</td></tr><tr><td>Factorio</td><td>factorio-server-setup (ports, first start, config)<br>factorio-admin-commands-and-settings<br>factorio-mods-and-plugins<br>factorio-ram-cpu-sizing (which plan to choose)</td></tr><tr><td>Necesse</td><td>necesse-server-setup (ports, first start, config)<br>necesse-admin-commands-and-settings<br>necesse-mods-and-plugins</td></tr><tr><td>Longvinter</td><td>longvinter-server-setup (ports, first start, config)<br>longvinter-admin-commands-and-settings</td></tr><tr><td>Hurtworld</td><td>hurtworld-server-setup (ports, first start, config)<br>hurtworld-admin-commands-and-settings</td></tr><tr><td>Smalland: Survive the Wilds</td><td>smalland-server-setup (ports, first start, config)<br>smalland-admin-commands-and-settings</td></tr><tr><td>Myth of Empires</td><td>myth-server-setup (ports, first start, config)<br>myth-admin-commands-and-settings</td></tr><tr><td>Wurm Unlimited</td><td>wurm-server-setup (ports, first start, config)<br>wurm-admin-commands-and-settings<br>wurm-mods-and-plugins</td></tr><tr><td>Rising World</td><td>risingworld-server-setup (ports, first start, config)<br>risingworld-admin-commands-and-settings<br>risingworld-mods-and-plugins</td></tr><tr><td>StarMade</td><td>starmade-server-setup (ports, first start, config)<br>starmade-admin-commands-and-settings<br>starmade-mods-and-plugins</td></tr><tr><td>Subnautica (Nitrox)</td><td>subnautica-server-setup (ports, first start, config)<br>subnautica-admin-commands-and-settings<br>subnautica-mods-and-plugins</td></tr><tr><td>Brickadia</td><td>brickadia-server-setup (ports, first start, config)<br>brickadia-admin-commands-and-settings</td></tr><tr><td>Space Station 14</td><td>spacestation14-server-setup (ports, first start, config)<br>spacestation14-admin-commands-and-settings<br>spacestation14-mods-and-plugins</td></tr><tr><td>Veloren</td><td>veloren-server-setup (ports, first start, config)<br>veloren-admin-commands-and-settings</td></tr><tr><td>Starbound</td><td>starbound-server-setup (ports, first start, config)<br>starbound-admin-commands-and-settings<br>starbound-mods-and-plugins</td></tr><tr><td>Mindustry</td><td>mindustry-server-setup (ports, first start, config)<br>mindustry-admin-commands-and-settings<br>mindustry-mods-and-plugins</td></tr><tr><td>CryoFall</td><td>cryofall-server-setup (ports, first start, config)<br>cryofall-admin-commands-and-settings</td></tr><tr><td>Midnight Ghost Hunt</td><td>midnightghost-server-setup (ports, first start, config)<br>midnightghost-admin-commands-and-settings</td></tr><tr><td>Mordhau</td><td>mordhau-server-setup (ports, first start, config)<br>mordhau-admin-commands-and-settings<br>mordhau-mods-and-plugins<br>mordhau-ram-cpu-sizing (which plan to choose)</td></tr><tr><td>Insurgency (2014)</td><td>insurgency-server-setup (ports, first start, config)<br>insurgency-admin-commands-and-settings<br>insurgency-mods-and-plugins<br>insurgency-ram-cpu-sizing (which plan to choose)</td></tr><tr><td>Insurgency: Sandstorm</td><td>sandstorm-server-setup (ports, first start, config)<br>sandstorm-admin-commands-and-settings<br>sandstorm-mods-and-plugins<br>sandstorm-ram-cpu-sizing (which plan to choose)</td></tr><tr><td>Post Scriptum</td><td>postscriptum-server-setup (ports, first start, config)<br>postscriptum-admin-commands-and-settings<br>postscriptum-mods-and-plugins</td></tr><tr><td>Black Mesa</td><td>blackmesa-server-setup (ports, first start, config)<br>blackmesa-admin-commands-and-settings<br>blackmesa-mods-and-plugins</td></tr><tr><td>Sven Co-op</td><td>svencoop-server-setup (ports, first start, config)<br>svencoop-admin-commands-and-settings<br>svencoop-mods-and-plugins</td></tr><tr><td>No More Room in Hell</td><td>nmrih-server-setup (ports, first start, config)<br>nmrih-admin-commands-and-settings<br>nmrih-mods-and-plugins</td></tr><tr><td>Left 4 Dead</td><td>l4d1-server-setup (ports, first start, config)<br>l4d1-admin-commands-and-settings<br>l4d1-mods-and-plugins</td></tr><tr><td>Fistful of Frags</td><td>fof-server-setup (ports, first start, config)<br>fof-admin-commands-and-settings<br>fof-mods-and-plugins</td></tr><tr><td>Team Fortress 2 Classic</td><td>tf2-server-setup (ports, first start, config)<br>tf2-admin-commands-and-settings<br>tf2-mods-and-plugins</td></tr><tr><td>Quake Live</td><td>quakelive-server-setup (ports, first start, config)<br>quakelive-admin-commands-and-settings<br>quakelive-mods-and-plugins</td></tr><tr><td>Xonotic</td><td>xonotic-server-setup (ports, first start, config)<br>xonotic-admin-commands-and-settings<br>xonotic-mods-and-plugins</td></tr><tr><td>Urban Terror</td><td>urbanterror-server-setup (ports, first start, config)<br>urbanterror-admin-commands-and-settings<br>urbanterror-mods-and-plugins</td></tr><tr><td>OpenArena</td><td>openarena-server-setup (ports, first start, config)<br>openarena-admin-commands-and-settings<br>openarena-mods-and-plugins</td></tr><tr><td>AssaultCube</td><td>assaultcube-server-setup (ports, first start, config)<br>assaultcube-admin-commands-and-settings<br>assaultcube-mods-and-plugins</td></tr><tr><td>ET: Legacy</td><td>etlegacy-server-setup (ports, first start, config)<br>etlegacy-admin-commands-and-settings<br>etlegacy-mods-and-plugins</td></tr><tr><td>Zandronum (Doom)</td><td>zandronum-server-setup (ports, first start, config)<br>zandronum-admin-commands-and-settings<br>zandronum-mods-and-plugins</td></tr><tr><td>Medal of Honor: Allied Assault</td><td>mohaa-server-setup (ports, first start, config)<br>mohaa-admin-commands-and-settings<br>mohaa-mods-and-plugins</td></tr><tr><td>SCP: Secret Laboratory</td><td>scpsl-server-setup (ports, first start, config)<br>scpsl-admin-commands-and-settings<br>scpsl-mods-and-plugins<br>scpsl-ram-cpu-sizing (which plan to choose)</td></tr><tr><td>Pavlov VR</td><td>pavlov-server-setup (ports, first start, config)<br>pavlov-admin-commands-and-settings<br>pavlov-mods-and-plugins</td></tr><tr><td>Ground Branch</td><td>groundbranch-server-setup (ports, first start, config)<br>groundbranch-admin-commands-and-settings</td></tr><tr><td>Operation: Harsh Doorstop</td><td>harshdoorstop-server-setup (ports, first start, config)<br>harshdoorstop-admin-commands-and-settings</td></tr><tr><td>BATTALION: Legacy</td><td>battalion-server-setup (ports, first start, config)<br>battalion-admin-commands-and-settings</td></tr><tr><td>The Front</td><td>thefront-server-setup (ports, first start, config)<br>thefront-admin-commands-and-settings</td></tr><tr><td>Banana Shooter</td><td>banana-server-setup (ports, first start, config)<br>banana-admin-commands-and-settings</td></tr><tr><td>Tower Unite</td><td>tower-server-setup (ports, first start, config)<br>tower-admin-commands-and-settings<br>tower-mods-and-plugins</td></tr><tr><td>CS2D</td><td>cs2d-server-setup (ports, first start, config)<br>cs2d-admin-commands-and-settings<br>cs2d-mods-and-plugins</td></tr><tr><td>IOSoccer</td><td>iosoccer-server-setup (ports, first start, config)<br>iosoccer-admin-commands-and-settings</td></tr><tr><td>Neverwinter Nights: EE</td><td>nwn-server-setup (ports, first start, config)<br>nwn-admin-commands-and-settings<br>nwn-mods-and-plugins</td></tr><tr><td>BeamNG: BeamMP</td><td>beammp-server-setup (ports, first start, config)<br>beammp-admin-commands-and-settings<br>beammp-mods-and-plugins<br>beammp-ram-cpu-sizing (which plan to choose)</td></tr><tr><td>Wreckfest</td><td>wreckfest-server-setup (ports, first start, config)<br>wreckfest-admin-commands-and-settings<br>wreckfest-mods-and-plugins</td></tr><tr><td>Wreckfest 2</td><td>wreckfest2-server-setup (ports, first start, config)<br>wreckfest2-admin-commands-and-settings</td></tr><tr><td>ETS2 / ATS Convoy</td><td>trucks-server-setup (ports, first start, config)<br>trucks-admin-commands-and-settings<br>trucks-mods-and-plugins</td></tr><tr><td>Trackmania (2020)</td><td>trackmania-server-setup (ports, first start, config)<br>trackmania-admin-commands-and-settings<br>trackmania-mods-and-plugins</td></tr><tr><td>Stormworks</td><td>stormworks-server-setup (ports, first start, config)<br>stormworks-admin-commands-and-settings</td></tr><tr><td>OpenTTD</td><td>openttd-server-setup (ports, first start, config)<br>openttd-admin-commands-and-settings<br>openttd-mods-and-plugins</td></tr><tr><td>OpenRA</td><td>openra-server-setup (ports, first start, config)<br>openra-admin-commands-and-settings<br>openra-mods-and-plugins</td></tr><tr><td>Teeworlds / DDNet / DDRace</td><td>teeworlds-server-setup (ports, first start, config)<br>teeworlds-admin-commands-and-settings<br>teeworlds-mods-and-plugins</td></tr><tr><td>Soldat</td><td>soldat-server-setup (ports, first start, config)<br>soldat-admin-commands-and-settings<br>soldat-mods-and-plugins</td></tr><tr><td>Luanti (Minetest)</td><td>minetest-server-setup (ports, first start, config)<br>minetest-admin-commands-and-settings<br>minetest-mods-and-plugins</td></tr><tr><td>The Battle for Wesnoth</td><td>wesnoth-server-setup (ports, first start, config)<br>wesnoth-admin-commands-and-settings<br>wesnoth-mods-and-plugins</td></tr><tr><td>RimWorld Together</td><td>rimworld-server-setup (ports, first start, config)<br>rimworld-admin-commands-and-settings<br>rimworld-mods-and-plugins</td></tr><tr><td>Mount &amp; Blade II: Bannerlord</td><td>bannerlord-server-setup (ports, first start, config)<br>bannerlord-admin-commands-and-settings<br>bannerlord-mods-and-plugins</td></tr><tr><td>The Isle: Evrima</td><td>isle-server-setup (ports, first start, config)<br>isle-admin-commands-and-settings</td></tr><tr><td>Path of Titans</td><td>pot-server-setup (ports, first start, config)<br>pot-admin-commands-and-settings<br>pot-mods-and-plugins</td></tr><tr><td>Among Us (Impostor)</td><td>impostor-server-setup (ports, first start, config)<br>impostor-admin-commands-and-settings<br>impostor-mods-and-plugins</td></tr></table></div>
+</main>
+<script>
+const q=document.getElementById('q'),c=document.getElementById('cat'),p=document.getElementById('prio'),cnt=document.getElementById('cnt');
+function f(){let n=0;document.querySelectorAll('details.g').forEach(d=>{const ok=(!q.value||d.dataset.text.includes(q.value.toLowerCase()))&&(!c.value||d.dataset.cat===c.value)&&(!p.value||d.dataset.prio===p.value);d.style.display=ok?'':'none';if(ok)n++});cnt.textContent=n+' shown'}
+[q,c,p].forEach(e=>e.addEventListener('input',f));f();
+</script></html>

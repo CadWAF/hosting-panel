@@ -1,0 +1,597 @@
+[
+ [
+  "valheim",
+  "Valheim",
+  "FAIL",
+  "visibility",
+  "the game does not answer on 193.34.213.240:2002 from here"
+ ],
+ [
+  "vrising",
+  "V Rising",
+  "OK",
+  "",
+  "game answers, not found in the Steam master list within 3 min (soft check)"
+ ],
+ [
+  "enshrouded",
+  "Enshrouded",
+  "FAIL",
+  "install",
+  "the server went offline before it was ready; log tail: tail: cannot open './logs/enshrouded_server.log' for reading: No such file or directory | Traceback (most recent call last): | File \"/usr/local/bin/proton\", line 44, in <module> | import protonfixes | File \"/usr/local/bin/protonfixes/__init__.py\", line 8, in <module> | from . import fix | File \"/usr/local/bin/protonfixes/fix.py\", line 12, in <"
+ ],
+ [
+  "asa",
+  "ARK: Survival Ascended",
+  "FAIL",
+  "install",
+  "TimeoutError: timed out after 1192s waiting for the ready line in the log"
+ ],
+ [
+  "abiotic",
+  "Abiotic Factor",
+  "FAIL",
+  "install",
+  "the server went offline before it was ready; log tail: tail: cannot open '/home/container/AbioticFactor/Saved/Logs/AbioticFactor.log' for reading: No such file or directory | Traceback (most recent call last): | File \"/usr/local/bin/proton\", line 44, in <module> | import protonfixes | File \"/usr/local/bin/protonfixes/__init__.py\", line 8, in <module> | from . import fix | File \"/usr/local/bin/prot"
+ ],
+ [
+  "soulmask",
+  "Soulmask",
+  "OK",
+  "",
+  "game answers, not found in the Steam master list within 3 min (soft check)"
+ ],
+ [
+  "icarus",
+  "Icarus",
+  "OK",
+  "",
+  "game answers, not found in the Steam master list within 3 min (soft check)"
+ ],
+ [
+  "theforest",
+  "The Forest",
+  "OK",
+  "",
+  "game answers, not found in the Steam master list within 3 min (soft check)"
+ ],
+ [
+  "dst",
+  "Don't Starve Together",
+  "FAIL",
+  "order",
+  "needs real credentials, not invented by the test: SERVER_TOKEN (Server Token)"
+ ],
+ [
+  "corekeeper",
+  "Core Keeper",
+  "OK",
+  "",
+  "game answers"
+ ],
+ [
+  "eco",
+  "Eco",
+  "FAIL",
+  "order",
+  "ApiError: HTTP 422: {'errors': [{'code': 'ValidationException', 'status': '422', 'detail': 'The [SERVER] RCON Port variable must be between 1024 and 65536.', 'meta': {'source_field': 'environment.RCON_PORT', 'rule': 'between'}}]}"
+ ],
+ [
+  "empyrion",
+  "Empyrion: Galactic Survival",
+  "FAIL",
+  "install",
+  "the install failed"
+ ],
+ [
+  "vintagestory",
+  "Vintage Story",
+  "OK",
+  "",
+  "game answers"
+ ],
+ [
+  "stationeers",
+  "Stationeers",
+  "FAIL",
+  "order",
+  "ApiError: HTTP 422: {'errors': [{'code': 'ValidationException', 'status': '422', 'detail': 'The selected World Name variable is invalid.', 'meta': {'source_field': 'environment.WORLD_NAME', 'rule': 'in'}}]}"
+ ],
+ [
+  "vein",
+  "VEIN",
+  "FAIL",
+  "install",
+  "TimeoutError: timed out after 685s waiting for the ready line in the log"
+ ],
+ [
+  "humanitz",
+  "HumanitZ",
+  "FAIL",
+  "install",
+  "the server went offline before it was ready; log tail: to exit -- | Loading Steam API...\u001b[0mCCompatManager::UpdateInvalidPlatformTracking: ignoring k_nAppIdAll, use YldRebuildInvalidPlatformTracking instead | OK | \u001b[0m | Connecting anonymously to Steam Public...\u001b[0mOK | \u001b[0mWaiting for client config...\u001b[0mOK | \u001b[0mWaiting for user info...\u001b[0mOK | \u001b[0mSuccess! App '1007' already up to date. | \u001b[0mS"
+ ],
+ [
+  "nightingale",
+  "Nightingale",
+  "OK",
+  "",
+  "game answers"
+ ],
+ [
+  "hytale",
+  "Hytale",
+  "FAIL",
+  "order",
+  "ApiError: HTTP 504: {'type': 'https://developers.cloudflare.com/support/troubleshooting/http-status-codes/cloudflare-5xx-errors/error-504/', 'title': 'Error 504: Gateway time-out', 'status': 504, 'detail': 'The origin web server did not respond to Cloudflare within the allowed time. This typically means the origin is overloaded or a backend process is taking too long.', 'instance': 'a6be8862f8af0c"
+ ],
+ [
+  "windrose",
+  "Windrose",
+  "FAIL",
+  "install",
+  "TimeoutError: timed out after 855s waiting for the ready line in the log"
+ ],
+ [
+  "starrupture",
+  "StarRupture",
+  "FAIL",
+  "install",
+  "the server went offline before it was ready; log tail: "
+ ],
+ [
+  "dragonwilds",
+  "RuneScape: Dragonwilds",
+  "OK",
+  "",
+  "game answers"
+ ],
+ [
+  "terraria",
+  "Terraria (vanilla / tShock / tModLoader)",
+  "OK",
+  "",
+  "game answers"
+ ],
+ [
+  "factorio",
+  "Factorio",
+  "OK",
+  "",
+  "game answers"
+ ],
+ [
+  "necesse",
+  "Necesse",
+  "OK",
+  "",
+  "game answers"
+ ],
+ [
+  "longvinter",
+  "Longvinter",
+  "FAIL",
+  "install",
+  "the server went offline before it was ready; log tail: :/home/container$ /home/container/longvinter-linux-server/Longvinter/Binaries/Linux/LongvinterServer-Linux-Shipping Longvinter -Port=${SERVER_PORT} -QueryPort=${QUERY_PORT} | /entrypoint.sh: line 13: /home/container/longvinter-linux-server/Longvinter/Binaries/Linux/LongvinterServer-Linux-Shipping: No such file or directory"
+ ],
+ [
+  "hurtworld",
+  "Hurtworld",
+  "FAIL",
+  "visibility",
+  "TimeoutError: timed out after 900s waiting for the Steam master server to list the game"
+ ],
+ [
+  "smalland",
+  "Smalland: Survive the Wilds",
+  "OK",
+  "",
+  "game answers"
+ ],
+ [
+  "myth",
+  "Myth of Empires",
+  "FAIL",
+  "install",
+  "the server went offline before it was ready; log tail: ClusterId=${CLUSTER_ID} -Port=${SERVER_PORT} -QueryPort=${QUERY_PORT} -bStartShutDownServiceInPrivateServer=${SHUTDOWN_SERVICE} -ShutDownServiceIP=127.0.0.1 -ShutDownServicePort=${RCON_PORT} -ShutDownServiceKey=\"${RCON_PASSWORD}\" -ServerAdminAccounts=\"${ADMIN_IDS}\" ${EXTRA_FLAGS} | Traceback (most recent call last): | File \"/usr/local/bin/prot"
+ ],
+ [
+  "wurm",
+  "Wurm Unlimited",
+  "FAIL",
+  "order",
+  "ApiError: HTTP 422: {'errors': [{'code': 'ValidationException', 'status': '422', 'detail': 'The Query Port variable must be an integer.', 'meta': {'source_field': 'environment.QUERY_PORT', 'rule': 'integer'}}]}"
+ ],
+ [
+  "risingworld",
+  "Rising World",
+  "FAIL",
+  "visibility",
+  "the game does not answer on 193.34.213.240:2003 from here"
+ ],
+ [
+  "starmade",
+  "StarMade",
+  "FAIL",
+  "install",
+  "install left only 0 files"
+ ],
+ [
+  "subnautica",
+  "Subnautica (Nitrox)",
+  "FAIL",
+  "order",
+  "needs real credentials, not invented by the test: STEAM_USERNAME (Steam-Username)"
+ ],
+ [
+  "brickadia",
+  "Brickadia",
+  "FAIL",
+  "order",
+  "ApiError: HTTP 422: {'errors': [{'code': 'ValidationException', 'status': '422', 'detail': 'The Brickadia Dedicated Server Token variable field is required.', 'meta': {'source_field': 'environment.BRICKADIA_TOKEN', 'rule': 'required'}}, {'code': 'ValidationException', 'status': '422', 'detail': 'The World Name variable must be a string.', 'meta': {'source_field': 'environment.WORLD_NAME', 'rule': "
+ ],
+ [
+  "spacestation14",
+  "Space Station 14",
+  "OK",
+  "",
+  "game answers"
+ ],
+ [
+  "veloren",
+  "Veloren",
+  "OK",
+  "",
+  "game answers"
+ ],
+ [
+  "starbound",
+  "Starbound",
+  "FAIL",
+  "order",
+  "needs real credentials, not invented by the test: STEAM_USER (Steam User)"
+ ],
+ [
+  "mindustry",
+  "Mindustry",
+  "FAIL",
+  "install",
+  "install left only 1 files"
+ ],
+ [
+  "cryofall",
+  "CryoFall",
+  "OK",
+  "",
+  "game answers"
+ ],
+ [
+  "midnightghost",
+  "Midnight Ghost Hunt",
+  "FAIL",
+  "install",
+  "the server went offline before it was ready; log tail: Traceback (most recent call last): | File \"/usr/local/bin/proton\", line 44, in <module> | import protonfixes | File \"/usr/local/bin/protonfixes/__init__.py\", line 8, in <module> | from . import fix | File \"/usr/local/bin/protonfixes/fix.py\", line 12, in <module> | from .util import ProtonVersion | File \"/usr/local/bin/protonfixes/util.py\", lin"
+ ],
+ [
+  "mordhau",
+  "Mordhau",
+  "FAIL",
+  "install",
+  "TimeoutError: timed out after 618s waiting for the ready line in the log"
+ ],
+ [
+  "insurgency",
+  "Insurgency (2014)",
+  "OK",
+  "",
+  "game answers, not found in the Steam master list within 3 min (soft check)"
+ ],
+ [
+  "sandstorm",
+  "Insurgency: Sandstorm",
+  "FAIL",
+  "visibility",
+  "the game does not answer on 193.34.213.240:2003 from here"
+ ],
+ [
+  "postscriptum",
+  "Post Scriptum",
+  "FAIL",
+  "install",
+  "the server went offline before it was ready; log tail: "
+ ],
+ [
+  "blackmesa",
+  "Black Mesa",
+  "FAIL",
+  "install",
+  "TimeoutError: timed out after 504s waiting for the ready line in the log"
+ ],
+ [
+  "svencoop",
+  "Sven Co-op",
+  "FAIL",
+  "install",
+  "the server went offline before it was ready; log tail: Threaded networking started successfully. | Protocol version 48 | Engine version 5.0.1.8 (svencoop) | Engine build: 19:37:07 Dec  5 2024 (10269) | STEAM Auth Server | Initializing IP networking. | Local IP address: 0.0.0.0, SV port: 2003, CL port: -1 | Steam P2P networking disabled. | [S_API] SteamAPI_Init(): Loaded 'steamclient.so' OK. | Inst"
+ ],
+ [
+  "nmrih",
+  "No More Room in Hell",
+  "OK",
+  "",
+  "game answers, not found in the Steam master list within 3 min (soft check)"
+ ],
+ [
+  "l4d1",
+  "Left 4 Dead",
+  "OK",
+  "",
+  "game answers, not found in the Steam master list within 3 min (soft check)"
+ ],
+ [
+  "fof",
+  "Fistful of Frags",
+  "OK",
+  "",
+  "game answers, not found in the Steam master list within 3 min (soft check)"
+ ],
+ [
+  "tf2",
+  "Team Fortress 2 Classic",
+  "FAIL",
+  "install",
+  "the server went offline before it was ready; log tail: Loading Steam API...\u001b[0mCCompatManager::UpdateInvalidPlatformTracking: ignoring k_nAppIdAll, use YldRebuildInvalidPlatformTracking instead | OK | \u001b[0m | Connecting anonymously to Steam Public...\u001b[0mOK | \u001b[0mWaiting for client config...\u001b[0mOK | \u001b[0mWaiting for user info...\u001b[0mOK | \u001b[0mSuccess! App '1007' already up to date. | \u001b[0mSuccess! App '"
+ ],
+ [
+  "quakelive",
+  "Quake Live",
+  "OK",
+  "",
+  "game answers"
+ ],
+ [
+  "xonotic",
+  "Xonotic",
+  "OK",
+  "",
+  "game answers"
+ ],
+ [
+  "urbanterror",
+  "Urban Terror",
+  "OK",
+  "",
+  "game answers"
+ ],
+ [
+  "openarena",
+  "OpenArena",
+  "FAIL",
+  "install",
+  "install left only 0 files"
+ ],
+ [
+  "assaultcube",
+  "AssaultCube",
+  "FAIL",
+  "order",
+  "ApiError: HTTP 422: {'errors': [{'code': 'ValidationException', 'status': '422', 'detail': 'The Admin Password variable field is required.', 'meta': {'source_field': 'environment.ASSAULT_SERVER_ADMINPASSWORD', 'rule': 'required'}}]}"
+ ],
+ [
+  "etlegacy",
+  "ET: Legacy",
+  "FAIL",
+  "install",
+  "the server went offline before it was ready; log tail: steam user is not set. | Using anonymous user. | No appid set. Starting Server | :/home/container$ ./etlded +set net_port ${SERVER_PORT} +map ${MAP} +set omnibot_enable ${OMNIBOT} $(if [ \"${OMNIBOT}\" == \"1\" ]; then echo '+set omnibot_path \"./legacy/omni-bot\"'; fi) + exec etl_server.cfg | /entrypoint.sh: line 69: ./etlded: No such file or direc"
+ ],
+ [
+  "zandronum",
+  "Zandronum (Doom)",
+  "FAIL",
+  "install",
+  "the server went offline before it was ready; log tail: :/home/container$ ./zandronum-server -port ${SERVER_PORT} -config /home/container/zandronum.ini +set dmflags ${DMFLAGS} +set dmflags2 ${DMFLAGS2} +set zadmflags ${ZADMFLAGS} +set compatflags ${COMPATFLAGS} +set compatflags2 ${COMPATFLAGS2} +set zacompatflags ${ZACOMPATFLAGS} -iwad IWAD/${IWAD} -file PWAD/${PWADS} -host ${MAX_PLAYERS} +map ${MA"
+ ],
+ [
+  "mohaa",
+  "Medal of Honor: Allied Assault",
+  "FAIL",
+  "install",
+  "TimeoutError: timed out after 463s waiting for the ready line in the log"
+ ],
+ [
+  "scpsl",
+  "SCP: Secret Laboratory",
+  "FAIL",
+  "install",
+  "TimeoutError: timed out after 550s waiting for the ready line in the log"
+ ],
+ [
+  "pavlov",
+  "Pavlov VR",
+  "FAIL",
+  "order",
+  "needs real credentials, not invented by the test: API_KEY (Api key)"
+ ],
+ [
+  "groundbranch",
+  "Ground Branch",
+  "FAIL",
+  "install",
+  "the install failed"
+ ],
+ [
+  "harshdoorstop",
+  "Operation: Harsh Doorstop",
+  "OK",
+  "",
+  "game answers, not found in the Steam master list within 3 min (soft check)"
+ ],
+ [
+  "battalion",
+  "BATTALION: Legacy",
+  "FAIL",
+  "visibility",
+  "TimeoutError: timed out after 900s waiting for the Steam master server to list the game"
+ ],
+ [
+  "thefront",
+  "The Front",
+  "OK",
+  "",
+  "game answers, not found in the Steam master list within 3 min (soft check)"
+ ],
+ [
+  "banana",
+  "Banana Shooter",
+  "FAIL",
+  "order",
+  "ApiError: HTTP 422: {'errors': [{'code': 'ValidationException', 'status': '422', 'detail': 'The Steam User variable field is required.', 'meta': {'source_field': 'environment.STEAM_USER', 'rule': 'required'}}, {'code': 'ValidationException', 'status': '422', 'detail': 'The Steam Password variable field is required.', 'meta': {'source_field': 'environment.STEAM_PASS', 'rule': 'required'}}]}"
+ ],
+ [
+  "tower",
+  "Tower Unite",
+  "FAIL",
+  "order",
+  "needs real credentials, not invented by the test: STEAM_LOGIN_TOKEN (Steam Login Token)"
+ ],
+ [
+  "cs2d",
+  "CS2D",
+  "FAIL",
+  "install",
+  "install left only 3 files"
+ ],
+ [
+  "iosoccer",
+  "IOSoccer",
+  "FAIL",
+  "install",
+  "the server went offline before it was ready; log tail:  type 'quit' to exit -- | Loading Steam API...\u001b[0mCCompatManager::UpdateInvalidPlatformTracking: ignoring k_nAppIdAll, use YldRebuildInvalidPlatformTracking instead | OK | \u001b[0m | Connecting anonymously to Steam Public...\u001b[0mOK | \u001b[0mWaiting for client config...\u001b[0mOK | \u001b[0mWaiting for user info...\u001b[0mOK | \u001b[0mSuccess! App '1007' already up to "
+ ],
+ [
+  "nwn",
+  "Neverwinter Nights: EE",
+  "FAIL",
+  "install",
+  "the server went offline before it was ready; log tail: xp 00000000 00:00 0                  [vsyscall] | === Config | /entrypoint.sh: line 13:    14 Segmentation fault      (core dumped) ./nwserver-linux -port $SERVER_PORT -userdirectory '/home/container/user' -servername \"${SERVER_NAME}\" -module \"${MODULE_NAME}\" -publicserver \"${IS_PUBLIC}\" -maxclients \"${MAX_CLIENTS}\" -minlevel \"${MIN_LEVEL}\" -m"
+ ],
+ [
+  "beammp",
+  "BeamNG: BeamMP",
+  "FAIL",
+  "order",
+  "ApiError: HTTP 422: {'errors': [{'code': 'ValidationException', 'status': '422', 'detail': 'The Authentication Key variable field is required.', 'meta': {'source_field': 'environment.AUTHKEY', 'rule': 'required'}}]}"
+ ],
+ [
+  "wreckfest",
+  "Wreckfest",
+  "FAIL",
+  "visibility",
+  "the game does not answer on 193.34.213.240:2004 from here"
+ ],
+ [
+  "wreckfest2",
+  "Wreckfest 2",
+  "OK",
+  "",
+  "game answers"
+ ],
+ [
+  "trucks",
+  "ETS2 / ATS Convoy",
+  "OK",
+  "",
+  "game answers, not found in the Steam master list within 3 min (soft check)"
+ ],
+ [
+  "trackmania",
+  "Trackmania (2020)",
+  "FAIL",
+  "order",
+  "ApiError: HTTP 422: {'errors': [{'code': 'ValidationException', 'status': '422', 'detail': 'The Server Password variable must be a string.', 'meta': {'source_field': 'environment.SERVER_PASSWORD', 'rule': 'string'}}, {'code': 'ValidationException', 'status': '422', 'detail': 'The Spectator Password variable must be a string.', 'meta': {'source_field': 'environment.SPECTATOR_PASSWORD', 'rule': 'str"
+ ],
+ [
+  "stormworks",
+  "Stormworks",
+  "FAIL",
+  "install",
+  "the install failed"
+ ],
+ [
+  "openttd",
+  "OpenTTD",
+  "OK",
+  "",
+  "game answers"
+ ],
+ [
+  "openra",
+  "OpenRA",
+  "FAIL",
+  "install",
+  "TimeoutError: timed out after 469s waiting for the ready line in the log"
+ ],
+ [
+  "teeworlds",
+  "Teeworlds / DDNet / DDRace",
+  "OK",
+  "",
+  "game answers"
+ ],
+ [
+  "soldat",
+  "Soldat",
+  "OK",
+  "",
+  "game answers"
+ ],
+ [
+  "minetest",
+  "Luanti (Minetest)",
+  "FAIL",
+  "install",
+  "install left only 5 files"
+ ],
+ [
+  "wesnoth",
+  "The Battle for Wesnoth",
+  "FAIL",
+  "install",
+  "the server went offline before it was ready; log tail: :/home/container$ ./battleForWesnoth/build/wesnothd -p ${SERVER_PORT} -c /home/container/wesnothd.cfg | /entrypoint.sh: line 13: ./battleForWesnoth/build/wesnothd: No such file or directory"
+ ],
+ [
+  "rimworld",
+  "RimWorld Together",
+  "FAIL",
+  "install",
+  "install left only 1 files"
+ ],
+ [
+  "bannerlord",
+  "Mount & Blade II: Bannerlord",
+  "FAIL",
+  "order",
+  "ApiError: HTTP 422: {'errors': [{'code': 'ValidationException', 'status': '422', 'detail': 'The Auth token variable field is required.', 'meta': {'source_field': 'environment.AUTH_TOKEN', 'rule': 'required'}}]}"
+ ],
+ [
+  "isle",
+  "The Isle: Evrima",
+  "FAIL",
+  "install",
+  "TimeoutError: timed out after 855s waiting for the ready line in the log"
+ ],
+ [
+  "pot",
+  "Path of Titans",
+  "FAIL",
+  "order",
+  "needs real credentials, not invented by the test: AG_AUTH_TOKEN (Auth Token)"
+ ],
+ [
+  "impostor",
+  "Among Us (Impostor)",
+  "FAIL",
+  "install",
+  "the server went offline before it was ready; log tail: Architecture: x64 | Framework: 'Microsoft.NETCore.App', version '10.0.0' (x64) | .NET location: /usr/share | The following frameworks were found: | 8.0.34 at [/usr/share/shared/Microsoft.NETCore.App] | Learn more: | https://aka.ms/dotnet/app-launch-failed | To install missing framework, download: | https://aka.ms/dotnet-core-applaunch?framewor"
+ ]
+]

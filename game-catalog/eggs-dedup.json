@@ -1,0 +1,4396 @@
+[
+ {
+  "repo": "games-steamcmd",
+  "dir": "7_days_to_die",
+  "names": [
+   "7 Days To Die"
+  ],
+  "imgs": [
+   "ghcr.io/parkervcp/steamcmd:debian"
+  ],
+  "inst": [
+   "ghcr.io/parkervcp/installers:debian"
+  ],
+  "files": [
+   "games-steamcmd/7_days_to_die/egg-7-days-to-die.json",
+   "games-steamcmd/7_days_to_die/egg-pterodactyl-7-days-to-die.json"
+  ]
+ },
+ {
+  "repo": "games-steamcmd",
+  "dir": "abiotic_factor",
+  "names": [
+   "Abiotic Factor"
+  ],
+  "imgs": [
+   "ghcr.io/pelican-eggs/steamcmd:proton"
+  ],
+  "inst": [
+   "ghcr.io/pelican-eggs/installers:debian"
+  ],
+  "files": [
+   "games-steamcmd/abiotic_factor/egg-pterodactyl-abiotic-factor.json"
+  ]
+ },
+ {
+  "repo": "games-steamcmd",
+  "dir": "ark_survival_ascended",
+  "names": [
+   "ARK: Survival Ascended"
+  ],
+  "imgs": [
+   "ghcr.io/parkervcp/steamcmd:proton"
+  ],
+  "inst": [
+   "ghcr.io/parkervcp/installers:debian"
+  ],
+  "files": [
+   "games-steamcmd/ark_survival_ascended/egg-a-r-k--survival-ascended.json",
+   "games-steamcmd/ark_survival_ascended/egg-pterodactyl-a-r-k--survival-ascended.json"
+  ]
+ },
+ {
+  "repo": "games-steamcmd",
+  "dir": "ark_survival_evolved",
+  "names": [
+   "Ark: Survival Evolved"
+  ],
+  "imgs": [
+   "ghcr.io/pelican-eggs/steamcmd:debian"
+  ],
+  "inst": [
+   "ghcr.io/pelican-eggs/installers:debian"
+  ],
+  "files": [
+   "games-steamcmd/ark_survival_evolved/egg-ark--survival-evolved.json",
+   "games-steamcmd/ark_survival_evolved/egg-pterodactyl-ark--survival-evolved.json"
+  ]
+ },
+ {
+  "repo": "games-steamcmd",
+  "dir": "arma/arma3",
+  "names": [
+   "Arma 3"
+  ],
+  "imgs": [
+   "ghcr.io/parkervcp/games:arma3"
+  ],
+  "inst": [
+   "ghcr.io/parkervcp/installers:debian"
+  ],
+  "files": [
+   "games-steamcmd/arma/arma3/egg-arma3.json",
+   "games-steamcmd/arma/arma3/egg-pterodactyl-arma3.json"
+  ]
+ },
+ {
+  "repo": "games-steamcmd",
+  "dir": "arma/arma_reforger",
+  "names": [
+   "Arma Reforger"
+  ],
+  "imgs": [
+   "ghcr.io/parkervcp/steamcmd:debian"
+  ],
+  "inst": [
+   "ghcr.io/parkervcp/installers:debian"
+  ],
+  "files": [
+   "games-steamcmd/arma/arma_reforger/egg-arma-reforger.json",
+   "games-steamcmd/arma/arma_reforger/egg-pterodactyl-arma-reforger.json"
+  ]
+ },
+ {
+  "repo": "games-steamcmd",
+  "dir": "assetto_corsa",
+  "names": [
+   "Assetto Corsa",
+   "Assetto Corsa (Freeroam + AI)"
+  ],
+  "imgs": [
+   "ghcr.io/parkervcp/steamcmd:debian",
+   "ghcr.io/parkervcp/yolks:dotnet_8"
+  ],
+  "inst": [
+   "ghcr.io/parkervcp/installers:debian"
+  ],
+  "files": [
+   "games-steamcmd/assetto_corsa/egg-assetto-corsa--freeroam--a-i.json",
+   "games-steamcmd/assetto_corsa/egg-assetto-corsa.json",
+   "games-steamcmd/assetto_corsa/egg-pterodactyl-assetto-corsa--freeroam--a-i.json",
+   "games-steamcmd/assetto_corsa/egg-pterodactyl-assetto-corsa.json"
+  ]
+ },
+ {
+  "repo": "games-steamcmd",
+  "dir": "astro_colony",
+  "names": [
+   "Astro Colony"
+  ],
+  "imgs": [
+   "ghcr.io/parkervcp/steamcmd:debian"
+  ],
+  "inst": [
+   "ghcr.io/parkervcp/installers:debian"
+  ],
+  "files": [
+   "games-steamcmd/astro_colony/egg-astro-colony.json",
+   "games-steamcmd/astro_colony/egg-pterodactyl-astro-colony.json"
+  ]
+ },
+ {
+  "repo": "games-steamcmd",
+  "dir": "astroneer",
+  "names": [
+   "Astroneer Dedicated Server"
+  ],
+  "imgs": [
+   "ghcr.io/parkervcp/steamcmd:proton"
+  ],
+  "inst": [
+   "ghcr.io/parkervcp/installers:debian"
+  ],
+  "files": [
+   "games-steamcmd/astroneer/egg-astroneer-dedicated-server.json",
+   "games-steamcmd/astroneer/egg-pterodactyl-astroneer-dedicated-server.json"
+  ]
+ },
+ {
+  "repo": "games-steamcmd",
+  "dir": "avorion",
+  "names": [
+   "Avorion"
+  ],
+  "imgs": [
+   "ghcr.io/parkervcp/steamcmd:debian"
+  ],
+  "inst": [
+   "ghcr.io/parkervcp/installers:debian"
+  ],
+  "files": [
+   "games-steamcmd/avorion/egg-avorion.json",
+   "games-steamcmd/avorion/egg-pterodactyl-avorion.json"
+  ]
+ },
+ {
+  "repo": "games-steamcmd",
+  "dir": "banana_shooter",
+  "names": [
+   "Banana Shooter"
+  ],
+  "imgs": [
+   "ghcr.io/pelican-eggs/steamcmd:debian"
+  ],
+  "inst": [
+   "ghcr.io/pelican-eggs/installers:debian"
+  ],
+  "files": [
+   "games-steamcmd/banana_shooter/pterodactyl-egg-banana-shooter.json"
+  ]
+ },
+ {
+  "repo": "games-steamcmd",
+  "dir": "barotrauma",
+  "names": [
+   "Barotrauma"
+  ],
+  "imgs": [
+   "ghcr.io/parkervcp/steamcmd:debian"
+  ],
+  "inst": [
+   "ghcr.io/parkervcp/installers:debian"
+  ],
+  "files": [
+   "games-steamcmd/barotrauma/egg-barotrauma.json",
+   "games-steamcmd/barotrauma/egg-pterodactyl-barotrauma.json"
+  ]
+ },
+ {
+  "repo": "games-steamcmd",
+  "dir": "battalion_legacy",
+  "names": [
+   "BATTALION: Legacy"
+  ],
+  "imgs": [
+   "ghcr.io/parkervcp/steamcmd:debian"
+  ],
+  "inst": [
+   "ghcr.io/parkervcp/installers:debian"
+  ],
+  "files": [
+   "games-steamcmd/battalion_legacy/egg-b-a-t-t-a-l-i-o-n--legacy.json",
+   "games-steamcmd/battalion_legacy/egg-pterodactyl-b-a-t-t-a-l-i-o-n--legacy.json"
+  ]
+ },
+ {
+  "repo": "games-steamcmd",
+  "dir": "black_mesa",
+  "names": [
+   "Black Mesa"
+  ],
+  "imgs": [
+   "ghcr.io/parkervcp/games:source"
+  ],
+  "inst": [
+   "ghcr.io/parkervcp/installers:debian"
+  ],
+  "files": [
+   "games-steamcmd/black_mesa/egg-black-mesa.json",
+   "games-steamcmd/black_mesa/egg-pterodactyl-black-mesa.json"
+  ]
+ },
+ {
+  "repo": "games-steamcmd",
+  "dir": "brickadia",
+  "names": [
+   "Brickadia"
+  ],
+  "imgs": [
+   "ghcr.io/parkervcp/yolks:mono_latest"
+  ],
+  "inst": [
+   "ghcr.io/pelican-eggs/installers:debian"
+  ],
+  "files": [
+   "games-steamcmd/brickadia/egg-brickadia.json",
+   "games-steamcmd/brickadia/pterodactyl-egg-brickadia.json"
+  ]
+ },
+ {
+  "repo": "games-steamcmd",
+  "dir": "citadel",
+  "names": [
+   "Citadel: Forged with Fire"
+  ],
+  "imgs": [
+   "ghcr.io/parkervcp/games:source"
+  ],
+  "inst": [
+   "ghcr.io/parkervcp/installers:debian"
+  ],
+  "files": [
+   "games-steamcmd/citadel/egg-citadel--forged-with-fire.json",
+   "games-steamcmd/citadel/egg-pterodactyl-citadel--forged-with-fire.json"
+  ]
+ },
+ {
+  "repo": "games-steamcmd",
+  "dir": "colony_survival",
+  "names": [
+   "Colony Survival"
+  ],
+  "imgs": [
+   "ghcr.io/parkervcp/steamcmd:debian"
+  ],
+  "inst": [
+   "ghcr.io/parkervcp/installers:debian"
+  ],
+  "files": [
+   "games-steamcmd/colony_survival/egg-colony-survival.json",
+   "games-steamcmd/colony_survival/egg-pterodactyl-colony-survival.json"
+  ]
+ },
+ {
+  "repo": "games-steamcmd",
+  "dir": "conan_exiles",
+  "names": [
+   "Conan Exiles",
+   "Conan Exiles Enhanced"
+  ],
+  "imgs": [
+   "ghcr.io/pelican-eggs/steamcmd:debian",
+   "ghcr.io/pelican-eggs/steamcmd:proton"
+  ],
+  "inst": [
+   "ghcr.io/parkervcp/installers:debian"
+  ],
+  "files": [
+   "games-steamcmd/conan_exiles/pterodactyl-egg-conan-exiles-enhanced.json",
+   "games-steamcmd/conan_exiles/pterodactyl-egg-conan-exiles-legacy.json"
+  ]
+ },
+ {
+  "repo": "games-steamcmd",
+  "dir": "core_keeper",
+  "names": [
+   "Core Keeper"
+  ],
+  "imgs": [
+   "ghcr.io/parkervcp/steamcmd:debian"
+  ],
+  "inst": [
+   "ghcr.io/parkervcp/installers:debian"
+  ],
+  "files": [
+   "games-steamcmd/core_keeper/egg-core-keeper.json",
+   "games-steamcmd/core_keeper/egg-pterodactyl-core-keeper.json"
+  ]
+ },
+ {
+  "repo": "games-steamcmd",
+  "dir": "counter_strike/counter_strike_2",
+  "names": [
+   "Counter-Strike 2"
+  ],
+  "imgs": [
+   "ghcr.io/parkervcp/steamcmd:sniper"
+  ],
+  "inst": [
+   "ghcr.io/parkervcp/installers:debian"
+  ],
+  "files": [
+   "games-steamcmd/counter_strike/counter_strike_2/egg-pterodactyl-counter--strike2.json"
+  ]
+ },
+ {
+  "repo": "games-steamcmd",
+  "dir": "counter_strike/counter_strike_source",
+  "names": [
+   "Counter-Strike: Source"
+  ],
+  "imgs": [
+   "ghcr.io/parkervcp/steamcmd:debian"
+  ],
+  "inst": [
+   "ghcr.io/parkervcp/installers:debian"
+  ],
+  "files": [
+   "games-steamcmd/counter_strike/counter_strike_source/egg-pterodactyl-counter--strike--source.json"
+  ]
+ },
+ {
+  "repo": "games-steamcmd",
+  "dir": "craftopia",
+  "names": [
+   "Craftopia"
+  ],
+  "imgs": [
+   "ghcr.io/pelican-egggs/steamcmd:debian"
+  ],
+  "inst": [
+   "ghcr.io/pelican-eggs/installers:debian"
+  ],
+  "files": [
+   "games-steamcmd/craftopia/pterodactyl-egg-craftopia.json"
+  ]
+ },
+ {
+  "repo": "games-steamcmd",
+  "dir": "cryofall",
+  "names": [
+   "CryoFall"
+  ],
+  "imgs": [
+   "ghcr.io/parkervcp/yolks:dotnet_6"
+  ],
+  "inst": [
+   "ghcr.io/parkervcp/installers:debian"
+  ],
+  "files": [
+   "games-steamcmd/cryofall/egg-cryo-fall.json",
+   "games-steamcmd/cryofall/egg-pterodactyl-cryo-fall.json"
+  ]
+ },
+ {
+  "repo": "games-steamcmd",
+  "dir": "cubic_odyssey",
+  "names": [
+   "Cubic Odyssey"
+  ],
+  "imgs": [
+   "ghcr.io/pelican-eggs/yolks:wine_latest",
+   "ghcr.io/pelican-eggs/yolks:wine_staging"
+  ],
+  "inst": [
+   "ghcr.io/pelican-eggs/installers:debian"
+  ],
+  "files": [
+   "games-steamcmd/cubic_odyssey/egg-cubic-odyssey.json",
+   "games-steamcmd/cubic_odyssey/pterodactyl-egg-cubic-odyssey.json"
+  ]
+ },
+ {
+  "repo": "games-steamcmd",
+  "dir": "dayz",
+  "names": [
+   "DayZ"
+  ],
+  "imgs": [
+   "ghcr.io/parkervcp/games:dayz"
+  ],
+  "inst": [
+   "ghcr.io/parkervcp/installers:debian"
+  ],
+  "files": [
+   "games-steamcmd/dayz/egg-day-z.json",
+   "games-steamcmd/dayz/egg-pterodactyl-day-z.json"
+  ]
+ },
+ {
+  "repo": "games-steamcmd",
+  "dir": "ddnet",
+  "names": [
+   "DDNet"
+  ],
+  "imgs": [
+   "ghcr.io/parkervcp/steamcmd:debian"
+  ],
+  "inst": [
+   "ghcr.io/parkervcp/installers:debian"
+  ],
+  "files": [
+   "games-steamcmd/ddnet/egg-d-d-net.json",
+   "games-steamcmd/ddnet/egg-pterodactyl-d-d-net.json"
+  ]
+ },
+ {
+  "repo": "games-steamcmd",
+  "dir": "dead_matter",
+  "names": [
+   "Dead Matter"
+  ],
+  "imgs": [
+   "ghcr.io/parkervcp/steamcmd:proton"
+  ],
+  "inst": [
+   "ghcr.io/parkervcp/installers:debian"
+  ],
+  "files": [
+   "games-steamcmd/dead_matter/egg-dead-matter.json",
+   "games-steamcmd/dead_matter/egg-pterodactyl-dead-matter.json"
+  ]
+ },
+ {
+  "repo": "games-steamcmd",
+  "dir": "dont_starve",
+  "names": [
+   "Don't Starve Together"
+  ],
+  "imgs": [
+   "ghcr.io/pelican-eggs/steamcmd:debian"
+  ],
+  "inst": [
+   "ghcr.io/pelican-eggs/installers:debian"
+  ],
+  "files": [
+   "games-steamcmd/dont_starve/egg-don-t-starve-together.json",
+   "games-steamcmd/dont_starve/egg-pterodactyl-don-t-starve-together.json"
+  ]
+ },
+ {
+  "repo": "games-steamcmd",
+  "dir": "eco",
+  "names": [
+   "Eco"
+  ],
+  "imgs": [
+   "ghcr.io/parkervcp/steamcmd:dotnet"
+  ],
+  "inst": [
+   "ghcr.io/parkervcp/installers:debian"
+  ],
+  "files": [
+   "games-steamcmd/eco/egg-eco.json",
+   "games-steamcmd/eco/egg-pterodactyl-eco.json"
+  ]
+ },
+ {
+  "repo": "games-steamcmd",
+  "dir": "empyrion",
+  "names": [
+   "Empyrion: Galactic Survival"
+  ],
+  "imgs": [
+   "ghcr.io/parkervcp/yolks:wine_staging"
+  ],
+  "inst": [
+   "ghcr.io/parkervcp/installers:debian"
+  ],
+  "files": [
+   "games-steamcmd/empyrion/egg-empyrion--galactic-survival.json",
+   "games-steamcmd/empyrion/egg-pterodactyl-empyrion--galactic-survival.json"
+  ]
+ },
+ {
+  "repo": "games-steamcmd",
+  "dir": "enshrouded",
+  "names": [
+   "Enshrouded"
+  ],
+  "imgs": [
+   "ghcr.io/pelican-eggs/steamcmd:proton"
+  ],
+  "inst": [
+   "ghcr.io/pelican-eggs/installers:debian"
+  ],
+  "files": [
+   "games-steamcmd/enshrouded/egg-pterodactyl-enshrouded.json"
+  ]
+ },
+ {
+  "repo": "games-steamcmd",
+  "dir": "fof",
+  "names": [
+   "Fof"
+  ],
+  "imgs": [
+   "ghcr.io/parkervcp/games:source"
+  ],
+  "inst": [
+   "ghcr.io/parkervcp/installers:debian"
+  ],
+  "files": [
+   "games-steamcmd/fof/egg-fof.json",
+   "games-steamcmd/fof/egg-pterodactyl-fof.json"
+  ]
+ },
+ {
+  "repo": "games-steamcmd",
+  "dir": "foundry",
+  "names": [
+   "Foundry"
+  ],
+  "imgs": [
+   "ghcr.io/parkervcp/yolks:wine_latest"
+  ],
+  "inst": [
+   "ghcr.io/parkervcp/installers:debian"
+  ],
+  "files": [
+   "games-steamcmd/foundry/egg-foundry.json",
+   "games-steamcmd/foundry/egg-pterodactyl-foundry.json"
+  ]
+ },
+ {
+  "repo": "games-steamcmd",
+  "dir": "frozen_flame",
+  "names": [
+   "Frozen Flame"
+  ],
+  "imgs": [
+   "ghcr.io/parkervcp/steamcmd:debian"
+  ],
+  "inst": [
+   "ghcr.io/parkervcp/installers:debian"
+  ],
+  "files": [
+   "games-steamcmd/frozen_flame/egg-frozen-flame.json",
+   "games-steamcmd/frozen_flame/egg-pterodactyl-frozen-flame.json"
+  ]
+ },
+ {
+  "repo": "games-steamcmd",
+  "dir": "gmod",
+  "names": [
+   "Garry's Mod - Reworked"
+  ],
+  "imgs": [
+   "ghcr.io/parkervcp/games:source"
+  ],
+  "inst": [
+   "ghcr.io/parkervcp/installers:debian"
+  ],
+  "files": [
+   "games-steamcmd/gmod/egg-pterodactyl-garry-s-mod--reworked.json"
+  ]
+ },
+ {
+  "repo": "games-steamcmd",
+  "dir": "ground_branch",
+  "names": [
+   "Ground Branch"
+  ],
+  "imgs": [
+   "ghcr.io/parkervcp/yolks:wine_staging"
+  ],
+  "inst": [
+   "ghcr.io/parkervcp/installers:debian"
+  ],
+  "files": [
+   "games-steamcmd/ground_branch/egg-ground-branch.json",
+   "games-steamcmd/ground_branch/egg-pterodactyl-ground-branch.json"
+  ]
+ },
+ {
+  "repo": "games-steamcmd",
+  "dir": "hlds_server/rehlds",
+  "names": [
+   "Custom ReHLDS Engine Game"
+  ],
+  "imgs": [
+   "ghcr.io/parkervcp/games:source"
+  ],
+  "inst": [
+   "ghcr.io/parkervcp/installers:debian"
+  ],
+  "files": [
+   "games-steamcmd/hlds_server/rehlds/egg-custom-re-h-l-d-s-engine-game.json",
+   "games-steamcmd/hlds_server/rehlds/egg-pterodactyl-custom-re-h-l-d-s-engine-game.json"
+  ]
+ },
+ {
+  "repo": "games-steamcmd",
+  "dir": "hlds_server/vanilla",
+  "names": [
+   "Custom HLDS Engine Game"
+  ],
+  "imgs": [
+   "ghcr.io/parkervcp/games:source"
+  ],
+  "inst": [
+   "ghcr.io/parkervcp/installers:debian"
+  ],
+  "files": [
+   "games-steamcmd/hlds_server/vanilla/egg-custom-h-l-d-s-engine-game.json",
+   "games-steamcmd/hlds_server/vanilla/egg-pterodactyl-custom-h-l-d-s-engine-game.json"
+  ]
+ },
+ {
+  "repo": "games-steamcmd",
+  "dir": "holdfast",
+  "names": [
+   "Holdfast NaW"
+  ],
+  "imgs": [
+   "bmghosting/pterodactyl-holdfast"
+  ],
+  "inst": [
+   "ghcr.io/parkervcp/installers:debian"
+  ],
+  "files": [
+   "games-steamcmd/holdfast/egg-holdfast-na-w.json",
+   "games-steamcmd/holdfast/egg-pterodactyl-holdfast-na-w.json"
+  ]
+ },
+ {
+  "repo": "games-steamcmd",
+  "dir": "humanitz",
+  "names": [
+   "HumanitZ"
+  ],
+  "imgs": [
+   "ghcr.io/parkervcp/steamcmd:debian"
+  ],
+  "inst": [
+   "ghcr.io/parkervcp/installers:debian"
+  ],
+  "files": [
+   "games-steamcmd/humanitz/egg-humanit-z.json",
+   "games-steamcmd/humanitz/egg-pterodactyl-humanit-z.json"
+  ]
+ },
+ {
+  "repo": "games-steamcmd",
+  "dir": "hurtworld",
+  "names": [
+   "Hurtworld"
+  ],
+  "imgs": [
+   "ghcr.io/parkervcp/steamcmd:debian"
+  ],
+  "inst": [
+   "ghcr.io/parkervcp/installers:debian"
+  ],
+  "files": [
+   "games-steamcmd/hurtworld/egg-hurtworld.json",
+   "games-steamcmd/hurtworld/egg-pterodactyl-hurtworld.json"
+  ]
+ },
+ {
+  "repo": "games-steamcmd",
+  "dir": "icarus",
+  "names": [
+   "Icarus"
+  ],
+  "imgs": [
+   "ghcr.io/pelican-eggs/yolks:wine_latest"
+  ],
+  "inst": [
+   "ghcr.io/pelican-eggs/installers:debian"
+  ],
+  "files": [
+   "games-steamcmd/icarus/pterodactyl-egg-icarus.json"
+  ]
+ },
+ {
+  "repo": "games-steamcmd",
+  "dir": "insurgency",
+  "names": [
+   "Insurgency"
+  ],
+  "imgs": [
+   "ghcr.io/pelican-eggs/steamcmd:debian"
+  ],
+  "inst": [
+   "ghcr.io/pelican-eggs/installers:debian"
+  ],
+  "files": [
+   "games-steamcmd/insurgency/pterodactyl-egg-insurgency.json"
+  ]
+ },
+ {
+  "repo": "games-steamcmd",
+  "dir": "insurgency_sandstorm",
+  "names": [
+   "Insurgency: Sandstorm"
+  ],
+  "imgs": [
+   "ghcr.io/parkervcp/steamcmd:ubuntu"
+  ],
+  "inst": [
+   "ghcr.io/parkervcp/installers:debian"
+  ],
+  "files": [
+   "games-steamcmd/insurgency_sandstorm/egg-insurgency--sandstorm.json",
+   "games-steamcmd/insurgency_sandstorm/egg-pterodactyl-insurgency--sandstorm.json"
+  ]
+ },
+ {
+  "repo": "games-steamcmd",
+  "dir": "iosoccer",
+  "names": [
+   "Iosoccer server"
+  ],
+  "imgs": [
+   "ghcr.io/parkervcp/steamcmd:debian"
+  ],
+  "inst": [
+   "ghcr.io/parkervcp/installers:debian"
+  ],
+  "files": [
+   "games-steamcmd/iosoccer/egg-iosoccer-server.json",
+   "games-steamcmd/iosoccer/egg-pterodactyl-iosoccer-server.json"
+  ]
+ },
+ {
+  "repo": "games-steamcmd",
+  "dir": "killing_floor_2",
+  "names": [
+   "Killing Floor 2"
+  ],
+  "imgs": [
+   "ghcr.io/parkervcp/steamcmd:debian"
+  ],
+  "inst": [
+   "ghcr.io/parkervcp/installers:debian"
+  ],
+  "files": [
+   "games-steamcmd/killing_floor_2/egg-killing-floor2.json",
+   "games-steamcmd/killing_floor_2/egg-pterodactyl-killing-floor2.json"
+  ]
+ },
+ {
+  "repo": "games-steamcmd",
+  "dir": "left4dead",
+  "names": [
+   "Left 4 Dead"
+  ],
+  "imgs": [
+   "ghcr.io/parkervcp/games:source"
+  ],
+  "inst": [
+   "ghcr.io/parkervcp/installers:debian"
+  ],
+  "files": [
+   "games-steamcmd/left4dead/egg-left4-dead.json",
+   "games-steamcmd/left4dead/egg-pterodactyl-left4-dead.json"
+  ]
+ },
+ {
+  "repo": "games-steamcmd",
+  "dir": "left4dead_2",
+  "names": [
+   "Left 4 Dead 2"
+  ],
+  "imgs": [
+   "ghcr.io/parkervcp/games:source"
+  ],
+  "inst": [
+   "ghcr.io/parkervcp/installers:debian"
+  ],
+  "files": [
+   "games-steamcmd/left4dead_2/egg-left4-dead2.json",
+   "games-steamcmd/left4dead_2/egg-pterodactyl-left4-dead2.json"
+  ]
+ },
+ {
+  "repo": "games-steamcmd",
+  "dir": "longvinter",
+  "names": [
+   "Longvinter"
+  ],
+  "imgs": [
+   "ghcr.io/parkervcp/yolks:debian"
+  ],
+  "inst": [
+   "ghcr.io/parkervcp/installers:debian"
+  ],
+  "files": [
+   "games-steamcmd/longvinter/egg-longvinter.json",
+   "games-steamcmd/longvinter/egg-pterodactyl-longvinter.json"
+  ]
+ },
+ {
+  "repo": "games-steamcmd",
+  "dir": "lotr_moria",
+  "names": [
+   "The Lord of the Rings: Return to Moria"
+  ],
+  "imgs": [
+   "ghcr.io/parkervcp/yolks:wine_staging"
+  ],
+  "inst": [
+   "ghcr.io/parkervcp/installers:debian"
+  ],
+  "files": [
+   "games-steamcmd/lotr_moria/egg-pterodactyl-lotr-return-to-moria.json",
+   "games-steamcmd/lotr_moria/egg-the-lord-of-the-rings-return-to-moria.json"
+  ]
+ },
+ {
+  "repo": "games-steamcmd",
+  "dir": "midnight_ghost_hunt",
+  "names": [
+   "Midnight Ghost Hunt"
+  ],
+  "imgs": [
+   "ghcr.io/parkervcp/steamcmd:proton"
+  ],
+  "inst": [
+   "ghcr.io/parkervcp/installers:debian"
+  ],
+  "files": [
+   "games-steamcmd/midnight_ghost_hunt/egg-midnight-ghost-hunt.json",
+   "games-steamcmd/midnight_ghost_hunt/egg-pterodactyl-midnight-ghost-hunt.json"
+  ]
+ },
+ {
+  "repo": "games-steamcmd",
+  "dir": "military_conflict_vietnam",
+  "names": [
+   "Military Conflict: Vietnam"
+  ],
+  "imgs": [
+   "ghcr.io/pelican-eggs/steamcmd:debian"
+  ],
+  "inst": [
+   "ghcr.io/pelican-eggs/installers:debian"
+  ],
+  "files": [
+   "games-steamcmd/military_conflict_vietnam/pterodactyl-egg-military-conflict-vietnam.json"
+  ]
+ },
+ {
+  "repo": "games-steamcmd",
+  "dir": "modiverse",
+  "names": [
+   "Modiverse"
+  ],
+  "imgs": [
+   "ghcr.io/parkervcp/steamcmd:debian"
+  ],
+  "inst": [
+   "ghcr.io/parkervcp/installers:debian"
+  ],
+  "files": [
+   "games-steamcmd/modiverse/egg-modiverse.json",
+   "games-steamcmd/modiverse/egg-pterodactyl-modiverse.json"
+  ]
+ },
+ {
+  "repo": "games-steamcmd",
+  "dir": "mordhau",
+  "names": [
+   "Mordhau",
+   "Mordhau Wine"
+  ],
+  "imgs": [
+   "ghcr.io/parkervcp/steamcmd:debian",
+   "ghcr.io/parkervcp/yolks:wine_latest"
+  ],
+  "inst": [
+   "ghcr.io/parkervcp/installers:debian"
+  ],
+  "files": [
+   "games-steamcmd/mordhau/egg-mordhau-wine.json",
+   "games-steamcmd/mordhau/egg-mordhau.json",
+   "games-steamcmd/mordhau/egg-pterodactyl-mordhau-wine.json",
+   "games-steamcmd/mordhau/egg-pterodactyl-mordhau.json"
+  ]
+ },
+ {
+  "repo": "games-steamcmd",
+  "dir": "mount_blade_II_bannerlord",
+  "names": [
+   "Mount & Blade II: Bannerlord"
+  ],
+  "imgs": [
+   "ghcr.io/parkervcp/yolks:wine_latest"
+  ],
+  "inst": [
+   "ghcr.io/parkervcp/installers:debian"
+  ],
+  "files": [
+   "games-steamcmd/mount_blade_II_bannerlord/egg-mount--blade-i-i--bannerlord.json",
+   "games-steamcmd/mount_blade_II_bannerlord/egg-pterodactyl-mount--blade-i-i--bannerlord.json"
+  ]
+ },
+ {
+  "repo": "games-steamcmd",
+  "dir": "myth_of_empires",
+  "names": [
+   "Myth of Empires"
+  ],
+  "imgs": [
+   "ghcr.io/parkervcp/steamcmd:proton"
+  ],
+  "inst": [
+   "ghcr.io/parkervcp/installers:debian"
+  ],
+  "files": [
+   "games-steamcmd/myth_of_empires/egg-myth-of-empires.json",
+   "games-steamcmd/myth_of_empires/egg-pterodactyl-myth-of-empires.json"
+  ]
+ },
+ {
+  "repo": "games-steamcmd",
+  "dir": "necesse",
+  "names": [
+   "Necesse"
+  ],
+  "imgs": [
+   "ghcr.io/parkervcp/steamcmd:debian"
+  ],
+  "inst": [
+   "ghcr.io/parkervcp/installers:debian"
+  ],
+  "files": [
+   "games-steamcmd/necesse/egg-necesse.json",
+   "games-steamcmd/necesse/egg-pterodactyl-necesse.json"
+  ]
+ },
+ {
+  "repo": "games-steamcmd",
+  "dir": "neosvr",
+  "names": [
+   "NeosVR"
+  ],
+  "imgs": [
+   "ghcr.io/parkervcp/yolks:mono_latest"
+  ],
+  "inst": [
+   "ghcr.io/parkervcp/installers:debian"
+  ],
+  "files": [
+   "games-steamcmd/neosvr/egg-neos-v-r.json",
+   "games-steamcmd/neosvr/egg-pterodactyl-neos-v-r.json"
+  ]
+ },
+ {
+  "repo": "games-steamcmd",
+  "dir": "night_of_the_dead",
+  "names": [
+   "Night Of The Dead"
+  ],
+  "imgs": [
+   "ghcr.io/parkervcp/yolks:wine_latest"
+  ],
+  "inst": [
+   "ghcr.io/parkervcp/installers:debian"
+  ],
+  "files": [
+   "games-steamcmd/night_of_the_dead/egg-night-of-the-dead.json",
+   "games-steamcmd/night_of_the_dead/egg-pterodactyl-night-of-the-dead.json"
+  ]
+ },
+ {
+  "repo": "games-steamcmd",
+  "dir": "nightingale",
+  "names": [
+   "Nightingale"
+  ],
+  "imgs": [
+   "ghcr.io/parkervcp/steamcmd:debian"
+  ],
+  "inst": [
+   "ghcr.io/pelican-eggs/installers:debian"
+  ],
+  "files": [
+   "games-steamcmd/nightingale/egg-nightingale.json",
+   "games-steamcmd/nightingale/pterodactyl-egg-nightingale.json"
+  ]
+ },
+ {
+  "repo": "games-steamcmd",
+  "dir": "nmrih",
+  "names": [
+   "nmrih"
+  ],
+  "imgs": [
+   "ghcr.io/parkervcp/games:source"
+  ],
+  "inst": [
+   "ghcr.io/parkervcp/installers:debian"
+  ],
+  "files": [
+   "games-steamcmd/nmrih/egg-nmrih.json",
+   "games-steamcmd/nmrih/egg-pterodactyl-nmrih.json"
+  ]
+ },
+ {
+  "repo": "games-steamcmd",
+  "dir": "no_love_lost",
+  "names": [
+   "No Love Lost"
+  ],
+  "imgs": [
+   "ghcr.io/parkervcp/steamcmd:proton"
+  ],
+  "inst": [
+   "ghcr.io/parkervcp/installers:debian"
+  ],
+  "files": [
+   "games-steamcmd/no_love_lost/egg-no-love-lost.json",
+   "games-steamcmd/no_love_lost/egg-pterodactyl-no-love-lost.json"
+  ]
+ },
+ {
+  "repo": "games-steamcmd",
+  "dir": "no_one_survived",
+  "names": [
+   "No One Survived"
+  ],
+  "imgs": [
+   "ghcr.io/parkervcp/yolks:wine_latest"
+  ],
+  "inst": [
+   "ghcr.io/parkervcp/installers:debian"
+  ],
+  "files": [
+   "games-steamcmd/no_one_survived/egg-no-one-survived.json",
+   "games-steamcmd/no_one_survived/egg-pterodactyl-no-one-survived.json"
+  ]
+ },
+ {
+  "repo": "games-steamcmd",
+  "dir": "novalife_amboise",
+  "names": [
+   "Nova-Life: Amboise"
+  ],
+  "imgs": [
+   "ghcr.io/parkervcp/steamcmd:debian"
+  ],
+  "inst": [
+   "ghcr.io/parkervcp/installers:debian"
+  ],
+  "files": [
+   "games-steamcmd/novalife_amboise/egg-nova--life--amboise.json",
+   "games-steamcmd/novalife_amboise/egg-pterodactyl-nova--life--amboise.json"
+  ]
+ },
+ {
+  "repo": "games-steamcmd",
+  "dir": "onset",
+  "names": [
+   "Onset"
+  ],
+  "imgs": [
+   "ghcr.io/parkervcp/steamcmd:debian"
+  ],
+  "inst": [
+   "ghcr.io/parkervcp/installers:debian"
+  ],
+  "files": [
+   "games-steamcmd/onset/egg-onset.json",
+   "games-steamcmd/onset/egg-pterodactyl-onset.json"
+  ]
+ },
+ {
+  "repo": "games-steamcmd",
+  "dir": "open_fortress",
+  "names": [
+   "Open Fortress"
+  ],
+  "imgs": [
+   "ghcr.io/parkervcp/yolks:games_source"
+  ],
+  "inst": [
+   "ghcr.io/parkervcp/installers:debian"
+  ],
+  "files": [
+   "games-steamcmd/open_fortress/egg-open-fortress.json",
+   "games-steamcmd/open_fortress/egg-pterodactyl-open-fortress.json"
+  ]
+ },
+ {
+  "repo": "games-steamcmd",
+  "dir": "operation_harsh_doorstop",
+  "names": [
+   "Operation Harsh Doorstop"
+  ],
+  "imgs": [
+   "ghcr.io/parkervcp/steamcmd:debian"
+  ],
+  "inst": [
+   "ghcr.io/parkervcp/installers:debian"
+  ],
+  "files": [
+   "games-steamcmd/operation_harsh_doorstop/egg-operation-harsh-doorstop.json",
+   "games-steamcmd/operation_harsh_doorstop/egg-pterodactyl-operation-harsh-doorstop.json"
+  ]
+ },
+ {
+  "repo": "games-steamcmd",
+  "dir": "palworld",
+  "names": [
+   "Palworld",
+   "Palworld Proton"
+  ],
+  "imgs": [
+   "ghcr.io/parkervcp/steamcmd:debian",
+   "ghcr.io/parkervcp/steamcmd:proton"
+  ],
+  "inst": [
+   "ghcr.io/parkervcp/installers:debian"
+  ],
+  "files": [
+   "games-steamcmd/palworld/egg-pterodactyl-palworld-proton.json",
+   "games-steamcmd/palworld/egg-pterodactyl-palworld.json"
+  ]
+ },
+ {
+  "repo": "games-steamcmd",
+  "dir": "pavlov_vr",
+  "names": [
+   "Pavlov VR"
+  ],
+  "imgs": [
+   "ghcr.io/parkervcp/steamcmd:ubuntu"
+  ],
+  "inst": [
+   "ghcr.io/parkervcp/installers:debian"
+  ],
+  "files": [
+   "games-steamcmd/pavlov_vr/egg-pavlov-v-r.json",
+   "games-steamcmd/pavlov_vr/egg-pterodactyl-pavlov-v-r.json"
+  ]
+ },
+ {
+  "repo": "games-steamcmd",
+  "dir": "pixark",
+  "names": [
+   "PixARK"
+  ],
+  "imgs": [
+   "ghcr.io/parkervcp/yolks:wine_devel"
+  ],
+  "inst": [
+   "ghcr.io/parkervcp/installers:debian"
+  ],
+  "files": [
+   "games-steamcmd/pixark/egg-pix-a-r-k.json",
+   "games-steamcmd/pixark/egg-pterodactyl-pix-a-r-k.json"
+  ]
+ },
+ {
+  "repo": "games-steamcmd",
+  "dir": "plains_of_pain",
+  "names": [
+   "Plains of Pain"
+  ],
+  "imgs": [
+   "ghcr.io/parkervcp/steamcmd:debian",
+   "ghcr.io/parkervcp/steamcmd:ubuntu"
+  ],
+  "inst": [
+   "ghcr.io/pelican-eggs/installers:debian"
+  ],
+  "files": [
+   "games-steamcmd/plains_of_pain/egg-plains-of-pain.json",
+   "games-steamcmd/plains_of_pain/pterodactyl-egg-plains-of-pain.json"
+  ]
+ },
+ {
+  "repo": "games-steamcmd",
+  "dir": "portal_knights",
+  "names": [
+   "Portal Knights"
+  ],
+  "imgs": [
+   "ghcr.io/parkervcp/yolks:wine_staging"
+  ],
+  "inst": [
+   "ghcr.io/parkervcp/installers:debian"
+  ],
+  "files": [
+   "games-steamcmd/portal_knights/egg-portal-knights.json",
+   "games-steamcmd/portal_knights/egg-pterodactyl-portal-knights.json"
+  ]
+ },
+ {
+  "repo": "games-steamcmd",
+  "dir": "post_scriptum",
+  "names": [
+   "Post Scriptum"
+  ],
+  "imgs": [
+   "ghcr.io/parkervcp/steamcmd:debian"
+  ],
+  "inst": [
+   "ghcr.io/parkervcp/installers:debian"
+  ],
+  "files": [
+   "games-steamcmd/post_scriptum/egg-post-scriptum.json",
+   "games-steamcmd/post_scriptum/egg-pterodactyl-post-scriptum.json"
+  ]
+ },
+ {
+  "repo": "games-steamcmd",
+  "dir": "project_zomboid",
+  "names": [
+   "Project Zomboid"
+  ],
+  "imgs": [
+   "ghcr.io/parkervcp/steamcmd:debian"
+  ],
+  "inst": [
+   "ghcr.io/parkervcp/installers:debian"
+  ],
+  "files": [
+   "games-steamcmd/project_zomboid/egg-project-zomboid.json",
+   "games-steamcmd/project_zomboid/egg-pterodactyl-project-zomboid.json"
+  ]
+ },
+ {
+  "repo": "games-steamcmd",
+  "dir": "puck",
+  "names": [
+   "Puck"
+  ],
+  "imgs": [
+   "ghcr.io/parkervcp/steamcmd:debian"
+  ],
+  "inst": [
+   "ghcr.io/pelican-eggs/installers:debian"
+  ],
+  "files": [
+   "games-steamcmd/puck/egg-puck.json"
+  ]
+ },
+ {
+  "repo": "games-steamcmd",
+  "dir": "qanga",
+  "names": [
+   "QANGA"
+  ],
+  "imgs": [
+   "ghcr.io/parkervcp/steamcmd:debian"
+  ],
+  "inst": [
+   "ghcr.io/pelican-eggs/installers:debian"
+  ],
+  "files": [
+   "games-steamcmd/qanga/egg-pterodactyl-q-a-n-g-a.json",
+   "games-steamcmd/qanga/egg-q-a-n-g-a.json"
+  ]
+ },
+ {
+  "repo": "games-steamcmd",
+  "dir": "quake_live",
+  "names": [
+   "Quake Live"
+  ],
+  "imgs": [
+   "ghcr.io/parkervcp/steamcmd:debian"
+  ],
+  "inst": [
+   "ghcr.io/parkervcp/installers:debian"
+  ],
+  "files": [
+   "games-steamcmd/quake_live/egg-pterodactyl-quake-live.json",
+   "games-steamcmd/quake_live/egg-quake-live.json"
+  ]
+ },
+ {
+  "repo": "games-steamcmd",
+  "dir": "resonite",
+  "names": [
+   "Resonite"
+  ],
+  "imgs": [
+   "ghcr.io/pelican-eggs/steamcmd:dotnet"
+  ],
+  "inst": [
+   "ghcr.io/parkervcp/installers:debian"
+  ],
+  "files": [
+   "games-steamcmd/resonite/egg-pterodactyl-resonite.json",
+   "games-steamcmd/resonite/egg-resonite.json"
+  ]
+ },
+ {
+  "repo": "games-steamcmd",
+  "dir": "rising_world/legacy",
+  "names": [
+   "Rising World Java Legacy"
+  ],
+  "imgs": [
+   "ghcr.io/parkervcp/yolks:java_8"
+  ],
+  "inst": [
+   "ghcr.io/parkervcp/installers:debian"
+  ],
+  "files": [
+   "games-steamcmd/rising_world/legacy/egg-pterodactyl-rising-world-java-legacy.json",
+   "games-steamcmd/rising_world/legacy/egg-rising-world-java-legacy.json"
+  ]
+ },
+ {
+  "repo": "games-steamcmd",
+  "dir": "rising_world/unity",
+  "names": [
+   "Rising World Unity"
+  ],
+  "imgs": [
+   "ghcr.io/parkervcp/games:source"
+  ],
+  "inst": [
+   "ghcr.io/parkervcp/installers:debian"
+  ],
+  "files": [
+   "games-steamcmd/rising_world/unity/egg-pterodactyl-rising-world-unity.json",
+   "games-steamcmd/rising_world/unity/egg-rising-world-unity.json"
+  ]
+ },
+ {
+  "repo": "games-steamcmd",
+  "dir": "risk_of_rain_2",
+  "names": [
+   "Risk of Rain 2"
+  ],
+  "imgs": [
+   "ghcr.io/parkervcp/yolks:wine_latest"
+  ],
+  "inst": [
+   "ghcr.io/parkervcp/installers:debian"
+  ],
+  "files": [
+   "games-steamcmd/risk_of_rain_2/egg-pterodactyl-risk-of-rain2.json",
+   "games-steamcmd/risk_of_rain_2/egg-risk-of-rain2.json"
+  ]
+ },
+ {
+  "repo": "games-steamcmd",
+  "dir": "runescape_dragonwilds",
+  "names": [
+   "RuneScape: Dragonwilds"
+  ],
+  "imgs": [
+   "ghcr.io/pelican-eggs/steamcmd:debian"
+  ],
+  "inst": [
+   "ghcr.io/pelican-eggs/installers:debian"
+  ],
+  "files": [
+   "games-steamcmd/runescape_dragonwilds/egg-pterodactyl-runescape-dragonwilds.json"
+  ]
+ },
+ {
+  "repo": "games-steamcmd",
+  "dir": "rust/rust_autowipe",
+  "names": [
+   "Rust Autowipe"
+  ],
+  "imgs": [
+   "ghcr.io/pterodactyl/games:rust"
+  ],
+  "inst": [
+   "ghcr.io/parkervcp/installers:debian"
+  ],
+  "files": [
+   "games-steamcmd/rust/rust_autowipe/egg-pterodactyl-rust-autowipe.json"
+  ]
+ },
+ {
+  "repo": "games-steamcmd",
+  "dir": "rust/rust_staging",
+  "names": [
+   "Rust Staging"
+  ],
+  "imgs": [
+   "ghcr.io/pterodactyl/games:rust"
+  ],
+  "inst": [
+   "ghcr.io/parkervcp/installers:debian"
+  ],
+  "files": [
+   "games-steamcmd/rust/rust_staging/egg-pterodactyl-rust-staging.json"
+  ]
+ },
+ {
+  "repo": "games-steamcmd",
+  "dir": "rust/vanilla",
+  "names": [
+   "Rust"
+  ],
+  "imgs": [
+   "ghcr.io/pelican-eggs/games:rust"
+  ],
+  "inst": [
+   "ghcr.io/pelican-eggs/installers:debian"
+  ],
+  "files": [
+   "games-steamcmd/rust/vanilla/egg-pterodactyl-rust.json"
+  ]
+ },
+ {
+  "repo": "games-steamcmd",
+  "dir": "satisfactory",
+  "names": [
+   "Satisfactory"
+  ],
+  "imgs": [
+   "ghcr.io/parkervcp/steamcmd:debian"
+  ],
+  "inst": [
+   "ghcr.io/parkervcp/installers:debian"
+  ],
+  "files": [
+   "games-steamcmd/satisfactory/egg-pterodactyl-satisfactory.json",
+   "games-steamcmd/satisfactory/egg-satisfactory.json"
+  ]
+ },
+ {
+  "repo": "games-steamcmd",
+  "dir": "scpsl/dedicated",
+  "names": [
+   "SCP:SL"
+  ],
+  "imgs": [
+   "ghcr.io/parkervcp/yolks:mono_latest"
+  ],
+  "inst": [
+   "ghcr.io/parkervcp/installers:debian"
+  ],
+  "files": [
+   "games-steamcmd/scpsl/dedicated/egg-pterodactyl-s-c-p--s-l.json",
+   "games-steamcmd/scpsl/dedicated/egg-s-c-p--s-l.json"
+  ]
+ },
+ {
+  "repo": "games-steamcmd",
+  "dir": "scpsl/exiled",
+  "names": [
+   "SCP:SL - Exiled"
+  ],
+  "imgs": [
+   "ghcr.io/parkervcp/yolks:mono_latest"
+  ],
+  "inst": [
+   "ghcr.io/parkervcp/installers:debian"
+  ],
+  "files": [
+   "games-steamcmd/scpsl/exiled/pterodactyl-egg-s-c-p-s-l-exiled.json"
+  ]
+ },
+ {
+  "repo": "games-steamcmd",
+  "dir": "smalland_survive_the_wilds",
+  "names": [
+   "Smalland: Survive the Wilds"
+  ],
+  "imgs": [
+   "ghcr.io/parkervcp/steamcmd:debian"
+  ],
+  "inst": [
+   "ghcr.io/parkervcp/installers:debian"
+  ],
+  "files": [
+   "games-steamcmd/smalland_survive_the_wilds/egg-pterodactyl-smalland--survive-the-wilds.json",
+   "games-steamcmd/smalland_survive_the_wilds/egg-smalland--survive-the-wilds.json"
+  ]
+ },
+ {
+  "repo": "games-steamcmd",
+  "dir": "solace_crafting",
+  "names": [
+   "Solace Crafting"
+  ],
+  "imgs": [
+   "ghcr.io/parkervcp/games:source"
+  ],
+  "inst": [
+   "ghcr.io/parkervcp/installers:debian"
+  ],
+  "files": [
+   "games-steamcmd/solace_crafting/egg-pterodactyl-solace-crafting.json",
+   "games-steamcmd/solace_crafting/egg-solace-crafting.json"
+  ]
+ },
+ {
+  "repo": "games-steamcmd",
+  "dir": "soldat",
+  "names": [
+   "Soldat"
+  ],
+  "imgs": [
+   "ghcr.io/parkervcp/steamcmd:debian"
+  ],
+  "inst": [
+   "ghcr.io/parkervcp/installers:debian"
+  ],
+  "files": [
+   "games-steamcmd/soldat/egg-pterodactyl-soldat.json",
+   "games-steamcmd/soldat/egg-soldat.json"
+  ]
+ },
+ {
+  "repo": "games-steamcmd",
+  "dir": "sonsoftheforest",
+  "names": [
+   "Sons Of The Forest"
+  ],
+  "imgs": [
+   "ghcr.io/parkervcp/yolks:wine_latest"
+  ],
+  "inst": [
+   "ghcr.io/parkervcp/installers:debian"
+  ],
+  "files": [
+   "games-steamcmd/sonsoftheforest/egg-pterodactyl-sons-of-the-forest.json",
+   "games-steamcmd/sonsoftheforest/egg-sons-of-the-forest.json"
+  ]
+ },
+ {
+  "repo": "games-steamcmd",
+  "dir": "soulmask",
+  "names": [
+   "Soulmask"
+  ],
+  "imgs": [
+   "ghcr.io/pelican-eggs/steamcmd:debian"
+  ],
+  "inst": [
+   "ghcr.io/pelican-eggs/installers:debian"
+  ],
+  "files": [
+   "games-steamcmd/soulmask/egg-pterodactyl-soulmask.json"
+  ]
+ },
+ {
+  "repo": "games-steamcmd",
+  "dir": "sourcecoop",
+  "names": [
+   "SourceCoop"
+  ],
+  "imgs": [
+   "ghcr.io/parkervcp/steamcmd:debian"
+  ],
+  "inst": [
+   "ghcr.io/parkervcp/installers:debian"
+  ],
+  "files": [
+   "games-steamcmd/sourcecoop/egg-pterodactyl-source-coop.json",
+   "games-steamcmd/sourcecoop/egg-source-coop.json"
+  ]
+ },
+ {
+  "repo": "games-steamcmd",
+  "dir": "space_engineers/default",
+  "names": [
+   "Space Engineers"
+  ],
+  "imgs": [
+   "ghcr.io/parkervcp/yolks:wine_latest"
+  ],
+  "inst": [
+   "ghcr.io/parkervcp/installers:debian"
+  ],
+  "files": [
+   "games-steamcmd/space_engineers/default/egg-pterodactyl-space-engineers.json",
+   "games-steamcmd/space_engineers/default/egg-space-engineers.json"
+  ]
+ },
+ {
+  "repo": "games-steamcmd",
+  "dir": "space_engineers/torch",
+  "names": [
+   "Space Engineers - Torch Server"
+  ],
+  "imgs": [
+   "ghcr.io/parkervcp/yolks:wine_latest"
+  ],
+  "inst": [
+   "ghcr.io/parkervcp/installers:debian"
+  ],
+  "files": [
+   "games-steamcmd/space_engineers/torch/egg-pterodactyl-space-engineers--torch-server.json"
+  ]
+ },
+ {
+  "repo": "games-steamcmd",
+  "dir": "squad",
+  "names": [
+   "Squad",
+   "Squad Wine"
+  ],
+  "imgs": [
+   "ghcr.io/parkervcp/steamcmd:debian",
+   "ghcr.io/parkervcp/yolks:wine_latest"
+  ],
+  "inst": [
+   "ghcr.io/parkervcp/installers:debian"
+  ],
+  "files": [
+   "games-steamcmd/squad/egg-pterodactyl-squad.json",
+   "games-steamcmd/squad/egg-squad-wine.json",
+   "games-steamcmd/squad/egg-squad.json"
+  ]
+ },
+ {
+  "repo": "games-steamcmd",
+  "dir": "star_rupture",
+  "names": [
+   "StarRupture"
+  ],
+  "imgs": [
+   "ghcr.io/parkervcp/steamcmd:proton"
+  ],
+  "inst": [
+   "ghcr.io/parkervcp/installers:debian"
+  ],
+  "files": [
+   "games-steamcmd/star_rupture/egg-pterodactyl-star-rupture.json",
+   "games-steamcmd/star_rupture/egg-star-rupture.json"
+  ]
+ },
+ {
+  "repo": "games-steamcmd",
+  "dir": "starbound",
+  "names": [
+   "Starbound"
+  ],
+  "imgs": [
+   "ghcr.io/parkervcp/games:source"
+  ],
+  "inst": [
+   "ghcr.io/parkervcp/installers:debian"
+  ],
+  "files": [
+   "games-steamcmd/starbound/egg-pterodactyl-starbound.json",
+   "games-steamcmd/starbound/egg-starbound.json"
+  ]
+ },
+ {
+  "repo": "games-steamcmd",
+  "dir": "stationeers/stationeers_bepinex",
+  "names": [
+   "Stationeers (BepInEx)"
+  ],
+  "imgs": [
+   "ghcr.io/parkervcp/steamcmd:ubuntu"
+  ],
+  "inst": [
+   "ghcr.io/parkervcp/installers:debian"
+  ],
+  "files": [
+   "games-steamcmd/stationeers/stationeers_bepinex/egg-pterodactyl-stationeers--bep-in-ex.json",
+   "games-steamcmd/stationeers/stationeers_bepinex/egg-stationeers--bep-in-ex.json"
+  ]
+ },
+ {
+  "repo": "games-steamcmd",
+  "dir": "stationeers/stationeers_vanilla",
+  "names": [
+   "Stationeers"
+  ],
+  "imgs": [
+   "ghcr.io/parkervcp/steamcmd:ubuntu"
+  ],
+  "inst": [
+   "ghcr.io/parkervcp/installers:debian"
+  ],
+  "files": [
+   "games-steamcmd/stationeers/stationeers_vanilla/egg-pterodactyl-stationeers.json",
+   "games-steamcmd/stationeers/stationeers_vanilla/egg-stationeers.json"
+  ]
+ },
+ {
+  "repo": "games-steamcmd",
+  "dir": "stormworks",
+  "names": [
+   "Stormworks: Build and Rescue"
+  ],
+  "imgs": [
+   "ghcr.io/parkervcp/yolks:wine_staging"
+  ],
+  "inst": [
+   "ghcr.io/parkervcp/installers:debian"
+  ],
+  "files": [
+   "games-steamcmd/stormworks/egg-pterodactyl-stormworks--build-and-rescue.json",
+   "games-steamcmd/stormworks/egg-stormworks--build-and-rescue.json"
+  ]
+ },
+ {
+  "repo": "games-steamcmd",
+  "dir": "subnautica_nitrox_mod",
+  "names": [
+   "Subnautica"
+  ],
+  "imgs": [
+   "ghcr.io/parkervcp/yolks:dotnet_9",
+   "ghcr.io/parkervcp/yolks:mono_latest"
+  ],
+  "inst": [
+   "ghcr.io/parkervcp/installers:debian"
+  ],
+  "files": [
+   "games-steamcmd/subnautica_nitrox_mod/egg-pterodactyl-subnautica.json",
+   "games-steamcmd/subnautica_nitrox_mod/egg-subnautica.json"
+  ]
+ },
+ {
+  "repo": "games-steamcmd",
+  "dir": "subsistence",
+  "names": [
+   "Subsistence"
+  ],
+  "imgs": [
+   "ghcr.io/pelican-eggs/yolks:wine_latest",
+   "ghcr.io/pelican-eggs/yolks:wine_staging"
+  ],
+  "inst": [
+   "ghcr.io/parkervcp/installers:debian"
+  ],
+  "files": [
+   "games-steamcmd/subsistence/pterodactyl-egg-subsistence.json"
+  ]
+ },
+ {
+  "repo": "games-steamcmd",
+  "dir": "svencoop",
+  "names": [
+   "Sven Co-op"
+  ],
+  "imgs": [
+   "ghcr.io/parkervcp/steamcmd:debian"
+  ],
+  "inst": [
+   "ghcr.io/parkervcp/installers:debian"
+  ],
+  "files": [
+   "games-steamcmd/svencoop/egg-pterodactyl-sven-co-op.json",
+   "games-steamcmd/svencoop/egg-sven-co-op.json"
+  ]
+ },
+ {
+  "repo": "games-steamcmd",
+  "dir": "swords_'n_Magic_and_Stuff",
+  "names": [
+   "Swords 'n Magic and Stuff"
+  ],
+  "imgs": [
+   "ghcr.io/pelican-eggs/yolks:wine_latest"
+  ],
+  "inst": [
+   "ghcr.io/pelican-eggs/installers:debian"
+  ],
+  "files": [
+   "games-steamcmd/swords_'n_Magic_and_Stuff/egg-pterodactyl-swords-n-magic-and-stuff.json"
+  ]
+ },
+ {
+  "repo": "games-steamcmd",
+  "dir": "team_fortress_2_classic",
+  "names": [
+   "Team Fortress 2 Classic"
+  ],
+  "imgs": [
+   "ghcr.io/parkervcp/steamcmd:debian"
+  ],
+  "inst": [
+   "ghcr.io/parkervcp/installers:debian"
+  ],
+  "files": [
+   "games-steamcmd/team_fortress_2_classic/egg-pterodactyl-team-fortress2-classic.json",
+   "games-steamcmd/team_fortress_2_classic/egg-team-fortress2-classic.json"
+  ]
+ },
+ {
+  "repo": "games-steamcmd",
+  "dir": "terratech_worlds",
+  "names": [
+   "TerraTech Worlds"
+  ],
+  "imgs": [
+   "ghcr.io/parkervcp/steamcmd:proton"
+  ],
+  "inst": [
+   "ghcr.io/parkervcp/installers:debian"
+  ],
+  "files": [
+   "games-steamcmd/terratech_worlds/egg-pterodactyl-terra-tech-worlds.json",
+   "games-steamcmd/terratech_worlds/egg-terra-tech-worlds.json"
+  ]
+ },
+ {
+  "repo": "games-steamcmd",
+  "dir": "the_bus",
+  "names": [
+   "The Bus"
+  ],
+  "imgs": [
+   "ghcr.io/parkervcp/steamcmd:debian"
+  ],
+  "inst": [
+   "ghcr.io/pelican-eggs/installers:debian"
+  ],
+  "files": [
+   "games-steamcmd/the_bus/egg-the-bus.json",
+   "games-steamcmd/the_bus/pterodactyl-egg-the-bus.json"
+  ]
+ },
+ {
+  "repo": "games-steamcmd",
+  "dir": "the_forest",
+  "names": [
+   "The Forest"
+  ],
+  "imgs": [
+   "ghcr.io/parkervcp/yolks:wine_latest"
+  ],
+  "inst": [
+   "ghcr.io/parkervcp/installers:debian"
+  ],
+  "files": [
+   "games-steamcmd/the_forest/egg-pterodactyl-the-forest.json",
+   "games-steamcmd/the_forest/egg-the-forest.json"
+  ]
+ },
+ {
+  "repo": "games-steamcmd",
+  "dir": "the_isle/evrima",
+  "names": [
+   "The Isle"
+  ],
+  "imgs": [
+   "ghcr.io/parkervcp/steamcmd:debian"
+  ],
+  "inst": [
+   "ghcr.io/parkervcp/installers:debian"
+  ],
+  "files": [
+   "games-steamcmd/the_isle/evrima/egg-pterodactyl-the-isle.json",
+   "games-steamcmd/the_isle/evrima/egg-the-isle.json"
+  ]
+ },
+ {
+  "repo": "games-steamcmd",
+  "dir": "the_ship",
+  "names": [
+   "The Ship: Murder Party"
+  ],
+  "imgs": [
+   "ghcr.io/parkervcp/yolks:wine_latest"
+  ],
+  "inst": [
+   "ghcr.io/parkervcp/installers:debian"
+  ],
+  "files": [
+   "games-steamcmd/the_ship/egg-pterodactyl-the-ship.json"
+  ]
+ },
+ {
+  "repo": "games-steamcmd",
+  "dir": "thefront",
+  "names": [
+   "The Front"
+  ],
+  "imgs": [
+   "ghcr.io/parkervcp/steamcmd:debian"
+  ],
+  "inst": [
+   "ghcr.io/parkervcp/installers:debian"
+  ],
+  "files": [
+   "games-steamcmd/thefront/egg-pterodactyl-the-front.json",
+   "games-steamcmd/thefront/egg-the-front.json"
+  ]
+ },
+ {
+  "repo": "games-steamcmd",
+  "dir": "tower_unite",
+  "names": [
+   "Tower Unite"
+  ],
+  "imgs": [
+   "ghcr.io/pelican-eggs/steamcmd:debian"
+  ],
+  "inst": [
+   "ghcr.io/pelican-eggs/installers:debian"
+  ],
+  "files": [
+   "games-steamcmd/tower_unite/egg-pterodactyl-tower-unite.json",
+   "games-steamcmd/tower_unite/egg-tower-unite.json"
+  ]
+ },
+ {
+  "repo": "games-steamcmd",
+  "dir": "truck-simulator/american-truck-simulator",
+  "names": [
+   "American Truck Simulator Dedicated Server"
+  ],
+  "imgs": [
+   "ghcr.io/parkervcp/steamcmd:debian"
+  ],
+  "inst": [
+   "ghcr.io/parkervcp/installers:debian"
+  ],
+  "files": [
+   "games-steamcmd/truck-simulator/american-truck-simulator/egg-american-truck-simulator-dedicated-server.json",
+   "games-steamcmd/truck-simulator/american-truck-simulator/egg-pterodactyl-american-truck-simulator-dedicated-server.json"
+  ]
+ },
+ {
+  "repo": "games-steamcmd",
+  "dir": "truck-simulator/euro-truck-simulator2",
+  "names": [
+   "Euro Truck Simulator 2 Dedicated server"
+  ],
+  "imgs": [
+   "ghcr.io/parkervcp/steamcmd:debian"
+  ],
+  "inst": [
+   "ghcr.io/parkervcp/installers:debian"
+  ],
+  "files": [
+   "games-steamcmd/truck-simulator/euro-truck-simulator2/egg-euro-truck-simulator2-dedicated-server.json",
+   "games-steamcmd/truck-simulator/euro-truck-simulator2/egg-pterodactyl-euro-truck-simulator2-dedicated-server.json"
+  ]
+ },
+ {
+  "repo": "games-steamcmd",
+  "dir": "unturned",
+  "names": [
+   "Unturned"
+  ],
+  "imgs": [
+   "ghcr.io/parkervcp/steamcmd:debian"
+  ],
+  "inst": [
+   "ghcr.io/parkervcp/installers:debian"
+  ],
+  "files": [
+   "games-steamcmd/unturned/egg-pterodactyl-unturned.json",
+   "games-steamcmd/unturned/egg-unturned.json"
+  ]
+ },
+ {
+  "repo": "games-steamcmd",
+  "dir": "v_rising/v_rising_bepinex",
+  "names": [
+   "V Rising BepInEx"
+  ],
+  "imgs": [
+   "ghcr.io/parkervcp/yolks:wine_staging"
+  ],
+  "inst": [
+   "ghcr.io/parkervcp/installers:debian"
+  ],
+  "files": [
+   "games-steamcmd/v_rising/v_rising_bepinex/egg-pterodactyl-v-rising-bep-in-ex.json",
+   "games-steamcmd/v_rising/v_rising_bepinex/egg-v-rising-bep-in-ex.json"
+  ]
+ },
+ {
+  "repo": "games-steamcmd",
+  "dir": "v_rising/v_rising_vanilla",
+  "names": [
+   "V Rising"
+  ],
+  "imgs": [
+   "ghcr.io/parkervcp/yolks:wine_latest",
+   "ghcr.io/parkervcp/yolks:wine_staging"
+  ],
+  "inst": [
+   "ghcr.io/parkervcp/installers:debian"
+  ],
+  "files": [
+   "games-steamcmd/v_rising/v_rising_vanilla/egg-pterodactyl-v-rising.json",
+   "games-steamcmd/v_rising/v_rising_vanilla/egg-v-rising.json"
+  ]
+ },
+ {
+  "repo": "games-steamcmd",
+  "dir": "valheim/valheim_bepinex",
+  "names": [
+   "Valheim BepINex"
+  ],
+  "imgs": [
+   "ghcr.io/parkervcp/games:valheim"
+  ],
+  "inst": [
+   "ghcr.io/parkervcp/installers:debian"
+  ],
+  "files": [
+   "games-steamcmd/valheim/valheim_bepinex/egg-pterodactyl-valheim-bep-i-nex.json"
+  ]
+ },
+ {
+  "repo": "games-steamcmd",
+  "dir": "valheim/valheim_plus",
+  "names": [
+   "Valheim Plus Mod"
+  ],
+  "imgs": [
+   "ghcr.io/parkervcp/games:valheim"
+  ],
+  "inst": [
+   "ghcr.io/parkervcp/installers:debian"
+  ],
+  "files": [
+   "games-steamcmd/valheim/valheim_plus/egg-pterodactyl-valheim-plus-mod.json",
+   "games-steamcmd/valheim/valheim_plus/egg-valheim-plus-mod.json"
+  ]
+ },
+ {
+  "repo": "games-steamcmd",
+  "dir": "valheim/valheim_vanilla",
+  "names": [
+   "Valheim"
+  ],
+  "imgs": [
+   "ghcr.io/parkervcp/games:valheim"
+  ],
+  "inst": [
+   "ghcr.io/parkervcp/installers:debian"
+  ],
+  "files": [
+   "games-steamcmd/valheim/valheim_vanilla/egg-pterodactyl-valheim.json",
+   "games-steamcmd/valheim/valheim_vanilla/egg-valheim.json"
+  ]
+ },
+ {
+  "repo": "games-steamcmd",
+  "dir": "vein",
+  "names": [
+   "VEIN"
+  ],
+  "imgs": [
+   "ghcr.io/parkervcp/steamcmd:debian"
+  ],
+  "inst": [
+   "ghcr.io/parkervcp/installers:debian"
+  ],
+  "files": [
+   "games-steamcmd/vein/egg-pterodactyl-v-e-i-n.json",
+   "games-steamcmd/vein/egg-v-e-i-n.json"
+  ]
+ },
+ {
+  "repo": "games-steamcmd",
+  "dir": "voyagers_of_nera",
+  "names": [
+   "Voyagers of Nera"
+  ],
+  "imgs": [
+   "ghcr.io/parkervcp/yolks:wine_latest"
+  ],
+  "inst": [
+   "ghcr.io/pelican-eggs/installers:debian"
+  ],
+  "files": [
+   "games-steamcmd/voyagers_of_nera/egg-voyagers-of-nera.json",
+   "games-steamcmd/voyagers_of_nera/pterodactyl-egg-voyagers-of-nera.json"
+  ]
+ },
+ {
+  "repo": "games-steamcmd",
+  "dir": "windrose",
+  "names": [
+   "Windrose"
+  ],
+  "imgs": [
+   "ghcr.io/parkervcp/steamcmd:proton"
+  ],
+  "inst": [
+   "ghcr.io/parkervcp/installers:debian"
+  ],
+  "files": [
+   "games-steamcmd/windrose/egg-windrose.json",
+   "games-steamcmd/windrose/pterodactyl-egg-windrose.json"
+  ]
+ },
+ {
+  "repo": "games-steamcmd",
+  "dir": "wreckfest",
+  "names": [
+   "Wreckfest"
+  ],
+  "imgs": [
+   "ghcr.io/pelican-eggs/yolks:wine_latest"
+  ],
+  "inst": [
+   "ghcr.io/pelican-eggs/installers:debian"
+  ],
+  "files": [
+   "games-steamcmd/wreckfest/pterodactyl-egg-wreckfest.json"
+  ]
+ },
+ {
+  "repo": "games-steamcmd",
+  "dir": "wreckfest_2",
+  "names": [
+   "Wreckfest 2"
+  ],
+  "imgs": [
+   "ghcr.io/pelican-eggs/yolks:wine_latest"
+  ],
+  "inst": [
+   "ghcr.io/pelican-eggs/installers:debian"
+  ],
+  "files": [
+   "games-steamcmd/wreckfest_2/egg-pterodactyl-wreckfest2.json"
+  ]
+ },
+ {
+  "repo": "games-steamcmd",
+  "dir": "wurm_unlimited",
+  "names": [
+   "Wurm Unlimited"
+  ],
+  "imgs": [
+   "ghcr.io/parkervcp/steamcmd:debian"
+  ],
+  "inst": [
+   "ghcr.io/parkervcp/installers:debian"
+  ],
+  "files": [
+   "games-steamcmd/wurm_unlimited/egg-pterodactyl-wurm-unlimited.json",
+   "games-steamcmd/wurm_unlimited/egg-wurm-unlimited.json"
+  ]
+ },
+ {
+  "repo": "games-steamcmd",
+  "dir": "zombie_survival_game_online",
+  "names": [
+   "Zombie Survival Game Online"
+  ],
+  "imgs": [
+   "ghcr.io/parkervcp/steamcmd:proton"
+  ],
+  "inst": [
+   "ghcr.io/parkervcp/installers:debian"
+  ],
+  "files": [
+   "games-steamcmd/zombie_survival_game_online/egg-pterodactyl-zombie-survival-game-online.json",
+   "games-steamcmd/zombie_survival_game_online/egg-zombie-survival-game-online.json"
+  ]
+ },
+ {
+  "repo": "games-standalone",
+  "dir": "OneHourOneLife",
+  "names": [
+   "One Hour One Life"
+  ],
+  "imgs": [
+   "ghcr.io/pelican-eggs/yolks:debian"
+  ],
+  "inst": [
+   "ghcr.io/pelican-eggs/installers:debian"
+  ],
+  "files": [
+   "games-standalone/OneHourOneLife/pelican-egg-one-hour-one-life.json",
+   "games-standalone/OneHourOneLife/pterodactyl-egg-one-hour-one-life.json"
+  ]
+ },
+ {
+  "repo": "games-standalone",
+  "dir": "SuperTuxKart",
+  "names": [
+   "SuperTuxKart"
+  ],
+  "imgs": [
+   "ghcr.io/parkervcp/yolks:debian"
+  ],
+  "inst": [
+   "ghcr.io/parkervcp/installers:debian"
+  ],
+  "files": [
+   "games-standalone/SuperTuxKart/egg-pterodactyl-super-tux-kart.json",
+   "games-standalone/SuperTuxKart/egg-super-tux-kart.json"
+  ]
+ },
+ {
+  "repo": "games-standalone",
+  "dir": "among_us/bettercrewlink_server",
+  "names": [
+   "BetterCrewlink Server"
+  ],
+  "imgs": [
+   "ghcr.io/parkervcp/yolks:nodejs_16"
+  ],
+  "inst": [
+   "node:16-bookworm"
+  ],
+  "files": [
+   "games-standalone/among_us/bettercrewlink_server/egg-better-crewlink-server.json",
+   "games-standalone/among_us/bettercrewlink_server/egg-pterodactyl-better-crewlink-server.json"
+  ]
+ },
+ {
+  "repo": "games-standalone",
+  "dir": "among_us/crewlink_server",
+  "names": [
+   "Crewlink server"
+  ],
+  "imgs": [
+   "ghcr.io/parkervcp/yolks:nodejs_16"
+  ],
+  "inst": [
+   "node:16-bookworm"
+  ],
+  "files": [
+   "games-standalone/among_us/crewlink_server/egg-crewlink-server.json",
+   "games-standalone/among_us/crewlink_server/egg-pterodactyl-crewlink-server.json"
+  ]
+ },
+ {
+  "repo": "games-standalone",
+  "dir": "among_us/impostor_server",
+  "names": [
+   "Among Us - Impostor Server"
+  ],
+  "imgs": [
+   "ghcr.io/parkervcp/yolks:dotnet_6",
+   "ghcr.io/parkervcp/yolks:dotnet_7",
+   "ghcr.io/parkervcp/yolks:dotnet_8"
+  ],
+  "inst": [
+   "ghcr.io/parkervcp/installers:debian"
+  ],
+  "files": [
+   "games-standalone/among_us/impostor_server/egg-among-us--impostor-server.json",
+   "games-standalone/among_us/impostor_server/egg-pterodactyl-among-us--impostor-server.json"
+  ]
+ },
+ {
+  "repo": "games-standalone",
+  "dir": "archean",
+  "names": [
+   "Archean"
+  ],
+  "imgs": [
+   "ghcr.io/pelican-eggs/yolks:ubuntu"
+  ],
+  "inst": [
+   "ghcr.io/pelican-eggs/installers:debian"
+  ],
+  "files": [
+   "games-standalone/archean/egg-archean.json",
+   "games-standalone/archean/egg-pterodactyl-archean.json"
+  ]
+ },
+ {
+  "repo": "games-standalone",
+  "dir": "beamng/beammp",
+  "names": [
+   "BeamMP Servers"
+  ],
+  "imgs": [
+   "ghcr.io/parkervcp/yolks:debian"
+  ],
+  "inst": [
+   "ghcr.io/parkervcp/installers:debian"
+  ],
+  "files": [
+   "games-standalone/beamng/beammp/egg-beam-m-p-servers.json",
+   "games-standalone/beamng/beammp/egg-pterodactyl-beam-m-p-servers.json"
+  ]
+ },
+ {
+  "repo": "games-standalone",
+  "dir": "beamng/kissmp",
+  "names": [
+   "KissMP Server"
+  ],
+  "imgs": [
+   "ghcr.io/parkervcp/yolks:debian"
+  ],
+  "inst": [
+   "ghcr.io/parkervcp/installers:debian"
+  ],
+  "files": [
+   "games-standalone/beamng/kissmp/egg-kiss-m-p-server.json",
+   "games-standalone/beamng/kissmp/egg-pterodactyl-kiss-m-p-server.json"
+  ]
+ },
+ {
+  "repo": "games-standalone",
+  "dir": "classicube/mcgalaxy",
+  "names": [
+   "ClassiCube(MGC)"
+  ],
+  "imgs": [
+   "ghcr.io/parkervcp/yolks:mono_latest"
+  ],
+  "inst": [
+   "ghcr.io/parkervcp/installers:debian"
+  ],
+  "files": [
+   "games-standalone/classicube/mcgalaxy/egg-classi-cube--m-g-c.json",
+   "games-standalone/classicube/mcgalaxy/egg-pterodactyl-classi-cube--m-g-c.json"
+  ]
+ },
+ {
+  "repo": "games-standalone",
+  "dir": "clone_hero",
+  "names": [
+   "Clone Hero"
+  ],
+  "imgs": [
+   "ghcr.io/parkervcp/yolks:debian"
+  ],
+  "inst": [
+   "ghcr.io/parkervcp/installers:debian"
+  ],
+  "files": [
+   "games-standalone/clone_hero/egg-clone-hero.json",
+   "games-standalone/clone_hero/egg-pterodactyl-clone-hero.json"
+  ]
+ },
+ {
+  "repo": "games-standalone",
+  "dir": "cs2d",
+  "names": [
+   "CS2D"
+  ],
+  "imgs": [
+   "ghcr.io/parkervcp/games:source"
+  ],
+  "inst": [
+   "ghcr.io/parkervcp/installers:debian"
+  ],
+  "files": [
+   "games-standalone/cs2d/egg-c-s2-d.json",
+   "games-standalone/cs2d/egg-pterodactyl-c-s2-d.json"
+  ]
+ },
+ {
+  "repo": "games-standalone",
+  "dir": "cubeengine/assaultcube",
+  "names": [
+   "AssaultCube"
+  ],
+  "imgs": [
+   "ghcr.io/parkervcp/yolks:debian"
+  ],
+  "inst": [
+   "ghcr.io/parkervcp/installers:debian"
+  ],
+  "files": [
+   "games-standalone/cubeengine/assaultcube/egg-assault-cube.json",
+   "games-standalone/cubeengine/assaultcube/egg-pterodactyl-assault-cube.json"
+  ]
+ },
+ {
+  "repo": "games-standalone",
+  "dir": "cubeengine/cube2",
+  "names": [
+   "Cube 2: Sauerbraten"
+  ],
+  "imgs": [
+   "ghcr.io/parkervcp/yolks:debian"
+  ],
+  "inst": [
+   "ghcr.io/parkervcp/installers:debian"
+  ],
+  "files": [
+   "games-standalone/cubeengine/cube2/egg-cube2--sauerbraten.json",
+   "games-standalone/cubeengine/cube2/egg-pterodactyl-cube2--sauerbraten.json"
+  ]
+ },
+ {
+  "repo": "games-standalone",
+  "dir": "daggerfall_online",
+  "names": [
+   "Daggerfall Online"
+  ],
+  "imgs": [
+   "ghcr.io/pelican-eggs/yolks:nodejs_22",
+   "ghcr.io/pelican-eggs/yolks:nodejs_23",
+   "ghcr.io/pelican-eggs/yolks:nodejs_24",
+   "ghcr.io/pelican-eggs/yolks:nodejs_25",
+   "ghcr.io/pelican-eggs/yolks:nodejs_26"
+  ],
+  "inst": [
+   "node:22-trixie-slim"
+  ],
+  "files": [
+   "games-standalone/daggerfall_online/egg-daggerfall-online.json"
+  ]
+ },
+ {
+  "repo": "games-standalone",
+  "dir": "ddracenetwork",
+  "names": [
+   "DDRaceNetwork"
+  ],
+  "imgs": [
+   "ghcr.io/parkervcp/yolks:debian"
+  ],
+  "inst": [
+   "ghcr.io/parkervcp/installers:debian"
+  ],
+  "files": [
+   "games-standalone/ddracenetwork/egg-d-d-race-network.json",
+   "games-standalone/ddracenetwork/egg-pterodactyl-d-d-race-network.json"
+  ]
+ },
+ {
+  "repo": "games-standalone",
+  "dir": "doom/zandronum",
+  "names": [
+   "Zandronum"
+  ],
+  "imgs": [
+   "ghcr.io/parkervcp/yolks:debian"
+  ],
+  "inst": [
+   "ghcr.io/parkervcp/installers:alpine"
+  ],
+  "files": [
+   "games-standalone/doom/zandronum/egg-pterodactyl-zandronum.json",
+   "games-standalone/doom/zandronum/egg-zandronum.json"
+  ]
+ },
+ {
+  "repo": "games-standalone",
+  "dir": "eft/sit",
+  "names": [
+   "Stay In Tarkov"
+  ],
+  "imgs": [
+   "ghcr.io/parkervcp/yolks:debian"
+  ],
+  "inst": [
+   "ghcr.io/parkervcp/installers:debian"
+  ],
+  "files": [
+   "games-standalone/eft/sit/egg-pterodactyl-stay-in-tarkov.json",
+   "games-standalone/eft/sit/egg-stay-in-tarkov.json"
+  ]
+ },
+ {
+  "repo": "games-standalone",
+  "dir": "eft/spt",
+  "names": [
+   "Single Player Tarkov"
+  ],
+  "imgs": [
+   "ghcr.io/parkervcp/yolks:ubuntu",
+   "ghcr.io/parkervcp/yolks:wine_latest"
+  ],
+  "inst": [
+   "ghcr.io/parkervcp/installers:alpine"
+  ],
+  "files": [
+   "games-standalone/eft/spt/egg-single-player-tarkov.json"
+  ]
+ },
+ {
+  "repo": "games-standalone",
+  "dir": "factorio/clusterio",
+  "names": [
+   "Clusterio"
+  ],
+  "imgs": [
+   "ghcr.io/parkervcp/yolks:nodejs_18",
+   "ghcr.io/parkervcp/yolks:nodejs_19",
+   "ghcr.io/parkervcp/yolks:nodejs_20",
+   "ghcr.io/parkervcp/yolks:nodejs_21"
+  ],
+  "inst": [
+   "node:21-bookworm-slim"
+  ],
+  "files": [
+   "games-standalone/factorio/clusterio/egg-clusterio.json",
+   "games-standalone/factorio/clusterio/egg-pterodactyl-clusterio.json"
+  ]
+ },
+ {
+  "repo": "games-standalone",
+  "dir": "factorio/factorio-modupdate",
+  "names": [
+   "Factorio-ModUpdate"
+  ],
+  "imgs": [
+   "ghcr.io/parkervcp/yolks:debian"
+  ],
+  "inst": [
+   "ghcr.io/parkervcp/installers:debian"
+  ],
+  "files": [
+   "games-standalone/factorio/factorio-modupdate/egg-factorio--mod-update.json",
+   "games-standalone/factorio/factorio-modupdate/egg-pterodactyl-factorio--mod-update.json"
+  ]
+ },
+ {
+  "repo": "games-standalone",
+  "dir": "factorio/factorio",
+  "names": [
+   "Factorio",
+   "Factorio ARM64"
+  ],
+  "imgs": [
+   "ghcr.io/parkervcp/yolks:box64",
+   "ghcr.io/parkervcp/yolks:debian"
+  ],
+  "inst": [
+   "ghcr.io/parkervcp/installers:debian"
+  ],
+  "files": [
+   "games-standalone/factorio/factorio/egg-factorio-a-r-m64.json",
+   "games-standalone/factorio/factorio/egg-pterodactyl-factorio-a-r-m64.json",
+   "games-standalone/factorio/factorio/egg-pterodactyl-factorio.json"
+  ]
+ },
+ {
+  "repo": "games-standalone",
+  "dir": "foundry_vtt",
+  "names": [
+   "Foundry VTT"
+  ],
+  "imgs": [
+   "ghcr.io/parkervcp/yolks:nodejs_18",
+   "ghcr.io/parkervcp/yolks:nodejs_20",
+   "ghcr.io/pelican-eggs/yolks:nodejs_24"
+  ],
+  "inst": [
+   "ghcr.io/parkervcp/installers:debian"
+  ],
+  "files": [
+   "games-standalone/foundry_vtt/egg-foundry-v-t-t.json",
+   "games-standalone/foundry_vtt/egg-pterodactyl-foundry-v-t-t.json"
+  ]
+ },
+ {
+  "repo": "games-standalone",
+  "dir": "ftl_tachyon",
+  "names": [
+   "Tachyon"
+  ],
+  "imgs": [
+   "ghcr.io/pterodactyl/yolks:java_11"
+  ],
+  "inst": [
+   "ghcr.io/parkervcp/installers:debian"
+  ],
+  "files": [
+   "games-standalone/ftl_tachyon/egg-pterodactyl-tachyon.json",
+   "games-standalone/ftl_tachyon/egg-tachyon.json"
+  ]
+ },
+ {
+  "repo": "games-standalone",
+  "dir": "gta/altv",
+  "names": [
+   "alt:V"
+  ],
+  "imgs": [
+   "ghcr.io/parkervcp/games:altv"
+  ],
+  "inst": [
+   "ghcr.io/parkervcp/installers:debian"
+  ],
+  "files": [
+   "games-standalone/gta/altv/egg-alt--v.json",
+   "games-standalone/gta/altv/egg-pterodactyl-alt--v.json"
+  ]
+ },
+ {
+  "repo": "games-standalone",
+  "dir": "gta/fivem",
+  "names": [
+   "FiveM"
+  ],
+  "imgs": [
+   "ghcr.io/parkervcp/yolks:debian"
+  ],
+  "inst": [
+   "ghcr.io/parkervcp/installers:debian"
+  ],
+  "files": [
+   "games-standalone/gta/fivem/egg-five-m.json",
+   "games-standalone/gta/fivem/egg-pterodactyl-five-m.json"
+  ]
+ },
+ {
+  "repo": "games-standalone",
+  "dir": "gta/gtac",
+  "names": [
+   "Grand Theft Auto Connected"
+  ],
+  "imgs": [
+   "ghcr.io/parkervcp/yolks:debian"
+  ],
+  "inst": [
+   "ghcr.io/parkervcp/installers:debian"
+  ],
+  "files": [
+   "games-standalone/gta/gtac/egg-grand-theft-auto-connected.json",
+   "games-standalone/gta/gtac/egg-pterodactyl-grand-theft-auto-connected.json"
+  ]
+ },
+ {
+  "repo": "games-standalone",
+  "dir": "gta/mtasa",
+  "names": [
+   "Multi Theft Auto"
+  ],
+  "imgs": [
+   "ghcr.io/parkervcp/games:mta"
+  ],
+  "inst": [
+   "ghcr.io/parkervcp/installers:ubuntu"
+  ],
+  "files": [
+   "games-standalone/gta/mtasa/egg-multi-theft-auto.json",
+   "games-standalone/gta/mtasa/egg-pterodactyl-multi-theft-auto.json"
+  ]
+ },
+ {
+  "repo": "games-standalone",
+  "dir": "gta/openmp",
+  "names": [
+   "OpenMP"
+  ],
+  "imgs": [
+   "ghcr.io/parkervcp/games:samp"
+  ],
+  "inst": [
+   "ghcr.io/parkervcp/installers:debian"
+  ],
+  "files": [
+   "games-standalone/gta/openmp/egg-open-m-p.json",
+   "games-standalone/gta/openmp/egg-pterodactyl-open-m-p.json"
+  ]
+ },
+ {
+  "repo": "games-standalone",
+  "dir": "gta/ragecoop",
+  "names": [
+   "RageCOOP"
+  ],
+  "imgs": [
+   "ghcr.io/parkervcp/yolks:debian"
+  ],
+  "inst": [
+   "ghcr.io/parkervcp/installers:debian"
+  ],
+  "files": [
+   "games-standalone/gta/ragecoop/egg-pterodactyl-rage-c-o-o-p.json",
+   "games-standalone/gta/ragecoop/egg-rage-c-o-o-p.json"
+  ]
+ },
+ {
+  "repo": "games-standalone",
+  "dir": "gta/ragemp",
+  "names": [
+   "Rage.MP"
+  ],
+  "imgs": [
+   "ghcr.io/parkervcp/yolks:debian"
+  ],
+  "inst": [
+   "ghcr.io/parkervcp/installers:debian"
+  ],
+  "files": [
+   "games-standalone/gta/ragemp/egg-pterodactyl-rage--m-p.json",
+   "games-standalone/gta/ragemp/egg-rage--m-p.json"
+  ]
+ },
+ {
+  "repo": "games-standalone",
+  "dir": "gta/samp",
+  "names": [
+   "SA-MP"
+  ],
+  "imgs": [
+   "ghcr.io/parkervcp/games:samp"
+  ],
+  "inst": [
+   "ghcr.io/parkervcp/installers:debian"
+  ],
+  "files": [
+   "games-standalone/gta/samp/egg-pterodactyl-s-a--m-p.json",
+   "games-standalone/gta/samp/egg-s-a--m-p.json"
+  ]
+ },
+ {
+  "repo": "games-standalone",
+  "dir": "hogwarp",
+  "names": [
+   "Hogwarp"
+  ],
+  "imgs": [
+   "ghcr.io/parkervcp/yolks:wine_latest"
+  ],
+  "inst": [
+   "ghcr.io/parkervcp/installers:debian"
+  ],
+  "files": [
+   "games-standalone/hogwarp/egg-hogwarp.json",
+   "games-standalone/hogwarp/egg-pterodactyl-hogwarp.json"
+  ]
+ },
+ {
+  "repo": "games-standalone",
+  "dir": "hytale",
+  "names": [
+   "Hytale"
+  ],
+  "imgs": [
+   "ghcr.io/pelican-eggs/games:hytale"
+  ],
+  "inst": [
+   "ghcr.io/pelican-eggs/installers:debian"
+  ],
+  "files": [
+   "games-standalone/hytale/pterodactyl-egg-hytale.json"
+  ]
+ },
+ {
+  "repo": "games-standalone",
+  "dir": "ksp",
+  "names": [
+   "KSP DMP"
+  ],
+  "imgs": [
+   "ghcr.io/parkervcp/yolks:mono_latest"
+  ],
+  "inst": [
+   "ghcr.io/parkervcp/installers:debian"
+  ],
+  "files": [
+   "games-standalone/ksp/egg-k-s-p-d-m-p.json",
+   "games-standalone/ksp/egg-pterodactyl-k-s-p-d-m-p.json"
+  ]
+ },
+ {
+  "repo": "games-standalone",
+  "dir": "leaguesandbox",
+  "names": [
+   "LeagueSandbox"
+  ],
+  "imgs": [
+   "ghcr.io/parkervcp/yolks:dotnet_6"
+  ],
+  "inst": [
+   "bitnami/dotnet-sdk:6-debian-11"
+  ],
+  "files": [
+   "games-standalone/leaguesandbox/egg-league-sandbox.json",
+   "games-standalone/leaguesandbox/egg-pterodactyl-league-sandbox.json"
+  ]
+ },
+ {
+  "repo": "games-standalone",
+  "dir": "losangelescrimes",
+  "names": [
+   "LAC-Online Public Server"
+  ],
+  "imgs": [
+   "ghcr.io/parkervcp/yolks:debian"
+  ],
+  "inst": [
+   "ghcr.io/parkervcp/installers:debian"
+  ],
+  "files": [
+   "games-standalone/losangelescrimes/egg-l-a-c--online-public-server.json",
+   "games-standalone/losangelescrimes/egg-pterodactyl-l-a-c--online-public-server.json"
+  ]
+ },
+ {
+  "repo": "games-standalone",
+  "dir": "mindustry",
+  "names": [
+   "Mindustry"
+  ],
+  "imgs": [
+   "ghcr.io/parkervcp/yolks:java_11"
+  ],
+  "inst": [
+   "ghcr.io/parkervcp/installers:debian"
+  ],
+  "files": [
+   "games-standalone/mindustry/egg-mindustry.json",
+   "games-standalone/mindustry/egg-pterodactyl-mindustry.json"
+  ]
+ },
+ {
+  "repo": "games-standalone",
+  "dir": "minetest",
+  "names": [
+   "Minetest"
+  ],
+  "imgs": [
+   "ghcr.io/parkervcp/games:minetest"
+  ],
+  "inst": [
+   "ghcr.io/parkervcp/installers:debian"
+  ],
+  "files": [
+   "games-standalone/minetest/egg-minetest.json",
+   "games-standalone/minetest/egg-pterodactyl-minetest.json"
+  ]
+ },
+ {
+  "repo": "games-standalone",
+  "dir": "mohaa",
+  "names": [
+   "mohaa"
+  ],
+  "imgs": [
+   "ghcr.io/parkervcp/games:mohaa"
+  ],
+  "inst": [
+   "ghcr.io/parkervcp/installers:alpine"
+  ],
+  "files": [
+   "games-standalone/mohaa/egg-mohaa.json",
+   "games-standalone/mohaa/egg-pterodactyl-mohaa.json"
+  ]
+ },
+ {
+  "repo": "games-standalone",
+  "dir": "nazi_zombies_portable",
+  "names": [
+   "Nazi Zombies: Portable"
+  ],
+  "imgs": [
+   "ghcr.io/parkervcp/yolks:ubuntu"
+  ],
+  "inst": [
+   "ghcr.io/parkervcp/installers:alpine"
+  ],
+  "files": [
+   "games-standalone/nazi_zombies_portable/egg-nazi-zombies-portable.json",
+   "games-standalone/nazi_zombies_portable/egg-pterodactyl-nazi-zombies--portable.json"
+  ]
+ },
+ {
+  "repo": "games-standalone",
+  "dir": "neverwinter_nights_ee",
+  "names": [
+   "Neverwinter Nights: Enhanced Edition"
+  ],
+  "imgs": [
+   "ghcr.io/parkervcp/yolks:debian"
+  ],
+  "inst": [
+   "ghcr.io/parkervcp/installers:debian"
+  ],
+  "files": [
+   "games-standalone/neverwinter_nights_ee/egg-neverwinter-nights--enhanced-edition.json",
+   "games-standalone/neverwinter_nights_ee/egg-pterodactyl-neverwinter-nights--enhanced-edition.json"
+  ]
+ },
+ {
+  "repo": "games-standalone",
+  "dir": "openarena",
+  "names": [
+   "OpenArena"
+  ],
+  "imgs": [
+   "ghcr.io/parkervcp/yolks:debian"
+  ],
+  "inst": [
+   "ghcr.io/parkervcp/installers:debian"
+  ],
+  "files": [
+   "games-standalone/openarena/egg-open-arena.json",
+   "games-standalone/openarena/egg-pterodactyl-open-arena.json"
+  ]
+ },
+ {
+  "repo": "games-standalone",
+  "dir": "openra/openra_dune2000",
+  "names": [
+   "OpenRA - Dune2000"
+  ],
+  "imgs": [
+   "ghcr.io/parkervcp/yolks:mono_latest"
+  ],
+  "inst": [
+   "ghcr.io/parkervcp/installers:debian"
+  ],
+  "files": [
+   "games-standalone/openra/openra_dune2000/egg-open-r-a--dune2000.json",
+   "games-standalone/openra/openra_dune2000/egg-pterodactyl-open-r-a--dune2000.json"
+  ]
+ },
+ {
+  "repo": "games-standalone",
+  "dir": "openra/openra_red_alert",
+  "names": [
+   "OpenRA"
+  ],
+  "imgs": [
+   "ghcr.io/parkervcp/yolks:mono_latest"
+  ],
+  "inst": [
+   "ghcr.io/parkervcp/installers:debian"
+  ],
+  "files": [
+   "games-standalone/openra/openra_red_alert/egg-open-r-a.json",
+   "games-standalone/openra/openra_red_alert/egg-pterodactyl-open-r-a.json"
+  ]
+ },
+ {
+  "repo": "games-standalone",
+  "dir": "openra/openra_tiberian_dawn",
+  "names": [
+   "OpenRA - Tiberian Dawn"
+  ],
+  "imgs": [
+   "ghcr.io/parkervcp/yolks:mono_latest"
+  ],
+  "inst": [
+   "ghcr.io/parkervcp/installers:debian"
+  ],
+  "files": [
+   "games-standalone/openra/openra_tiberian_dawn/egg-open-r-a--tiberian-dawn.json",
+   "games-standalone/openra/openra_tiberian_dawn/egg-pterodactyl-open-r-a--tiberian-dawn.json"
+  ]
+ },
+ {
+  "repo": "games-standalone",
+  "dir": "openrct2",
+  "names": [
+   "OpenRCT2"
+  ],
+  "imgs": [
+   "ghcr.io/pelican-eggs/yolks:debian"
+  ],
+  "inst": [
+   "ghcr.io/pelican-eggs/installers:debian"
+  ],
+  "files": [
+   "games-standalone/openrct2/egg-pterodactyl-open-r-c-t2.json"
+  ]
+ },
+ {
+  "repo": "games-standalone",
+  "dir": "openttd",
+  "names": [
+   "OpenTTD"
+  ],
+  "imgs": [
+   "ghcr.io/parkervcp/yolks:debian"
+  ],
+  "inst": [
+   "alpine:latest"
+  ],
+  "files": [
+   "games-standalone/openttd/egg-open-t-t-d-server.json",
+   "games-standalone/openttd/egg-pterodactyl-open-t-t-d-server.json"
+  ]
+ },
+ {
+  "repo": "games-standalone",
+  "dir": "path_of_titans",
+  "names": [
+   "Path Of Titans"
+  ],
+  "imgs": [
+   "ghcr.io/parkervcp/yolks:debian"
+  ],
+  "inst": [
+   "ghcr.io/parkervcp/installers:debian"
+  ],
+  "files": [
+   "games-standalone/path_of_titans/egg-path-of-titans.json",
+   "games-standalone/path_of_titans/egg-pterodactyl-path-of-titans.json"
+  ]
+ },
+ {
+  "repo": "games-standalone",
+  "dir": "rdr/redm",
+  "names": [
+   "RedM"
+  ],
+  "imgs": [
+   "ghcr.io/parkervcp/yolks:debian"
+  ],
+  "inst": [
+   "ghcr.io/parkervcp/installers:debian"
+  ],
+  "files": [
+   "games-standalone/rdr/redm/egg-pterodactyl-red-m.json",
+   "games-standalone/rdr/redm/egg-red-m.json"
+  ]
+ },
+ {
+  "repo": "games-standalone",
+  "dir": "rimworld/open_world",
+  "names": [
+   "Rimworld: Open World"
+  ],
+  "imgs": [
+   "ghcr.io/parkervcp/yolks:dotnet_3.1",
+   "ghcr.io/parkervcp/yolks:dotnet_6"
+  ],
+  "inst": [
+   "ghcr.io/parkervcp/installers:debian"
+  ],
+  "files": [
+   "games-standalone/rimworld/open_world/egg-pterodactyl-rimworld--open-world.json",
+   "games-standalone/rimworld/open_world/egg-rimworld--open-world.json"
+  ]
+ },
+ {
+  "repo": "games-standalone",
+  "dir": "rimworld/together",
+  "names": [
+   "Rimworld Together"
+  ],
+  "imgs": [
+   "ghcr.io/parkervcp/yolks:dotnet_7"
+  ],
+  "inst": [
+   "ghcr.io/parkervcp/installers:debian"
+  ],
+  "files": [
+   "games-standalone/rimworld/together/egg-pterodactyl-rimworld-together.json",
+   "games-standalone/rimworld/together/egg-rimworld-together.json"
+  ]
+ },
+ {
+  "repo": "games-standalone",
+  "dir": "skyrim_together",
+  "names": [
+   "SkyrimTogether"
+  ],
+  "imgs": [
+   "ghcr.io/parkervcp/steamcmd:ubuntu"
+  ],
+  "inst": [
+   "ghcr.io/pelican-eggs/installers:alpine"
+  ],
+  "files": [
+   "games-standalone/skyrim_together/egg-pterodactyl-skyrim-together.json",
+   "games-standalone/skyrim_together/egg-skyrim-together.json"
+  ]
+ },
+ {
+  "repo": "games-standalone",
+  "dir": "spacestation_14",
+  "names": [
+   "Space Station 14"
+  ],
+  "imgs": [
+   "ghcr.io/parkervcp/yolks:dotnet_10",
+   "ghcr.io/parkervcp/yolks:dotnet_8",
+   "ghcr.io/parkervcp/yolks:dotnet_9"
+  ],
+  "inst": [
+   "ghcr.io/parkervcp/installers:debian"
+  ],
+  "files": [
+   "games-standalone/spacestation_14/egg-pterodactyl-spacestation14.json",
+   "games-standalone/spacestation_14/egg-spacestation14.json"
+  ]
+ },
+ {
+  "repo": "games-standalone",
+  "dir": "starmade",
+  "names": [
+   "starmade"
+  ],
+  "imgs": [
+   "ghcr.io/parkervcp/yolks:java_16"
+  ],
+  "inst": [
+   "eclipse-temurin:16-jdk-focal"
+  ],
+  "files": [
+   "games-standalone/starmade/egg-pterodactyl-starmade.json",
+   "games-standalone/starmade/egg-starmade.json"
+  ]
+ },
+ {
+  "repo": "games-standalone",
+  "dir": "teeworlds",
+  "names": [
+   "Teeworlds"
+  ],
+  "imgs": [
+   "ghcr.io/parkervcp/yolks:debian"
+  ],
+  "inst": [
+   "ghcr.io/parkervcp/installers:debian"
+  ],
+  "files": [
+   "games-standalone/teeworlds/egg-pterodactyl-teeworlds.json",
+   "games-standalone/teeworlds/egg-teeworlds.json"
+  ]
+ },
+ {
+  "repo": "games-standalone",
+  "dir": "terraria/tmodloader",
+  "names": [
+   "tModloader"
+  ],
+  "imgs": [
+   "ghcr.io/parkervcp/yolks:dotnet_6",
+   "ghcr.io/parkervcp/yolks:dotnet_8"
+  ],
+  "inst": [
+   "ghcr.io/parkervcp/installers:debian"
+  ],
+  "files": [
+   "games-standalone/terraria/tmodloader/egg-pterodactyl-t-modloader.json",
+   "games-standalone/terraria/tmodloader/egg-t-modloader.json"
+  ]
+ },
+ {
+  "repo": "games-standalone",
+  "dir": "terraria/tshock",
+  "names": [
+   "tshock",
+   "tshock legacy"
+  ],
+  "imgs": [
+   "ghcr.io/parkervcp/yolks:dotnet_6",
+   "ghcr.io/parkervcp/yolks:dotnet_9",
+   "ghcr.io/parkervcp/yolks:mono_latest"
+  ],
+  "inst": [
+   "ghcr.io/parkervcp/installers:debian"
+  ],
+  "files": [
+   "games-standalone/terraria/tshock/egg-pterodactyl-tshock-legacy.json",
+   "games-standalone/terraria/tshock/egg-pterodactyl-tshock.json",
+   "games-standalone/terraria/tshock/egg-tshock-legacy.json",
+   "games-standalone/terraria/tshock/egg-tshock.json"
+  ]
+ },
+ {
+  "repo": "games-standalone",
+  "dir": "terraria/vanilla",
+  "names": [
+   "Terraria Vanilla"
+  ],
+  "imgs": [
+   "ghcr.io/parkervcp/yolks:debian"
+  ],
+  "inst": [
+   "ghcr.io/parkervcp/installers:debian"
+  ],
+  "files": [
+   "games-standalone/terraria/vanilla/egg-pterodactyl-terraria-vanilla.json",
+   "games-standalone/terraria/vanilla/egg-terraria-vanilla.json"
+  ]
+ },
+ {
+  "repo": "games-standalone",
+  "dir": "thebattleforwesnoth",
+  "names": [
+   "The Battle for Wesnoth"
+  ],
+  "imgs": [
+   "ghcr.io/parkervcp/games:thebattleforwesnoth"
+  ],
+  "inst": [
+   "ghcr.io/parkervcp/installers:debian"
+  ],
+  "files": [
+   "games-standalone/thebattleforwesnoth/egg-pterodactyl-the-battle-for-wesnoth.json",
+   "games-standalone/thebattleforwesnoth/egg-the-battle-for-wesnoth.json"
+  ]
+ },
+ {
+  "repo": "games-standalone",
+  "dir": "tiny_block",
+  "names": [
+   "Tiny Block Server"
+  ],
+  "imgs": [
+   "ghcr.io/parkervcp/yolks:debian"
+  ],
+  "inst": [
+   "ghcr.io/parkervcp/installers:debian"
+  ],
+  "files": [
+   "games-standalone/tiny_block/egg-pterodactyl-tiny-block-server.json"
+  ]
+ },
+ {
+  "repo": "games-standalone",
+  "dir": "trackmania2020",
+  "names": [
+   "Trackmania (2020)"
+  ],
+  "imgs": [
+   "ghcr.io/parkervcp/yolks:debian"
+  ],
+  "inst": [
+   "ghcr.io/parkervcp/installers:debian"
+  ],
+  "files": [
+   "games-standalone/trackmania2020/egg-trackmania2020.json",
+   "games-standalone/trackmania2020/pterodactyl-egg-trackmania2020.json"
+  ]
+ },
+ {
+  "repo": "games-standalone",
+  "dir": "urbanterror",
+  "names": [
+   "Urban Terror"
+  ],
+  "imgs": [
+   "ghcr.io/parkervcp/yolks:debian"
+  ],
+  "inst": [
+   "ghcr.io/parkervcp/installers:debian"
+  ],
+  "files": [
+   "games-standalone/urbanterror/egg-pterodactyl-urban-terror.json",
+   "games-standalone/urbanterror/egg-urban-terror.json"
+  ]
+ },
+ {
+  "repo": "games-standalone",
+  "dir": "veloren",
+  "names": [
+   "Veloren"
+  ],
+  "imgs": [
+   "ghcr.io/pelican-eggs/yolks:ubuntu"
+  ],
+  "inst": [
+   "ghcr.io/pelican-eggs/installers:debian"
+  ],
+  "files": [
+   "games-standalone/veloren/egg-pterodactyl-veloren.json",
+   "games-standalone/veloren/egg-veloren.json"
+  ]
+ },
+ {
+  "repo": "games-standalone",
+  "dir": "venice_unleashed",
+  "names": [
+   "Venice Unleashed"
+  ],
+  "imgs": [
+   "ghcr.io/parkervcp/yolks:wine_latest",
+   "ghcr.io/parkervcp/yolks:wine_staging"
+  ],
+  "inst": [
+   "ghcr.io/parkervcp/installers:debian"
+  ],
+  "files": [
+   "games-standalone/venice_unleashed/egg-pterodactyl-venice-unleashed.json"
+  ]
+ },
+ {
+  "repo": "games-standalone",
+  "dir": "vintage_story",
+  "names": [
+   "Vintage Story"
+  ],
+  "imgs": [
+   "ghcr.io/pelican-eggs/yolks:dotnet_10",
+   "ghcr.io/pelican-eggs/yolks:dotnet_7",
+   "ghcr.io/pelican-eggs/yolks:dotnet_8"
+  ],
+  "inst": [
+   "ghcr.io/pelican-eggs/installers:debian"
+  ],
+  "files": [
+   "games-standalone/vintage_story/egg-pterodactyl-vintage-story.json",
+   "games-standalone/vintage_story/egg-vintage-story.json"
+  ]
+ },
+ {
+  "repo": "games-standalone",
+  "dir": "wine/generic",
+  "names": [
+   "Wine Generic"
+  ],
+  "imgs": [
+   "ghcr.io/parkervcp/yolks:wine_devel",
+   "ghcr.io/parkervcp/yolks:wine_latest",
+   "ghcr.io/parkervcp/yolks:wine_staging"
+  ],
+  "inst": [
+   "ghcr.io/parkervcp/installers:debian"
+  ],
+  "files": [
+   "games-standalone/wine/generic/egg-pterodactyl-wine-generic.json",
+   "games-standalone/wine/generic/egg-wine-generic.json"
+  ]
+ },
+ {
+  "repo": "games-standalone",
+  "dir": "wolfenstein_enemy_territory/etlegacy",
+  "names": [
+   "ET Legacy"
+  ],
+  "imgs": [
+   "ghcr.io/parkervcp/steamcmd:debian"
+  ],
+  "inst": [
+   "ghcr.io/parkervcp/installers:debian"
+  ],
+  "files": [
+   "games-standalone/wolfenstein_enemy_territory/etlegacy/egg-e-t-legacy.json",
+   "games-standalone/wolfenstein_enemy_territory/etlegacy/egg-pterodactyl-e-t-legacy.json"
+  ]
+ },
+ {
+  "repo": "games-standalone",
+  "dir": "world_of_padman",
+  "names": [
+   "World of PADMAN"
+  ],
+  "imgs": [
+   "ghcr.io/pelican-eggs/yolks:ubuntu"
+  ],
+  "inst": [
+   "ghcr.io/pelican-eggs/installers:debian"
+  ],
+  "files": [
+   "games-standalone/world_of_padman/pterodactyl-egg-world-of-p-a-d-m-a-n.json"
+  ]
+ },
+ {
+  "repo": "games-standalone",
+  "dir": "xonotic",
+  "names": [
+   "Xonotic"
+  ],
+  "imgs": [
+   "ghcr.io/pelican-eggs/steamcmd:debian"
+  ],
+  "inst": [
+   "ghcr.io/pelican-eggs/installers:alpine"
+  ],
+  "files": [
+   "games-standalone/xonotic/egg-pterodactyl-xonotic.json",
+   "games-standalone/xonotic/egg-xonotic.json"
+  ]
+ },
+ {
+  "repo": "minecraft",
+  "dir": "bedrock/LiteLoader-bedrock",
+  "names": [
+   "Liteloader Bedrock Dedicated Server"
+  ],
+  "imgs": [
+   "ghcr.io/pelican-eggs/yolks:wine_staging"
+  ],
+  "inst": [
+   "ghcr.io/pelican-eggs/installers:alpine"
+  ],
+  "files": [
+   "minecraft/bedrock/LiteLoader-bedrock/egg-liteloader-bedrock-dedicated-server.json",
+   "minecraft/bedrock/LiteLoader-bedrock/egg-pterodactyl-liteloader-bedrock-dedicated-server.json"
+  ]
+ },
+ {
+  "repo": "minecraft",
+  "dir": "bedrock/PowerNukkitX",
+  "names": [
+   "PowerNukkitX"
+  ],
+  "imgs": [
+   "ghcr.io/pelican-eggs/yolks:debian"
+  ],
+  "inst": [
+   "ghcr.io/pelican-eggs/installers:debian"
+  ],
+  "files": [
+   "minecraft/bedrock/PowerNukkitX/egg-power-nukkit-x.json",
+   "minecraft/bedrock/PowerNukkitX/egg-pterodactyl-power-nukkit-x.json"
+  ]
+ },
+ {
+  "repo": "minecraft",
+  "dir": "bedrock/bedrock",
+  "names": [
+   "Vanilla Bedrock",
+   "Vanilla Bedrock ARM64"
+  ],
+  "imgs": [
+   "ghcr.io/pelican-eggs/yolks:box64",
+   "ghcr.io/pelican-eggs/yolks:debian"
+  ],
+  "inst": [
+   "ghcr.io/pelican-eggs/installers:debian"
+  ],
+  "files": [
+   "minecraft/bedrock/bedrock/egg-pterodactyl-vanilla-bedrock-a-r-m64.json",
+   "minecraft/bedrock/bedrock/egg-pterodactyl-vanilla-bedrock.json",
+   "minecraft/bedrock/bedrock/egg-vanilla-bedrock-a-r-m64.json",
+   "minecraft/bedrock/bedrock/egg-vanilla-bedrock.json"
+  ]
+ },
+ {
+  "repo": "minecraft",
+  "dir": "bedrock/gomint",
+  "names": [
+   "GoMint"
+  ],
+  "imgs": [
+   "ghcr.io/pelican-eggs/yolks:java_11",
+   "ghcr.io/pelican-eggs/yolks:java_16",
+   "ghcr.io/pelican-eggs/yolks:java_17",
+   "ghcr.io/pelican-eggs/yolks:java_8"
+  ],
+  "inst": [
+   "ghcr.io/pelican-eggs/installers:debian"
+  ],
+  "files": [
+   "minecraft/bedrock/gomint/egg-go-mint.json",
+   "minecraft/bedrock/gomint/egg-pterodactyl-go-mint.json"
+  ]
+ },
+ {
+  "repo": "minecraft",
+  "dir": "bedrock/nukkit",
+  "names": [
+   "Nukkit"
+  ],
+  "imgs": [
+   "ghcr.io/pelican-eggs/yolks:java_11",
+   "ghcr.io/pelican-eggs/yolks:java_16",
+   "ghcr.io/pelican-eggs/yolks:java_17",
+   "ghcr.io/pelican-eggs/yolks:java_8"
+  ],
+  "inst": [
+   "ghcr.io/pelican-eggs/installers:alpine"
+  ],
+  "files": [
+   "minecraft/bedrock/nukkit/egg-nukkit.json",
+   "minecraft/bedrock/nukkit/egg-pterodactyl-nukkit.json"
+  ]
+ },
+ {
+  "repo": "minecraft",
+  "dir": "bedrock/pocketmine_mp",
+  "names": [
+   "PocketmineMP"
+  ],
+  "imgs": [
+   "ghcr.io/pelican-eggs/yolks:debian"
+  ],
+  "inst": [
+   "ghcr.io/pelican-eggs/installers:debian"
+  ],
+  "files": [
+   "minecraft/bedrock/pocketmine_mp/egg-pocketmine-m-p.json",
+   "minecraft/bedrock/pocketmine_mp/egg-pterodactyl-pocketmine-m-p.json"
+  ]
+ },
+ {
+  "repo": "minecraft",
+  "dir": "crossplay/purpur-geysermc-floodgate",
+  "names": [
+   "Purpur-Geyser-Floodgate"
+  ],
+  "imgs": [
+   "ghcr.io/pelican-eggs/yolks:java_11",
+   "ghcr.io/pelican-eggs/yolks:java_16",
+   "ghcr.io/pelican-eggs/yolks:java_17",
+   "ghcr.io/pelican-eggs/yolks:java_21",
+   "ghcr.io/pelican-eggs/yolks:java_25",
+   "ghcr.io/pelican-eggs/yolks:java_8"
+  ],
+  "inst": [
+   "ghcr.io/pelican-eggs/installers:alpine"
+  ],
+  "files": [
+   "minecraft/crossplay/purpur-geysermc-floodgate/egg-pterodactyl-purpur--geyser--floodgate.json",
+   "minecraft/crossplay/purpur-geysermc-floodgate/egg-purpur--geyser--floodgate.json"
+  ]
+ },
+ {
+  "repo": "minecraft",
+  "dir": "java/cuberite",
+  "names": [
+   "Cuberite"
+  ],
+  "imgs": [
+   "ghcr.io/pelican-eggs/yolks:debian"
+  ],
+  "inst": [
+   "ghcr.io/pelican-eggs/installers:debian"
+  ],
+  "files": [
+   "minecraft/java/cuberite/egg-cuberite.json",
+   "minecraft/java/cuberite/egg-pterodactyl-cuberite.json"
+  ]
+ },
+ {
+  "repo": "minecraft",
+  "dir": "java/curseforge",
+  "names": [
+   "CurseForge Generic"
+  ],
+  "imgs": [
+   "ghcr.io/pelican-eggs/yolks:java_11",
+   "ghcr.io/pelican-eggs/yolks:java_16",
+   "ghcr.io/pelican-eggs/yolks:java_17",
+   "ghcr.io/pelican-eggs/yolks:java_21",
+   "ghcr.io/pelican-eggs/yolks:java_25",
+   "ghcr.io/pelican-eggs/yolks:java_8"
+  ],
+  "inst": [
+   "ghcr.io/pelican-eggs/installers:java_8"
+  ],
+  "files": [
+   "minecraft/java/curseforge/egg-pterodactyl-curse-forge-generic.json"
+  ]
+ },
+ {
+  "repo": "minecraft",
+  "dir": "java/fabric",
+  "names": [
+   "Fabric"
+  ],
+  "imgs": [
+   "ghcr.io/pelican-eggs/yolks:java_11",
+   "ghcr.io/pelican-eggs/yolks:java_16",
+   "ghcr.io/pelican-eggs/yolks:java_17",
+   "ghcr.io/pelican-eggs/yolks:java_21",
+   "ghcr.io/pelican-eggs/yolks:java_25",
+   "ghcr.io/pelican-eggs/yolks:java_8"
+  ],
+  "inst": [
+   "ghcr.io/pelican-eggs/installers:java_11"
+  ],
+  "files": [
+   "minecraft/java/fabric/egg-pterodactyl-fabric.json"
+  ]
+ },
+ {
+  "repo": "minecraft",
+  "dir": "java/feather",
+  "names": [
+   "Feather"
+  ],
+  "imgs": [
+   "ghcr.io/pelican-eggs/yolks:debian"
+  ],
+  "inst": [
+   "ghcr.io/pelican-eggs/installers:debian"
+  ],
+  "files": [
+   "minecraft/java/feather/egg-feather.json"
+  ]
+ },
+ {
+  "repo": "minecraft",
+  "dir": "java/folia",
+  "names": [
+   "Folia"
+  ],
+  "imgs": [
+   "ghcr.io/pelican-eggs/yolks:java_11",
+   "ghcr.io/pelican-eggs/yolks:java_16",
+   "ghcr.io/pelican-eggs/yolks:java_17",
+   "ghcr.io/pelican-eggs/yolks:java_18",
+   "ghcr.io/pelican-eggs/yolks:java_21",
+   "ghcr.io/pelican-eggs/yolks:java_25",
+   "ghcr.io/pelican-eggs/yolks:java_8"
+  ],
+  "inst": [
+   "ghcr.io/pelican-eggs/installers:alpine"
+  ],
+  "files": [
+   "minecraft/java/folia/egg-folia.json",
+   "minecraft/java/folia/egg-pterodactyl-folia.json"
+  ]
+ },
+ {
+  "repo": "minecraft",
+  "dir": "java/forge",
+  "names": [
+   "Forge Minecraft"
+  ],
+  "imgs": [
+   "ghcr.io/pelican-eggs/yolks:java_11",
+   "ghcr.io/pelican-eggs/yolks:java_16",
+   "ghcr.io/pelican-eggs/yolks:java_17",
+   "ghcr.io/pelican-eggs/yolks:java_21",
+   "ghcr.io/pelican-eggs/yolks:java_8"
+  ],
+  "inst": [
+   "ghcr.io/pelican-eggs/installers:java_8"
+  ],
+  "files": [
+   "minecraft/java/forge/pterodactyl-egg-forge-minecraft.json"
+  ]
+ },
+ {
+  "repo": "minecraft",
+  "dir": "java/ftb",
+  "names": [
+   "FTB Server"
+  ],
+  "imgs": [
+   "ghcr.io/pelican-eggs/yolks:java_11",
+   "ghcr.io/pelican-eggs/yolks:java_16",
+   "ghcr.io/pelican-eggs/yolks:java_17",
+   "ghcr.io/pelican-eggs/yolks:java_19",
+   "ghcr.io/pelican-eggs/yolks:java_21",
+   "ghcr.io/pelican-eggs/yolks:java_25",
+   "ghcr.io/pelican-eggs/yolks:java_8"
+  ],
+  "inst": [
+   "ghcr.io/pelican-eggs/installers:java_21",
+   "ghcr.io/pelican-eggs/yolks:java_21"
+  ],
+  "files": [
+   "minecraft/java/ftb/egg-f-t-b-server.json",
+   "minecraft/java/ftb/egg-pterodactyl-f-t-b-server.json"
+  ]
+ },
+ {
+  "repo": "minecraft",
+  "dir": "java/ftb/outdated",
+  "names": [
+   "FTB Revelation",
+   "FTB-modpacks.ch Server",
+   "Feed the Beast"
+  ],
+  "imgs": [
+   "ghcr.io/pelican-eggs/yolks:java_11",
+   "ghcr.io/pelican-eggs/yolks:java_16",
+   "ghcr.io/pelican-eggs/yolks:java_17",
+   "ghcr.io/pelican-eggs/yolks:java_18",
+   "ghcr.io/pelican-eggs/yolks:java_8"
+  ],
+  "inst": [
+   "ghcr.io/pelican-eggs/installers:alpine",
+   "ghcr.io/pelican-eggs/installers:java_8"
+  ],
+  "files": [
+   "minecraft/java/ftb/outdated/egg-f-t-b-modpacks-ch-server.json",
+   "minecraft/java/ftb/outdated/egg-f-t-b-revelation.json",
+   "minecraft/java/ftb/outdated/egg-feed-the-beast.json",
+   "minecraft/java/ftb/outdated/egg-pterodactyl-f-t-b-modpacks-ch-server.json",
+   "minecraft/java/ftb/outdated/egg-pterodactyl-f-t-b-revelation.json",
+   "minecraft/java/ftb/outdated/egg-pterodactyl-feed-the-beast.json"
+  ]
+ },
+ {
+  "repo": "minecraft",
+  "dir": "java/glowstone",
+  "names": [
+   "Glowstone"
+  ],
+  "imgs": [
+   "ghcr.io/pelican-eggs/yolks:java_11",
+   "ghcr.io/pelican-eggs/yolks:java_16",
+   "ghcr.io/pelican-eggs/yolks:java_17",
+   "ghcr.io/pelican-eggs/yolks:java_18",
+   "ghcr.io/pelican-eggs/yolks:java_8"
+  ],
+  "inst": [
+   "ghcr.io/pelican-eggs/installers:java_8"
+  ],
+  "files": [
+   "minecraft/java/glowstone/egg-glowstone.json",
+   "minecraft/java/glowstone/egg-pterodactyl-glowstone.json"
+  ]
+ },
+ {
+  "repo": "minecraft",
+  "dir": "java/ketting",
+  "names": [
+   "Ketting"
+  ],
+  "imgs": [
+   "ghcr.io/pelican-eggs/yolks:java_17",
+   "ghcr.io/pelican-eggs/yolks:java_21",
+   "ghcr.io/pelican-eggs/yolks:java_25"
+  ],
+  "inst": [
+   "ghcr.io/pelican-eggs/installers:debian"
+  ],
+  "files": [
+   "minecraft/java/ketting/egg-ketting.json",
+   "minecraft/java/ketting/egg-pterodactyl-ketting.json"
+  ]
+ },
+ {
+  "repo": "minecraft",
+  "dir": "java/krypton",
+  "names": [
+   "Krypton"
+  ],
+  "imgs": [
+   "ghcr.io/pelican-eggs/yolks:java_11",
+   "ghcr.io/pelican-eggs/yolks:java_16",
+   "ghcr.io/pelican-eggs/yolks:java_17",
+   "ghcr.io/pelican-eggs/yolks:java_18",
+   "ghcr.io/pelican-eggs/yolks:java_8"
+  ],
+  "inst": [
+   "ghcr.io/pelican-eggs/installers:debian"
+  ],
+  "files": [
+   "minecraft/java/krypton/egg-krypton.json",
+   "minecraft/java/krypton/egg-pterodactyl-krypton.json"
+  ]
+ },
+ {
+  "repo": "minecraft",
+  "dir": "java/limbo",
+  "names": [
+   "Limbo"
+  ],
+  "imgs": [
+   "ghcr.io/pelican-eggs/yolks:java_17"
+  ],
+  "inst": [
+   "ghcr.io/pelican-eggs/installers:alpine"
+  ],
+  "files": [
+   "minecraft/java/limbo/egg-limbo.json",
+   "minecraft/java/limbo/egg-pterodactyl-limbo.json"
+  ]
+ },
+ {
+  "repo": "minecraft",
+  "dir": "java/magma",
+  "names": [
+   "Magma"
+  ],
+  "imgs": [
+   "ghcr.io/pelican-eggs/yolks:java_11",
+   "ghcr.io/pelican-eggs/yolks:java_16",
+   "ghcr.io/pelican-eggs/yolks:java_17",
+   "ghcr.io/pelican-eggs/yolks:java_18",
+   "ghcr.io/pelican-eggs/yolks:java_21",
+   "ghcr.io/pelican-eggs/yolks:java_25",
+   "ghcr.io/pelican-eggs/yolks:java_8"
+  ],
+  "inst": [
+   "ghcr.io/pelican-eggs/installers:debian"
+  ],
+  "files": [
+   "minecraft/java/magma/egg-magma.json",
+   "minecraft/java/magma/egg-pterodactyl-magma.json"
+  ]
+ },
+ {
+  "repo": "minecraft",
+  "dir": "java/modrinth",
+  "names": [
+   "Modrinth Generic"
+  ],
+  "imgs": [
+   "ghcr.io/pelican-eggs/yolks:java_11",
+   "ghcr.io/pelican-eggs/yolks:java_16",
+   "ghcr.io/pelican-eggs/yolks:java_17",
+   "ghcr.io/pelican-eggs/yolks:java_21",
+   "ghcr.io/pelican-eggs/yolks:java_25",
+   "ghcr.io/pelican-eggs/yolks:java_8"
+  ],
+  "inst": [
+   "ghcr.io/pelican-eggs/installers:java_17"
+  ],
+  "files": [
+   "minecraft/java/modrinth/egg-modrinth-generic.json",
+   "minecraft/java/modrinth/egg-pterodactyl-modrinth-generic.json"
+  ]
+ },
+ {
+  "repo": "minecraft",
+  "dir": "java/mohist",
+  "names": [
+   "MohistMC"
+  ],
+  "imgs": [
+   "ghcr.io/pelican-eggs/yolks:java_11",
+   "ghcr.io/pelican-eggs/yolks:java_16",
+   "ghcr.io/pelican-eggs/yolks:java_17",
+   "ghcr.io/pelican-eggs/yolks:java_21",
+   "ghcr.io/pelican-eggs/yolks:java_25",
+   "ghcr.io/pelican-eggs/yolks:java_8"
+  ],
+  "inst": [
+   "ghcr.io/pelican-eggs/installers:alpine"
+  ],
+  "files": [
+   "minecraft/java/mohist/egg-pterodactyl-mohist.json"
+  ]
+ },
+ {
+  "repo": "minecraft",
+  "dir": "java/nanolimbo",
+  "names": [
+   "NanoLimbo"
+  ],
+  "imgs": [
+   "ghcr.io/pelican-eggs/yolks:java_8"
+  ],
+  "inst": [
+   "ghcr.io/pelican-eggs/installers:debian"
+  ],
+  "files": [
+   "minecraft/java/nanolimbo/egg-nano-limbo.json",
+   "minecraft/java/nanolimbo/egg-pterodactyl-nano-limbo.json"
+  ]
+ },
+ {
+  "repo": "minecraft",
+  "dir": "java/neoforge",
+  "names": [
+   "NeoForge"
+  ],
+  "imgs": [
+   "ghcr.io/pelican-eggs/yolks:java_11",
+   "ghcr.io/pelican-eggs/yolks:java_16",
+   "ghcr.io/pelican-eggs/yolks:java_17",
+   "ghcr.io/pelican-eggs/yolks:java_21",
+   "ghcr.io/pelican-eggs/yolks:java_25",
+   "ghcr.io/pelican-eggs/yolks:java_8"
+  ],
+  "inst": [
+   "ghcr.io/pelican-eggs/installers:debian"
+  ],
+  "files": [
+   "minecraft/java/neoforge/egg-neo-forge.json",
+   "minecraft/java/neoforge/egg-pterodactyl-neo-forge.json"
+  ]
+ },
+ {
+  "repo": "minecraft",
+  "dir": "java/paper",
+  "names": [
+   "Paper"
+  ],
+  "imgs": [
+   "ghcr.io/pelican-eggs/yolks:java_11",
+   "ghcr.io/pelican-eggs/yolks:java_16",
+   "ghcr.io/pelican-eggs/yolks:java_17",
+   "ghcr.io/pelican-eggs/yolks:java_21",
+   "ghcr.io/pelican-eggs/yolks:java_8"
+  ],
+  "inst": [
+   "ghcr.io/pelican-eggs/installers:alpine"
+  ],
+  "files": [
+   "minecraft/java/paper/pterodactyl-egg-paper.json"
+  ]
+ },
+ {
+  "repo": "minecraft",
+  "dir": "java/purpur",
+  "names": [
+   "Purpur"
+  ],
+  "imgs": [
+   "ghcr.io/pelican-eggs/yolks:java_11",
+   "ghcr.io/pelican-eggs/yolks:java_16",
+   "ghcr.io/pelican-eggs/yolks:java_17",
+   "ghcr.io/pelican-eggs/yolks:java_21",
+   "ghcr.io/pelican-eggs/yolks:java_25",
+   "ghcr.io/pelican-eggs/yolks:java_8"
+  ],
+  "inst": [
+   "ghcr.io/pelican-eggs/installers:alpine"
+  ],
+  "files": [
+   "minecraft/java/purpur/egg-pterodactyl-purpur.json"
+  ]
+ },
+ {
+  "repo": "minecraft",
+  "dir": "java/quilt",
+  "names": [
+   "Quilt"
+  ],
+  "imgs": [
+   "ghcr.io/pelican-eggs/yolks:java_11",
+   "ghcr.io/pelican-eggs/yolks:java_16",
+   "ghcr.io/pelican-eggs/yolks:java_17",
+   "ghcr.io/pelican-eggs/yolks:java_21",
+   "ghcr.io/pelican-eggs/yolks:java_25",
+   "ghcr.io/pelican-eggs/yolks:java_8"
+  ],
+  "inst": [
+   "ghcr.io/pelican-eggs/installers:java_21"
+  ],
+  "files": [
+   "minecraft/java/quilt/egg-pterodactyl-quilt.json"
+  ]
+ },
+ {
+  "repo": "minecraft",
+  "dir": "java/spigot",
+  "names": [
+   "Spigot"
+  ],
+  "imgs": [
+   "ghcr.io/pelican-eggs/yolks:java_11",
+   "ghcr.io/pelican-eggs/yolks:java_16",
+   "ghcr.io/pelican-eggs/yolks:java_17",
+   "ghcr.io/pelican-eggs/yolks:java_21",
+   "ghcr.io/pelican-eggs/yolks:java_25",
+   "ghcr.io/pelican-eggs/yolks:java_8"
+  ],
+  "inst": [
+   "ghcr.io/pelican-eggs/installers:debian"
+  ],
+  "files": [
+   "minecraft/java/spigot/egg-pterodactyl-spigot.json"
+  ]
+ },
+ {
+  "repo": "minecraft",
+  "dir": "java/spongeforge",
+  "names": [
+   "SpongeForge"
+  ],
+  "imgs": [
+   "ghcr.io/pelican-eggs/yolks:java_11",
+   "ghcr.io/pelican-eggs/yolks:java_16",
+   "ghcr.io/pelican-eggs/yolks:java_17",
+   "ghcr.io/pelican-eggs/yolks:java_18",
+   "ghcr.io/pelican-eggs/yolks:java_8"
+  ],
+  "inst": [
+   "ghcr.io/pelican-eggs/installers:java_8"
+  ],
+  "files": [
+   "minecraft/java/spongeforge/egg-pterodactyl-sponge-forge.json",
+   "minecraft/java/spongeforge/egg-sponge-forge.json"
+  ]
+ },
+ {
+  "repo": "minecraft",
+  "dir": "java/spongevanilla",
+  "names": [
+   "Sponge"
+  ],
+  "imgs": [
+   "ghcr.io/pelican-eggs/yolks:java_11",
+   "ghcr.io/pelican-eggs/yolks:java_16",
+   "ghcr.io/pelican-eggs/yolks:java_17",
+   "ghcr.io/pelican-eggs/yolks:java_21",
+   "ghcr.io/pelican-eggs/yolks:java_8"
+  ],
+  "inst": [
+   "ghcr.io/pelican-eggs/installers:debian"
+  ],
+  "files": [
+   "minecraft/java/spongevanilla/egg-pterodactyl-sponge-vanilla.json"
+  ]
+ },
+ {
+  "repo": "minecraft",
+  "dir": "java/technic/Tekkit-2",
+  "names": [
+   "Tekkit 2"
+  ],
+  "imgs": [
+   "ghcr.io/pelican-eggs/yolks:java_11",
+   "ghcr.io/pelican-eggs/yolks:java_8"
+  ],
+  "inst": [
+   "ghcr.io/pelican-eggs/installers:debian"
+  ],
+  "files": [
+   "minecraft/java/technic/Tekkit-2/egg-pterodactyl-tekkit2.json",
+   "minecraft/java/technic/Tekkit-2/egg-tekkit2.json"
+  ]
+ },
+ {
+  "repo": "minecraft",
+  "dir": "java/technic/Tekkit",
+  "names": [
+   "Tekkit"
+  ],
+  "imgs": [
+   "ghcr.io/pelican-eggs/yolks:java_11",
+   "ghcr.io/pelican-eggs/yolks:java_16",
+   "ghcr.io/pelican-eggs/yolks:java_17",
+   "ghcr.io/pelican-eggs/yolks:java_8"
+  ],
+  "inst": [
+   "ghcr.io/pelican-eggs/installers:alpine"
+  ],
+  "files": [
+   "minecraft/java/technic/Tekkit/egg-pterodactyl-tekkit.json",
+   "minecraft/java/technic/Tekkit/egg-tekkit.json"
+  ]
+ },
+ {
+  "repo": "minecraft",
+  "dir": "java/technic/attack-of-the-bteam",
+  "names": [
+   "Attack of the B-Team"
+  ],
+  "imgs": [
+   "ghcr.io/pelican-eggs/yolks:java_8"
+  ],
+  "inst": [
+   "ghcr.io/pelican-eggs/installers:alpine"
+  ],
+  "files": [
+   "minecraft/java/technic/attack-of-the-bteam/egg-attack-of-the-b--team.json",
+   "minecraft/java/technic/attack-of-the-bteam/egg-pterodactyl-attack-of-the-b--team.json"
+  ]
+ },
+ {
+  "repo": "minecraft",
+  "dir": "java/technic/blightfall",
+  "names": [
+   "Blightfall"
+  ],
+  "imgs": [
+   "ghcr.io/pelican-eggs/yolks:java_8"
+  ],
+  "inst": [
+   "ghcr.io/pelican-eggs/installers:alpine"
+  ],
+  "files": [
+   "minecraft/java/technic/blightfall/egg-blightfall.json",
+   "minecraft/java/technic/blightfall/egg-pterodactyl-blightfall.json"
+  ]
+ },
+ {
+  "repo": "minecraft",
+  "dir": "java/technic/hexxit",
+  "names": [
+   "Hexxit"
+  ],
+  "imgs": [
+   "ghcr.io/pelican-eggs/yolks:java_8"
+  ],
+  "inst": [
+   "ghcr.io/pelican-eggs/installers:alpine"
+  ],
+  "files": [
+   "minecraft/java/technic/hexxit/egg-hexxit.json",
+   "minecraft/java/technic/hexxit/egg-pterodactyl-hexxit.json"
+  ]
+ },
+ {
+  "repo": "minecraft",
+  "dir": "java/technic/tekkit-classic",
+  "names": [
+   "Tekkit Classic"
+  ],
+  "imgs": [
+   "ghcr.io/pelican-eggs/yolks:java_11",
+   "ghcr.io/pelican-eggs/yolks:java_16",
+   "ghcr.io/pelican-eggs/yolks:java_17",
+   "ghcr.io/pelican-eggs/yolks:java_8"
+  ],
+  "inst": [
+   "ghcr.io/pelican-eggs/installers:alpine"
+  ],
+  "files": [
+   "minecraft/java/technic/tekkit-classic/egg-pterodactyl-tekkit-classic.json",
+   "minecraft/java/technic/tekkit-classic/egg-tekkit-classic.json"
+  ]
+ },
+ {
+  "repo": "minecraft",
+  "dir": "java/technic/tekkit-legends",
+  "names": [
+   "Tekkit Legends"
+  ],
+  "imgs": [
+   "ghcr.io/pelican-eggs/yolks:java_8"
+  ],
+  "inst": [
+   "ghcr.io/pelican-eggs/installers:alpine"
+  ],
+  "files": [
+   "minecraft/java/technic/tekkit-legends/egg-pterodactyl-tekkit-legends.json",
+   "minecraft/java/technic/tekkit-legends/egg-tekkit-legends.json"
+  ]
+ },
+ {
+  "repo": "minecraft",
+  "dir": "java/technic/tekkit-smp",
+  "names": [
+   "Tekkit SMP"
+  ],
+  "imgs": [
+   "ghcr.io/pelican-eggs/yolks:java_11",
+   "ghcr.io/pelican-eggs/yolks:java_8"
+  ],
+  "inst": [
+   "ghcr.io/pelican-eggs/installers:alpine"
+  ],
+  "files": [
+   "minecraft/java/technic/tekkit-smp/egg-pterodactyl-tekkit-smp.json",
+   "minecraft/java/technic/tekkit-smp/egg-tekkit-smp.json"
+  ]
+ },
+ {
+  "repo": "minecraft",
+  "dir": "java/technic/the-1-12-2-pack",
+  "names": [
+   "The 1.12.2 Pack"
+  ],
+  "imgs": [
+   "ghcr.io/pelican-eggs/yolks:java_8"
+  ],
+  "inst": [
+   "ghcr.io/pelican-eggs/installers:alpine"
+  ],
+  "files": [
+   "minecraft/java/technic/the-1-12-2-pack/egg-pterodactyl-the1-12-2-pack.json",
+   "minecraft/java/technic/the-1-12-2-pack/egg-the1-12-2-pack.json"
+  ]
+ },
+ {
+  "repo": "minecraft",
+  "dir": "java/technic/the-1-7-10-pack",
+  "names": [
+   "The 1.7.10 Pack"
+  ],
+  "imgs": [
+   "ghcr.io/pelican-eggs/yolks:java_8"
+  ],
+  "inst": [
+   "ghcr.io/pelican-eggs/installers:alpine"
+  ],
+  "files": [
+   "minecraft/java/technic/the-1-7-10-pack/egg-pterodactyl-the1-7-10-pack.json",
+   "minecraft/java/technic/the-1-7-10-pack/egg-the1-7-10-pack.json"
+  ]
+ },
+ {
+  "repo": "minecraft",
+  "dir": "java/vanilla",
+  "names": [
+   "Vanilla Minecraft"
+  ],
+  "imgs": [
+   "ghcr.io/pelican-eggs/yolks:java_11",
+   "ghcr.io/pelican-eggs/yolks:java_16",
+   "ghcr.io/pelican-eggs/yolks:java_17",
+   "ghcr.io/pelican-eggs/yolks:java_21",
+   "ghcr.io/pelican-eggs/yolks:java_25",
+   "ghcr.io/pelican-eggs/yolks:java_8"
+  ],
+  "inst": [
+   "ghcr.io/pelican-eggs/installers:alpine"
+  ],
+  "files": [
+   "minecraft/java/vanilla/pterodactyl-egg-vanilla-minecraft.json"
+  ]
+ },
+ {
+  "repo": "minecraft",
+  "dir": "java/vanillacord",
+  "names": [
+   "VanillaCord"
+  ],
+  "imgs": [
+   "ghcr.io/pelican-eggs/yolks:java_11",
+   "ghcr.io/pelican-eggs/yolks:java_16",
+   "ghcr.io/pelican-eggs/yolks:java_17",
+   "ghcr.io/pelican-eggs/yolks:java_18",
+   "ghcr.io/pelican-eggs/yolks:java_21",
+   "ghcr.io/pelican-eggs/yolks:java_25",
+   "ghcr.io/pelican-eggs/yolks:java_8"
+  ],
+  "inst": [
+   "ghcr.io/pelican-eggs/installers:java_8"
+  ],
+  "files": [
+   "minecraft/java/vanillacord/egg-pterodactyl-vanilla-cord.json",
+   "minecraft/java/vanillacord/egg-vanilla-cord.json"
+  ]
+ },
+ {
+  "repo": "minecraft",
+  "dir": "proxy/bedrock/waterdog_pe",
+  "names": [
+   "Waterdog PE"
+  ],
+  "imgs": [
+   "ghcr.io/pelican-eggs/yolks:java_11",
+   "ghcr.io/pelican-eggs/yolks:java_16",
+   "ghcr.io/pelican-eggs/yolks:java_17",
+   "ghcr.io/pelican-eggs/yolks:java_8"
+  ],
+  "inst": [
+   "ghcr.io/pelican-eggs/installers:debian"
+  ],
+  "files": [
+   "minecraft/proxy/bedrock/waterdog_pe/egg-pterodactyl-waterdog-p-e.json",
+   "minecraft/proxy/bedrock/waterdog_pe/egg-waterdog-p-e.json"
+  ]
+ },
+ {
+  "repo": "minecraft",
+  "dir": "proxy/cross_platform/waterdog",
+  "names": [
+   "Waterdog"
+  ],
+  "imgs": [
+   "ghcr.io/pelican-eggs/yolks:java_11",
+   "ghcr.io/pelican-eggs/yolks:java_16",
+   "ghcr.io/pelican-eggs/yolks:java_17",
+   "ghcr.io/pelican-eggs/yolks:java_8"
+  ],
+  "inst": [
+   "ghcr.io/pelican-eggs/installers:debian"
+  ],
+  "files": [
+   "minecraft/proxy/cross_platform/waterdog/egg-pterodactyl-waterdog.json",
+   "minecraft/proxy/cross_platform/waterdog/egg-waterdog.json"
+  ]
+ },
+ {
+  "repo": "minecraft",
+  "dir": "proxy/java/alwaysauth",
+  "names": [
+   "Always Auth"
+  ],
+  "imgs": [
+   "ghcr.io/pelican-eggs/yolks:java_21"
+  ],
+  "inst": [
+   "ghcr.io/pelican-eggs/installers:debian"
+  ],
+  "files": [
+   "minecraft/proxy/java/alwaysauth/egg-always-auth.json",
+   "minecraft/proxy/java/alwaysauth/egg-pterodactyl-always-auth.json"
+  ]
+ },
+ {
+  "repo": "minecraft",
+  "dir": "proxy/java/bungeecord",
+  "names": [
+   "Bungeecord"
+  ],
+  "imgs": [
+   "ghcr.io/pelican-eggs/yolks:java_11",
+   "ghcr.io/pelican-eggs/yolks:java_16",
+   "ghcr.io/pelican-eggs/yolks:java_17",
+   "ghcr.io/pelican-eggs/yolks:java_21",
+   "ghcr.io/pelican-eggs/yolks:java_8"
+  ],
+  "inst": [
+   "ghcr.io/pelican-eggs/installers:alpine"
+  ],
+  "files": [
+   "minecraft/proxy/java/bungeecord/pterodactyl-egg-bungeecord.json"
+  ]
+ },
+ {
+  "repo": "minecraft",
+  "dir": "proxy/java/travertine",
+  "names": [
+   "Travertine"
+  ],
+  "imgs": [
+   "ghcr.io/pelican-eggs/yolks:java_11",
+   "ghcr.io/pelican-eggs/yolks:java_16",
+   "ghcr.io/pelican-eggs/yolks:java_17",
+   "ghcr.io/pelican-eggs/yolks:java_8"
+  ],
+  "inst": [
+   "ghcr.io/pelican-eggs/installers:debian"
+  ],
+  "files": [
+   "minecraft/proxy/java/travertine/egg-pterodactyl-travertine.json",
+   "minecraft/proxy/java/travertine/egg-travertine.json"
+  ]
+ },
+ {
+  "repo": "minecraft",
+  "dir": "proxy/java/velocity",
+  "names": [
+   "Velocity"
+  ],
+  "imgs": [
+   "ghcr.io/pelican-eggs/yolks:java_11",
+   "ghcr.io/pelican-eggs/yolks:java_16",
+   "ghcr.io/pelican-eggs/yolks:java_17",
+   "ghcr.io/pelican-eggs/yolks:java_21",
+   "ghcr.io/pelican-eggs/yolks:java_25",
+   "ghcr.io/pelican-eggs/yolks:java_8"
+  ],
+  "inst": [
+   "ghcr.io/pelican-eggs/installers:alpine"
+  ],
+  "files": [
+   "minecraft/proxy/java/velocity/egg-pterodactyl-velocity.json",
+   "minecraft/proxy/java/velocity/egg-velocity.json"
+  ]
+ },
+ {
+  "repo": "minecraft",
+  "dir": "proxy/java/viaaas",
+  "names": [
+   "VIAaaS"
+  ],
+  "imgs": [
+   "ghcr.io/pelican-eggs/yolks:java_11",
+   "ghcr.io/pelican-eggs/yolks:java_16",
+   "ghcr.io/pelican-eggs/yolks:java_17",
+   "ghcr.io/pelican-eggs/yolks:java_8"
+  ],
+  "inst": [
+   "ghcr.io/pelican-eggs/installers:alpine"
+  ],
+  "files": [
+   "minecraft/proxy/java/viaaas/egg-pterodactyl-v-i-aaa-s.json",
+   "minecraft/proxy/java/viaaas/egg-v-i-aaa-s.json"
+  ]
+ },
+ {
+  "repo": "minecraft",
+  "dir": "proxy/java/viaproxy",
+  "names": [
+   "ViaProxy"
+  ],
+  "imgs": [
+   "ghcr.io/pelican-eggs/yolks:java_21",
+   "ghcr.io/pelican-eggs/yolks:java_22",
+   "ghcr.io/pelican-eggs/yolks:java_25"
+  ],
+  "inst": [
+   "ghcr.io/pelican-eggs/installers:alpine"
+  ],
+  "files": [
+   "minecraft/proxy/java/viaproxy/egg-pterodactyl-via-proxy.json",
+   "minecraft/proxy/java/viaproxy/egg-via-proxy.json"
+  ]
+ },
+ {
+  "repo": "minecraft",
+  "dir": "proxy/java/waterfall",
+  "names": [
+   "Waterfall"
+  ],
+  "imgs": [
+   "ghcr.io/pelican-eggs/yolks:java_11",
+   "ghcr.io/pelican-eggs/yolks:java_16",
+   "ghcr.io/pelican-eggs/yolks:java_17",
+   "ghcr.io/pelican-eggs/yolks:java_8"
+  ],
+  "inst": [
+   "ghcr.io/pelican-eggs/installers:debian"
+  ],
+  "files": [
+   "minecraft/proxy/java/waterfall/egg-pterodactyl-waterfall.json"
+  ]
+ }
+]
