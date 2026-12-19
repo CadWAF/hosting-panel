@@ -2,10 +2,10 @@
 # key -> (en, ru, de, ua). Same style as the existing game_*_desc keys of the site (short, one sentence).
 # Game names are never translated. Internal facts (RAM, images, eggs) do not belong here.
 T = {
-"valheim": ("Viking survival co-op: build, sail and fight bosses with up to 20 players.",
-            "Выживание викингов в коопе: стройте, плавайте и убивайте боссов вместе с друзьями, до 20 игроков.",
-            "Wikinger-Überleben im Koop: bauen, segeln und Bosse besiegen, mit bis zu 20 Spielern.",
-            "Виживання вікінгів у коопі: будуйте, плавайте та вбивайте босів разом з друзями, до 20 гравців."),
+"valheim": ("Viking survival co-op: build, sail and fight bosses with up to 20 players (with mods).",
+            "Выживание викингов в коопе: стройте, плавайте и убивайте боссов вместе с друзьями, до 20 игроков с модами.",
+            "Wikinger-Überleben im Koop: bauen, segeln und Bosse besiegen, mit bis zu 20 Spielern (mit Mods).",
+            "Виживання вікінгів у коопі: будуйте, плавайте та вбивайте босів разом з друзями, до 20 гравців з модами."),
 "vrising": ("Vampire survival with castle building and PvP.",
             "Выживание за вампира со строительством замков и PvP.",
             "Vampir-Überleben mit Burgenbau und PvP.",
