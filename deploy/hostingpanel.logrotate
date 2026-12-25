@@ -1,0 +1,11 @@
+# Site logs (nginx, Apache, PHP). copytruncate: each file has a different writer, none needs a signal.
+/var/log/hostingpanel/sites/*/*.log {
+    weekly
+    maxsize 100M
+    rotate 8
+    compress
+    delaycompress
+    missingok
+    notifempty
+    copytruncate
+}

@@ -81,6 +81,7 @@ server {
     listen 443 ssl http2;
     listen [::]:443 ssl http2;
     server_name {{.SSLNames}};
+    access_log {{.LogDir}}/access.log;
 ` + tlsDirectives + `{{template "body" .}}
 }
 {{else}}{{template "body" .}}

@@ -337,6 +337,11 @@ func TestTLSIssueSwitchesVhostToHTTPSAndBack(t *testing.T) {
 			t.Errorf("missing %q in\n%s", want, b)
 		}
 	}
+	// Both servers log to the Site's own file, otherwise HTTPS requests end up in nginx's global log.
+	accessLog := "access_log " + filepath.Join(p.LogDir, "tls.example", "access.log") + ";"
+	if _, https, found := strings.Cut(string(b), "listen 443 ssl"); !found || !strings.Contains(https, accessLog) || strings.Count(string(b), accessLog) != 2 {
+		t.Errorf("both servers need %q in\n%s", accessLog, b)
+	}
 	if !strings.Contains(strings.Join(r.Calls, "\n"), "certbot certonly --webroot") {
 		t.Errorf("certbot not run: %v", r.Calls)
 	}

@@ -15,7 +15,7 @@ apt-get -y install software-properties-common ca-certificates
 add-apt-repository -y ppa:ondrej/php
 apt-get update
 # The panel itself needs PHP 8.4+ (Laravel 13); sites use whatever runtimes the Core Agent installs.
-apt-get -y install nginx certbot python3-certbot-nginx php8.4-fpm php8.4-cli php8.4-sqlite3 php8.4-mbstring php8.4-xml php8.4-curl php8.4-zip php8.4-intl composer unzip sqlite3 rsync
+apt-get -y install nginx certbot python3-certbot-nginx php8.4-fpm php8.4-cli php8.4-sqlite3 php8.4-mbstring php8.4-xml php8.4-curl php8.4-zip php8.4-intl composer unzip sqlite3 rsync logrotate
 
 # Users and shared socket group.
 getent group hostingpanel >/dev/null || groupadd --system hostingpanel
@@ -23,6 +23,7 @@ id hostingpanel >/dev/null 2>&1 || useradd --system -g hostingpanel -d /opt/host
 id hostingpanel-notifier >/dev/null 2>&1 || useradd --system -g hostingpanel -s /usr/sbin/nologin hostingpanel-notifier
 install -m 0644 "$HERE/deploy/hostingpanel.tmpfiles.conf" /etc/tmpfiles.d/hostingpanel.conf
 systemd-tmpfiles --create
+install -m 0644 "$HERE/deploy/hostingpanel.logrotate" /etc/logrotate.d/hostingpanel
 mkdir -p /var/www/letsencrypt /etc/hostingpanel /var/lib/hostingpanel /var/log/hostingpanel/sites /srv/sites
 chmod 0711 /srv/sites
 

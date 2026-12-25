@@ -42,7 +42,7 @@ var knownJails = []struct {
 }{
 	{"sshd", "SSH login failures", "backend = systemd"},
 	{"nginx-http-auth", "Failed HTTP basic auth in nginx", "port = http,https\nlogpath = /var/log/nginx/error.log"},
-	{"nginx-botsearch", "Bots probing for missing scripts", "port = http,https\nlogpath = /var/log/nginx/access.log"},
+	{"nginx-botsearch", "Bots probing for missing scripts", "port = http,https\nlogpath = /var/log/nginx/access.log\n          /var/log/hostingpanel/sites/*/access.log"},
 	{"nginx-limit-req", "Requests blocked by nginx rate limits", "port = http,https\nlogpath = /var/log/nginx/error.log"},
 	{"postfix", "Mail server abuse (SMTP)", "backend = systemd"},
 	{"dovecot", "IMAP/POP3 login failures", "backend = systemd"},
